@@ -4,7 +4,7 @@
     <title>WAICO tracker · 世界人工智能合作组织动态</title>
     <link>https://alexandrias-archive.github.io/waico-tracker/</link>
     <description>English and Chinese news about the World AI Cooperation Organization</description>
-    <lastBuildDate>Sat, 28 Nov 2026 15:48:14 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 23:57:59 +0000</lastBuildDate>
     <item>
       <title>[中文] 以能力建设弥合智能鸿沟，让发展红利惠及全球南方</title>
       <link>https://news.google.com/rss/articles/CBMiekFVX3lxTE5KX0lmRnNTdE1EME40azZwRGdJYUdWdERVWUJrQm1CRDhjUURnR1pPSERlZFNlSjBUWUU0NW5LVGdMTFo3VkUtcHdBc3F2d2Q2akRYU3dBVktJN2N0MzZnUUQ5RE1WVFhETVZpaTdMNTk5WVB0eDgyTlln?oc=5</link>
@@ -44,6 +44,22 @@
       <pubDate>Thu, 26 Nov 2026 09:29:36 +0000</pubDate>
       <description>Ticino Welcome</description>
       <category>Other</category>
+    </item>
+    <item>
+      <title>[中文] 印尼成为WAICO的创始国， 习近平提醒人工智能不能由一个国家主导</title>
+      <link>https://news.google.com/rss/articles/CBMitgFBVV95cUxPWWhKTk53X01jdmRPZE93TnN4dGFTV1lyakJEdFdpVnJMMVViMG9LQkMwbTVsRUJtWWpfX2d3eW16V0pTVjF3dG1MQURyMXQ3TkNrWi1aVmYwY29wRHdXWldQU1lZQ25WZ0lYVVJFa1FxSWJSTE9iOC1oYmp3WmxaMjMzZXd1dGY0R0Mzd1BJajBERGc3blR4Ni12MWI2UkpBamtOcWxreThHcWlIQVVZbXFwaUJ4UQ?oc=5</link>
+      <guid isPermaLink="false">4a8da28bc041</guid>
+      <pubDate>Thu, 26 Nov 2026 08:28:26 +0000</pubDate>
+      <description>VOI.ID</description>
+      <category>Official statements &amp; diplomacy</category>
+    </item>
+    <item>
+      <title>[中文] 财政部原副部长朱光耀：人工智能时代，亚洲不必复制欧美的道路</title>
+      <link>https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NWldsM2J6Z2lqN0I1LXB2ZXBLOVFwLXZhMjlhQUg4LVlTM3JadHphTnhkeE1iZ1RfLTZNQnBfMVdfMWZlSFNfbnUydlJRWHMzU3lWemlR?oc=5</link>
+      <guid isPermaLink="false">afaef7882fe7</guid>
+      <pubDate>Thu, 26 Nov 2026 06:21:46 +0000</pubDate>
+      <description>腾讯新闻</description>
+      <category>Official statements &amp; diplomacy</category>
     </item>
     <item>
       <title>Jensen Huang China Fallout: $50B AI Market at Risk</title>
@@ -825,22 +841,6 @@
       <pubDate>Sun, 19 Jul 2026 07:00:00 +0000</pubDate>
       <description>中国科技网</description>
       <category>Governance, standards &amp; safety</category>
-    </item>
-    <item>
-      <title>The World Artificial Intelligence Conference Opens in Shanghai</title>
-      <link>https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sb3BzQUZfMFR5Q1RveGYxNUUwVXVZbjYxcWJSMnBrMHR0LXRITGQ1T2JFMndTUmt5aUFvNXVtaWI3NFpRcWR2bXl0QWgyRURlUDZRWDluSEQ?oc=5</link>
-      <guid isPermaLink="false">9ec0c3057b42</guid>
-      <pubDate>Sun, 19 Jul 2026 07:00:00 +0000</pubDate>
-      <description>sectsco.org</description>
-      <category>Events &amp; meetings</category>
-    </item>
-    <item>
-      <title>First global intergovernmental AI cooperation organization</title>
-      <link>https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVjZkdUdaVzVUcXg4d3FTYVZWWlZyRHFYTlR5RHk4NWYtV3lNZjBiT1lLV2tUZ2tEWDg3Yl9HaC1iWVJ6V0JCU29SRWtCeW1sZ1ozU0M3QXhiaThQVk1rc3dyZWsyeTJzRE5kb0p4LWVSOXN4dlpHUTNLRWdqOWR6Y3VxbmdNV0gw?oc=5</link>
-      <guid isPermaLink="false">c4edbfe00bec</guid>
-      <pubDate>Sun, 19 Jul 2026 07:00:00 +0000</pubDate>
-      <description>KBC Digital</description>
-      <category>Founding, structure &amp; operations</category>
     </item>
   </channel>
 </rss>

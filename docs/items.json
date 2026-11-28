@@ -1,11 +1,11 @@
 {
- "generated": "2026-11-28T15:48:14Z",
+ "generated": "2026-11-28T23:57:59Z",
  "stats": {
-  "last_run_new": 1,
+  "last_run_new": 2,
   "by_source": {
-   "google_news": 45
+   "google_news": 71
   },
-  "total": 190
+  "total": 192
  },
  "categories": [
   {
@@ -191,6 +191,56 @@
     "other"
    ],
    "matched": {}
+  },
+  {
+   "id": "4a8da28bc041",
+   "title": "印尼成为WAICO的创始国， 习近平提醒人工智能不能由一个国家主导",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWWhKTk53X01jdmRPZE93TnN4dGFTV1lyakJEdFdpVnJMMVViMG9LQkMwbTVsRUJtWWpfX2d3eW16V0pTVjF3dG1MQURyMXQ3TkNrWi1aVmYwY29wRHdXWldQU1lZQ25WZ0lYVVJFa1FxSWJSTE9iOC1oYmp3WmxaMjMzZXd1dGY0R0Mzd1BJajBERGc3blR4Ni12MWI2UkpBamtOcWxreThHcWlIQVVZbXFwaUJ4UQ?oc=5",
+   "outlet": "VOI.ID",
+   "outlets": [
+    "VOI.ID"
+   ],
+   "published": "2026-11-26T08:28:26Z",
+   "first_seen": "2026-11-28T23:57:59Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "official"
+   ],
+   "matched": {
+    "official": [
+     "习近平"
+    ]
+   }
+  },
+  {
+   "id": "afaef7882fe7",
+   "title": "财政部原副部长朱光耀：人工智能时代，亚洲不必复制欧美的道路",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NWldsM2J6Z2lqN0I1LXB2ZXBLOVFwLXZhMjlhQUg4LVlTM3JadHphTnhkeE1iZ1RfLTZNQnBfMVdfMWZlSFNfbnUydlJRWHMzU3lWemlR?oc=5",
+   "outlet": "腾讯新闻",
+   "outlets": [
+    "腾讯新闻"
+   ],
+   "published": "2026-11-26T06:21:46Z",
+   "first_seen": "2026-11-28T23:57:59Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "official"
+   ],
+   "matched": {
+    "official": [
+     "部长"
+    ]
+   }
   },
   {
    "id": "284b57bc2efd",
