@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-11-28T01:38:37Z",
+ "generated": "2026-11-28T15:48:14Z",
  "stats": {
-  "last_run_new": 0,
+  "last_run_new": 1,
   "by_source": {
-   "google_news": 46
+   "google_news": 45
   },
-  "total": 189
+  "total": 190
  },
  "categories": [
   {
@@ -60,6 +60,33 @@ window.WAICO = {
   }
  ],
  "items": [
+  {
+   "id": "e5523f423c9e",
+   "title": "以能力建设弥合智能鸿沟，让发展红利惠及全球南方",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KX0lmRnNTdE1EME40azZwRGdJYUdWdERVWUJrQm1CRDhjUURnR1pPSERlZFNlSjBUWUU0NW5LVGdMTFo3VkUtcHdBc3F2d2Q2akRYU3dBVktJN2N0MzZnUUQ5RE1WVFhETVZpaTdMNTk5WVB0eDgyTlln?oc=5",
+   "outlet": "新浪新闻_手机新浪网",
+   "outlets": [
+    "新浪新闻_手机新浪网"
+   ],
+   "published": "2026-11-28T13:00:14Z",
+   "first_seen": "2026-11-28T15:48:14Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "global_south"
+   ],
+   "matched": {
+    "global_south": [
+     "全球南方",
+     "能力建设",
+     "智能鸿沟"
+    ]
+   }
+  },
   {
    "id": "8967ce2fa0db",
    "title": "携手构建公正合理的全球人工智能治理体系",
@@ -329,7 +356,8 @@ window.WAICO = {
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ITHJBUlJfZWNtdHd1UmpsdUpWZFE3VWJQb0xHVzlFYzZOaW9QOFU4ekVKcE03djN4bktrb0xtcEc0Wk9YcUFKRmtrV2RORVlkeXYxalg3aHR4N3pYZkNleg?oc=5",
    "outlet": "信息化观察网",
    "outlets": [
-    "信息化观察网"
+    "信息化观察网",
+    "中国检验认证集团上海有限公司"
    ],
    "published": "2026-11-25T00:46:51Z",
    "first_seen": "2026-11-25T17:34:46Z",
