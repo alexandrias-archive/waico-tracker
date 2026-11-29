@@ -1,11 +1,11 @@
 {
- "generated": "2026-11-29T07:54:42Z",
+ "generated": "2026-11-29T20:50:54Z",
  "stats": {
-  "last_run_new": 2,
+  "last_run_new": 7,
   "by_source": {
-   "google_news": 47
+   "google_news": 73
   },
-  "total": 194
+  "total": 201
  },
  "categories": [
   {
@@ -60,6 +60,31 @@
   }
  ],
  "items": [
+  {
+   "id": "7fe42c1fbac8",
+   "title": "中国开源模型，正成为全球 AI 的“度量衡”",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Jd3FPSkZzWGNVc0J6d1lCdmRUaUlCcTNpU3AyR3pBRmxSUUl5aUdudEhXT1lDeUVWZHZwbXg1UXVYa0VXeTZ6c2xCeG5PUQ?oc=5",
+   "outlet": "36Kr",
+   "outlets": [
+    "36Kr"
+   ],
+   "published": "2026-11-29T01:40:17Z",
+   "first_seen": "2026-11-29T20:50:54Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "tech_industry"
+   ],
+   "matched": {
+    "tech_industry": [
+     "开源"
+    ]
+   }
+  },
   {
    "id": "e5523f423c9e",
    "title": "以能力建设弥合智能鸿沟，让发展红利惠及全球南方",
@@ -138,6 +163,52 @@
    }
   },
   {
+   "id": "5139ca02ba9f",
+   "title": "习近平宣布中国支持全球人工智能发展重大举措",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tTUdkQktTLWFrR3ktaUgyM1lWV0RHTE9pazBBZEFEZ3pCY3Z0ajRBWnd5cE1TXzVBYmw0TVZDTXgzWFA3NTBhemdhWVZfanUtazJ3bHVtSmU2U2NjRWZNV1k5SzM0QQ?oc=5",
+   "outlet": "TradingView",
+   "outlets": [
+    "TradingView"
+   ],
+   "published": "2026-11-27T09:33:21Z",
+   "first_seen": "2026-11-29T20:50:54Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "official"
+   ],
+   "matched": {
+    "official": [
+     "习近平"
+    ]
+   }
+  },
+  {
+   "id": "9c1506f122d8",
+   "title": "TÜV莱茵InnoHub深圳启幕：构建全链路\"AI+\"评估能力",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLWhwR2hwOEN4TE1pZnRqQmdPSFZhN1dTX01DYVAzSTk3cGUxcVdZcG5EV0h0SDFJaDlDcHdzbkhubzlfSGl4aVVmejc4aVNickc1bG5LczJUcHFyWG9YZ3BXb0lYSTlSQmJXUS1fVmFZbFlRWUtxeW80cG1HSEN1QlZTMzBUeU96?oc=5",
+   "outlet": "Tomorrow City·Shanghai",
+   "outlets": [
+    "Tomorrow City·Shanghai"
+   ],
+   "published": "2026-11-27T08:00:00Z",
+   "first_seen": "2026-11-29T20:50:54Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
    "id": "433d06106e83",
    "title": "The US and China are racing for AI leadership – but the final say might rest with middle powers",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52VGpMV3diMVFpV25TSDZJTlNqSjU0UEZkVFBOVE5jOGgxTTI2MktxbmJpU3J3eDh3RGs5dVozZHJGV1pndHAwa2xKZmo0RzFvVUQ0MndGMmtidGJMQmNxeGRROUJUdEE?oc=5",
@@ -164,6 +235,27 @@
      "US"
     ]
    }
+  },
+  {
+   "id": "8d7f0573d36f",
+   "title": "用全人类共同价值塑造人工智能价值观（专题深思）",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zZ1YyeXBwVFAyR3dQaHJ0emFQSjZvc1ozOUt2UmZ6bHNFRW1PMXlNd2l6Y0V5Uk5nOWVkY2VpQWZ0T2ZPZWd1dlJnZnZ0R2hNVmx5ZEZkdUhzUE1tNEVrNHo2dzY3TmtIVzlpUXZXc011OE9QdW5HbG1XSkxKb1k?oc=5",
+   "outlet": "人民日报",
+   "outlets": [
+    "人民日报"
+   ],
+   "published": "2026-11-26T16:15:08Z",
+   "first_seen": "2026-11-29T20:50:54Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
   },
   {
    "id": "c31ba40e56ff",
@@ -239,6 +331,31 @@
    "matched": {
     "official": [
      "习近平"
+    ]
+   }
+  },
+  {
+   "id": "17bed7022975",
+   "title": "相约人工智能论坛｜汇聚全球科学家，共探AI未来",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiR2FKcVNuRzRXR05uNmFCUW9nWGZCeTVHZGFpcnJUeFBldTRNTDVCR0ZTYUVraU8zWGkyVEhzS3pyWkhhaUlFdWZYS2xIWWkta2hOTTY4cnE3S01NZ2ZURjJfaXJDNUd0bnVkaXBkUy1ncmFTN2c?oc=5",
+   "outlet": "新浪财经",
+   "outlets": [
+    "新浪财经"
+   ],
+   "published": "2026-11-26T06:50:47Z",
+   "first_seen": "2026-11-29T20:50:54Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "events"
+   ],
+   "matched": {
+    "events": [
+     "论坛"
     ]
    }
   },
@@ -374,6 +491,32 @@
    }
   },
   {
+   "id": "dc1e52a074e8",
+   "title": "世界人工智能大会上唯一的实体书店揭幕 看看里面有什么？",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQmdYV2NiMXhmTVBtZXRsMGg1OWh1VFZ0dnlaTjlGS2hCYXdyM1VNd003TUJCcjlrQ2hHc3cxVXNUOU1WVl85Yy1hekdwU3ZsVVhuUEJIQzUwRXBzTXVuYlBDeTZieWFFVVptZllHOFVMSzYtU1NwTHBXdWNicVNjUEZyei1ENzQ?oc=5",
+   "outlet": "新浪财经_金融信息服务商",
+   "outlets": [
+    "新浪财经_金融信息服务商"
+   ],
+   "published": "2026-11-25T14:49:00Z",
+   "first_seen": "2026-11-29T20:50:54Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "events"
+   ],
+   "matched": {
+    "events": [
+     "世界人工智能大会",
+     "大会"
+    ]
+   }
+  },
+  {
    "id": "482f445d4f2e",
    "title": "全球人工智能治理体系存在哪些短板",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0ydWNYMkdCQnk3QVpFMENFTkxfUGNCNEY1d25rWl9yd29SQ2JocGJhQUk2cmZkSWpvVVhBZjdoYUFjOUxDaFZLdlRwSmtFMUdyVU04VVp2NzhuWGdKa1g5LWU0UldIQmQzRUdFRFlkUzlTNUdUWGc?oc=5",
@@ -396,6 +539,31 @@
    "matched": {
     "governance": [
      "治理"
+    ]
+   }
+  },
+  {
+   "id": "4f1b20476221",
+   "title": "第五期人工智能能力建设研讨班在华东师范大学开班",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1idUttRTNVdGwzS1FORUNYS0dFQzBuUGo4NVdldWpGNE45UGFiUmFGeERuY0c1UnMxek54bk9kcGhCa0lRWmNBZFI2a01pSFJPZ1dWNGxOQ3Y4Q1VBYTVhTGV1ZmE0anM3?oc=5",
+   "outlet": "人民日报-有品质的新闻",
+   "outlets": [
+    "人民日报-有品质的新闻"
+   ],
+   "published": "2026-11-25T05:55:00Z",
+   "first_seen": "2026-11-29T20:50:54Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "global_south"
+   ],
+   "matched": {
+    "global_south": [
+     "能力建设"
     ]
    }
   },
