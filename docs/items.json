@@ -1,11 +1,11 @@
 {
- "generated": "2026-11-28T23:57:59Z",
+ "generated": "2026-11-29T07:54:42Z",
  "stats": {
   "last_run_new": 2,
   "by_source": {
-   "google_news": 71
+   "google_news": 47
   },
-  "total": 192
+  "total": 194
  },
  "categories": [
   {
@@ -84,6 +84,31 @@
      "全球南方",
      "能力建设",
      "智能鸿沟"
+    ]
+   }
+  },
+  {
+   "id": "1bb5e0667822",
+   "title": "马斯克预言人类20% 灭亡风险，中国 AI 治理如何建好护栏|世界人工智能合作组织|马斯克|AI|人工智能治理_新浪新闻",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5YbE9Oa2ZibUJGM1B3QVNiMVdlUGphMUEtVG1RTGlhUTNzX3JWU1JFRmRNRzEzQlNrSzVmYk1BWE02WlZUMzcxQXhBclNJRVhzWkdrZ1p5RzRsb2lza1RLQWRpcw?oc=5",
+   "outlet": "新浪网",
+   "outlets": [
+    "新浪网"
+   ],
+   "published": "2026-11-28T08:24:00Z",
+   "first_seen": "2026-11-29T07:54:42Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "governance"
+   ],
+   "matched": {
+    "governance": [
+     "治理"
     ]
    }
   },
@@ -495,6 +520,31 @@
     "other"
    ],
    "matched": {}
+  },
+  {
+   "id": "696d13aca2ab",
+   "title": "全球人工智能创新治理中心受邀参加2026越南国际数字周活动",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90dHBKRjFOU3Y2MzZyQWJXNVl0cWt4LWZ2Uy1pVlJta3gzQ0Z1VTFsOVFlVUt4QzAzcVczeUdnRjQ4QU1yN2dZbUc1aWVEUGthcUVvREhn?oc=5",
+   "outlet": "腾讯新闻",
+   "outlets": [
+    "腾讯新闻"
+   ],
+   "published": "2026-11-23T13:23:35Z",
+   "first_seen": "2026-11-29T07:54:42Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "governance"
+   ],
+   "matched": {
+    "governance": [
+     "治理"
+    ]
+   }
   },
   {
    "id": "98c206c49be2",
