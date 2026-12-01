@@ -1,11 +1,11 @@
 {
- "generated": "2026-11-30T08:56:41Z",
+ "generated": "2026-12-01T03:05:18Z",
  "stats": {
   "last_run_new": 1,
   "by_source": {
    "google_news": 46
   },
-  "total": 202
+  "total": 203
  },
  "categories": [
   {
@@ -60,6 +60,34 @@
   }
  ],
  "items": [
+  {
+   "id": "77e2b4467fa3",
+   "title": "Asean Urged to Invest in STEM and AI",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZVpfOFZPSlRMcDNQZ05OZXBKb3hsdVhOS01KcUh5UFdWbXo0eUhkLWh4LTVGUFRxWHltdk1iaEt6U3JzMWEwMy1xQk5OV0pvdVA3R1J1Z3VvR3ctNWRzS2VFQnJrVTdDUHR1THpxNWJSemRWc1pKaUtTbEkwaE1KcU9FUlJrZVEzZVE?oc=5",
+   "outlet": "Wisevoter",
+   "outlets": [
+    "Wisevoter"
+   ],
+   "published": "2026-11-30T10:25:04Z",
+   "first_seen": "2026-12-01T03:05:18Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "tech_industry"
+   ],
+   "matched": {
+    "tech_industry": [
+     "invest*"
+    ]
+   }
+  },
   {
    "id": "7fe42c1fbac8",
    "title": "中国开源模型，正成为全球 AI 的“度量衡”",
