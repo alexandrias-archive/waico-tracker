@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-01T03:05:18Z",
+ "generated": "2026-12-02T03:27:08Z",
  "stats": {
-  "last_run_new": 1,
+  "last_run_new": 3,
   "by_source": {
-   "google_news": 46
+   "google_news": 54
   },
-  "total": 203
+  "total": 206
  },
  "categories": [
   {
@@ -61,6 +61,61 @@
  ],
  "items": [
   {
+   "id": "4cf9b08014d5",
+   "title": "倒计时2天｜2026人工智能合作与治理国际论坛（青年论坛）",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ESnRCTXhCMFJWUFBPcDNqMDBkSXpONVlPLTZ0UFJDeE5MZzc2ajVEbm5Td1NpdU1Ub2VldncwVnpTcmdaUjREZg?oc=5",
+   "outlet": "智源社区",
+   "outlets": [
+    "智源社区"
+   ],
+   "published": "2026-12-01T14:50:00Z",
+   "first_seen": "2026-12-02T03:27:08Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "governance",
+    "events"
+   ],
+   "matched": {
+    "governance": [
+     "治理"
+    ],
+    "events": [
+     "论坛"
+    ]
+   }
+  },
+  {
+   "id": "16e0e9cbf910",
+   "title": "Geopolitics is shaping the evolution of AI, not the other way around",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZmxBVzQtUmE3QkpxZk05ZXFLMGtrYXVKNWl5TjJUeFhoRkk0Q041SlJoUkZ6OTRfZ0JXMGQ5aEdETUt6Q0NoYU1aT0liNWU4N25wek5Mc25NcFdJU2dlZkNpNDZsTC1tVEVuT05xbVVkdXVoNVB5VDQwLTBvWTBUWlVsYURadGNsMTk0M3JEMGZZY2tVNXU3QnItWTc2MjJ4ZUdGLURGaVh6SnllSkIydEMzb1VPOHZYTHRoalVzMWQ4UmJmakHSAcwBQVVfeXFMTWh0VnNrWlRKN1k4N0tLNnZTSFdsUkFhcTlsVW5GS1BTOVdxSUQ4dndzQlhfQTlibEJEenlmOThqWGg4TjUxY19wUThPRHJ5UTBrekp2cXNJdDZVeGNkZkpVN3hNSE9JRDVVbEhaeFQtTldKSlBWbTI4b3gwcW9yaEVScG9XRE1lQ0JYb0sycGhHN1hDb2gwU3M4OGdHei1TYlVLMTJ1enZrYnJXaU4tSnJJLTVSWHJIZFZ4b1JpbFlCRzdqbkF4NXA0N0Zq?oc=5",
+   "outlet": "The Indian Express",
+   "outlets": [
+    "The Indian Express"
+   ],
+   "published": "2026-12-01T09:26:32Z",
+   "first_seen": "2026-12-02T03:27:08Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-GB",
+    "google_news:en-KE"
+   ],
+   "categories": [
+    "analysis"
+   ],
+   "matched": {
+    "analysis": [
+     "geopoliti*"
+    ]
+   }
+  },
+  {
    "id": "77e2b4467fa3",
    "title": "Asean Urged to Invest in STEM and AI",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZVpfOFZPSlRMcDNQZ05OZXBKb3hsdVhOS01KcUh5UFdWbXo0eUhkLWh4LTVGUFRxWHltdk1iaEt6U3JzMWEwMy1xQk5OV0pvdVA3R1J1Z3VvR3ctNWRzS2VFQnJrVTdDUHR1THpxNWJSemRWc1pKaUtTbEkwaE1KcU9FUlJrZVEzZVE?oc=5",
@@ -85,6 +140,39 @@
    "matched": {
     "tech_industry": [
      "invest*"
+    ]
+   }
+  },
+  {
+   "id": "03b82204649f",
+   "title": "Pakistan Joins China’s WAICO as US and China Form Rival AI Blocs",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZzhUVFNybXlRelg0MlU0R1ZTVzdoSE5vUmRCMUdlc2Ytcy1pZktYckdiczh2RWY3cUhBbzQ4U2RmWFE1enlocVlKdnNBTVdMRjV1ZlI1V2dLdzNnTkhuT1dBVjJvaGFQMnd3UGtMWmpBeG5JTGFCb3BGMzNqc25ZQQ?oc=5",
+   "outlet": "TechJuice",
+   "outlets": [
+    "TechJuice"
+   ],
+   "published": "2026-11-29T14:34:41Z",
+   "first_seen": "2026-12-02T03:27:08Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "analysis",
+    "membership"
+   ],
+   "matched": {
+    "membership": [
+     "joins"
+    ],
+    "analysis": [
+     "rival*",
+     "US"
     ]
    }
   },
