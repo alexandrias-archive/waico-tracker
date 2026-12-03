@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-02T03:27:08Z",
+ "generated": "2026-12-03T08:08:53Z",
  "stats": {
-  "last_run_new": 3,
+  "last_run_new": 2,
   "by_source": {
-   "google_news": 54
+   "google_news": 41
   },
-  "total": 206
+  "total": 208
  },
  "categories": [
   {
@@ -61,6 +61,35 @@
  ],
  "items": [
   {
+   "id": "ea5dabafeed8",
+   "title": "科大举办2026人工智能合作与治理国际论坛| 香港科大",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcFNkQXVDODBHcWdFZEdjelU2cGRwamJCR2Q4OW0zODFxYXg4U3ZiZ25Gbk5ISlNOWGU3YlBDYlVsU09DUDlyR2djcWtXallyX3NsMTBQaWs5WGRkbTNHeFBXemZZUzhQSFJnUjliT2ZlZXFXbkJxWUlFdEc3V05QUzRDNkYzMHYxSExuVFVFbUNpdzJyMVdaUXVrN0VPM2hRcmc?oc=5",
+   "outlet": "HKUST",
+   "outlets": [
+    "HKUST"
+   ],
+   "published": "2026-12-02T04:31:09Z",
+   "first_seen": "2026-12-03T08:08:53Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "governance",
+    "events"
+   ],
+   "matched": {
+    "governance": [
+     "治理"
+    ],
+    "events": [
+     "论坛"
+    ]
+   }
+  },
+  {
    "id": "4cf9b08014d5",
    "title": "倒计时2天｜2026人工智能合作与治理国际论坛（青年论坛）",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ESnRCTXhCMFJWUFBPcDNqMDBkSXpONVlPLTZ0UFJDeE5MZzc2ajVEbm5Td1NpdU1Ub2VldncwVnpTcmdaUjREZg?oc=5",
@@ -104,7 +133,9 @@
    "focus": "search",
    "found_via": [
     "google_news:en-GB",
-    "google_news:en-KE"
+    "google_news:en-KE",
+    "google_news:en-US",
+    "google_news:en-NG"
    ],
    "categories": [
     "analysis"
@@ -323,6 +354,31 @@
     "other"
    ],
    "matched": {}
+  },
+  {
+   "id": "b0d8cafb368c",
+   "title": "媒体关注丨第五期人工智能能力建设研讨班在华东师范大学开班",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzWXh4eVJFa3FrdjhwTE1uQVM3LU9pbmo2QlVFR1ZmeEV2bnVkZnlJeVg1U2dvaTJwS1NUM1ZmRkdnZHRmejJxREtKbkxkRG1TSXpHeHBn?oc=5",
+   "outlet": "华东师范大学",
+   "outlets": [
+    "华东师范大学"
+   ],
+   "published": "2026-11-27T08:00:00Z",
+   "first_seen": "2026-12-03T08:08:53Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "global_south"
+   ],
+   "matched": {
+    "global_south": [
+     "能力建设"
+    ]
+   }
   },
   {
    "id": "433d06106e83",
