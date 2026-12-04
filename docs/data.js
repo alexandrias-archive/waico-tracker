@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-03T08:08:53Z",
+ "generated": "2026-12-04T08:07:52Z",
  "stats": {
   "last_run_new": 2,
   "by_source": {
-   "google_news": 41
+   "google_news": 31
   },
-  "total": 208
+  "total": 210
  },
  "categories": [
   {
@@ -60,6 +60,60 @@ window.WAICO = {
   }
  ],
  "items": [
+  {
+   "id": "633231a3480b",
+   "title": "2026人工智能合作与治理国际论坛在香港科技大学开幕",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94Q0tBcmNwWkVYeml3aTZIOW1qRURLbDRVWmNOTWVWQ18waWxQcUtfVk9MS21YcndUVkRCSkFzbl9mamFFaDFyZw?oc=5",
+   "outlet": "智源社区",
+   "outlets": [
+    "智源社区"
+   ],
+   "published": "2026-12-03T13:30:00Z",
+   "first_seen": "2026-12-04T08:07:52Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "governance",
+    "events"
+   ],
+   "matched": {
+    "governance": [
+     "治理"
+    ],
+    "events": [
+     "论坛"
+    ]
+   }
+  },
+  {
+   "id": "1e33b235dfe7",
+   "title": "广西积极推动中国—东盟人工智能务实合作",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MMWpYcHY2VzFmUHlKOUxZajBCWk1sWGJraTEtdmRNZm05ZDZDUnZYdmNESzYwZ1B0bVl5LWZZSXBBckE4RE05a2ZyU3VrZ2lncGVtT1Z4QzdOcFE3Q0xBcEVkT2dpU25SYXBGR2R0Rm1jYXhXeFR3S0RBcWs1SDQ?oc=5",
+   "outlet": "广西新闻网",
+   "outlets": [
+    "广西新闻网"
+   ],
+   "published": "2026-12-03T09:48:00Z",
+   "first_seen": "2026-12-04T08:07:52Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "global_south"
+   ],
+   "matched": {
+    "global_south": [
+     "东盟"
+    ]
+   }
+  },
   {
    "id": "ea5dabafeed8",
    "title": "科大举办2026人工智能合作与治理国际论坛| 香港科大",
