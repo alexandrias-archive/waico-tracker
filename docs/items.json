@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-04T08:07:52Z",
+ "generated": "2026-12-04T21:09:24Z",
  "stats": {
-  "last_run_new": 2,
+  "last_run_new": 4,
   "by_source": {
-   "google_news": 31
+   "google_news": 60
   },
-  "total": 210
+  "total": 214
  },
  "categories": [
   {
@@ -61,6 +61,56 @@
  ],
  "items": [
   {
+   "id": "e53037248f14",
+   "title": "2026人工智能合作与治理国际论坛“高峰对话”在香港科技大学举行",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9UMkk2a3k1Y3lmampmZ1BmbDFORTFuNzVpcnBIdFFJSzRISHJpMlY1SDVDNldhM0VvREZYV09HY2VnM0ZzZHR4Yg?oc=5",
+   "outlet": "智源社区",
+   "outlets": [
+    "智源社区"
+   ],
+   "published": "2026-12-04T15:10:00Z",
+   "first_seen": "2026-12-04T21:09:24Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "governance",
+    "events"
+   ],
+   "matched": {
+    "governance": [
+     "治理"
+    ],
+    "events": [
+     "论坛"
+    ]
+   }
+  },
+  {
+   "id": "582a0b684325",
+   "title": "人工智能打开中国中亚合作新空间",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN1QtU0U5VDJhUy12U3NkVm0tWnQyblp6VGk3b2VmQ1FSei10WkpaMDVhSWNJYmtCZ0pIb3JpWFczcXRmYW1KNk5OWENHWkx5SUNVSDF2aFFydDRkRFlnMkFoWHJ6U2dmLU5NdW4wVWV6Y3dITE9rd2dwaXgtRU9JeFhnMlJMaUlo?oc=5",
+   "outlet": "Sohu",
+   "outlets": [
+    "Sohu"
+   ],
+   "published": "2026-12-04T12:47:42Z",
+   "first_seen": "2026-12-04T21:09:24Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
    "id": "633231a3480b",
    "title": "2026人工智能合作与治理国际论坛在香港科技大学开幕",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94Q0tBcmNwWkVYeml3aTZIOW1qRURLbDRVWmNOTWVWQ18waWxQcUtfVk9MS21YcndUVkRCSkFzbl9mamFFaDFyZw?oc=5",
@@ -115,6 +165,35 @@
    }
   },
   {
+   "id": "ef55b584dc84",
+   "title": "“2026人工智能合作与治理国际论坛”在香港举行",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MZC1CVDJDMjB5ZG85TGtJZndwT0xaRE0zRVVaUjlRSm95SVJUVHN3YmJqVTdlelhnLXR4dERXdEphN05TYUd2aS1yQ3JWcjFadlItMw?oc=5",
+   "outlet": "https://www.hkong.cn/",
+   "outlets": [
+    "https://www.hkong.cn/"
+   ],
+   "published": "2026-12-03T09:33:00Z",
+   "first_seen": "2026-12-04T21:09:24Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "governance",
+    "events"
+   ],
+   "matched": {
+    "governance": [
+     "治理"
+    ],
+    "events": [
+     "论坛"
+    ]
+   }
+  },
+  {
    "id": "ea5dabafeed8",
    "title": "科大举办2026人工智能合作与治理国际论坛| 香港科大",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcFNkQXVDODBHcWdFZEdjelU2cGRwamJCR2Q4OW0zODFxYXg4U3ZiZ25Gbk5ISlNOWGU3YlBDYlVsU09DUDlyR2djcWtXallyX3NsMTBQaWs5WGRkbTNHeFBXemZZUzhQSFJnUjliT2ZlZXFXbkJxWUlFdEc3V05QUzRDNkYzMHYxSExuVFVFbUNpdzJyMVdaUXVrN0VPM2hRcmc?oc=5",
@@ -149,7 +228,8 @@
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ESnRCTXhCMFJWUFBPcDNqMDBkSXpONVlPLTZ0UFJDeE5MZzc2ajVEbm5Td1NpdU1Ub2VldncwVnpTcmdaUjREZg?oc=5",
    "outlet": "智源社区",
    "outlets": [
-    "智源社区"
+    "智源社区",
+    "QQ News"
    ],
    "published": "2026-12-01T14:50:00Z",
    "first_seen": "2026-12-02T03:27:08Z",
@@ -310,6 +390,35 @@
      "全球南方",
      "能力建设",
      "智能鸿沟"
+    ]
+   }
+  },
+  {
+   "id": "b56f80e1d532",
+   "title": "雅砻江公司与华为获联合国“全球可持续工业 AI 解决方案奖”，方案落地于全球最大水光互补电站",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00TDdmVUJQR3NVeVBjZjBYdDlOREZyQS0zZGhuZlE0TXByTjRVTnEwRGxJTmg3WlVBaHBtZDdpMDB5RUJmbGI0ZTlDWHBUbnJzdHBRc0tkTmhEVDRnMXc?oc=5",
+   "outlet": "同花顺",
+   "outlets": [
+    "同花顺"
+   ],
+   "published": "2026-11-28T10:49:02Z",
+   "first_seen": "2026-12-04T21:09:24Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "governance",
+    "tech_industry"
+   ],
+   "matched": {
+    "governance": [
+     "联合国"
+    ],
+    "tech_industry": [
+     "华为"
     ]
    }
   },
@@ -566,7 +675,8 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiR2FKcVNuRzRXR05uNmFCUW9nWGZCeTVHZGFpcnJUeFBldTRNTDVCR0ZTYUVraU8zWGkyVEhzS3pyWkhhaUlFdWZYS2xIWWkta2hOTTY4cnE3S01NZ2ZURjJfaXJDNUd0bnVkaXBkUy1ncmFTN2c?oc=5",
    "outlet": "新浪财经",
    "outlets": [
-    "新浪财经"
+    "新浪财经",
+    "华人头条"
    ],
    "published": "2026-11-26T06:50:47Z",
    "first_seen": "2026-11-29T20:50:54Z",
