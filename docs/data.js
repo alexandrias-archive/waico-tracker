@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-04T21:09:24Z",
+ "generated": "2026-12-05T08:21:36Z",
  "stats": {
-  "last_run_new": 4,
+  "last_run_new": 2,
   "by_source": {
-   "google_news": 60
+   "google_news": 64
   },
-  "total": 214
+  "total": 216
  },
  "categories": [
   {
@@ -61,6 +61,53 @@ window.WAICO = {
  ],
  "items": [
   {
+   "id": "22d1b2f51da1",
+   "title": "Walls won't advance AI development. Only cooperation will",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVlNUem5IcjdwOEE0LU44ay1oS1hpSEdJX0hIUE1vOU0wNUI3WG9FSWp0X210OHZPdnBJSVlHOHA0MHlFYVhNRkpXQ1U0dnhFYzFqREVQR0x1RHVGUVhFbDFFMzh5LWhEc0R1by1hZ0VUYkp2aU1ZZ2RVbkpSM2hsMk5OVkR1aFBHSXpVRW9FZlBxY3pXRy1MY3hFS2xoVjJyNVhseU14cHhjRmxINmxEWXZETjBQUDl3MDdyQnd3?oc=5",
+   "outlet": "CGTN",
+   "outlets": [
+    "CGTN"
+   ],
+   "published": "2026-12-05T05:52:56Z",
+   "first_seen": "2026-12-05T08:21:36Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
+   "id": "3b4b16f52d1a",
+   "title": "China, Central Asia Advance AI Cooperation Push",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPOVN2UHRFSDctRUdYVldzcEE2VmMyWU5MeFdVMVd0Vl81Y0xIZUZQRmxTWW03N3FWTlFJcmUwd3JpR0I0MjJzVU03aWN2eldOT2RzMm9iNVMwTUF1bDZEU2J2VDNNODdFNHgyRHpndkgwcmFwZE5JcEJDVjdaeUVjY3ZGTGRxLUNRcWRkZVlTOA?oc=5",
+   "outlet": "Wisevoter",
+   "outlets": [
+    "Wisevoter"
+   ],
+   "published": "2026-12-04T21:46:00Z",
+   "first_seen": "2026-12-05T08:21:36Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
    "id": "e53037248f14",
    "title": "2026人工智能合作与治理国际论坛“高峰对话”在香港科技大学举行",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9UMkk2a3k1Y3lmampmZ1BmbDFORTFuNzVpcnBIdFFJSzRISHJpMlY1SDVDNldhM0VvREZYV09HY2VnM0ZzZHR4Yg?oc=5",
@@ -95,7 +142,8 @@ window.WAICO = {
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPN1QtU0U5VDJhUy12U3NkVm0tWnQyblp6VGk3b2VmQ1FSei10WkpaMDVhSWNJYmtCZ0pIb3JpWFczcXRmYW1KNk5OWENHWkx5SUNVSDF2aFFydDRkRFlnMkFoWHJ6U2dmLU5NdW4wVWV6Y3dITE9rd2dwaXgtRU9JeFhnMlJMaUlo?oc=5",
    "outlet": "Sohu",
    "outlets": [
-    "Sohu"
+    "Sohu",
+    "新华网"
    ],
    "published": "2026-12-04T12:47:42Z",
    "first_seen": "2026-12-04T21:09:24Z",
