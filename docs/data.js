@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-05T08:21:36Z",
+ "generated": "2026-12-05T20:51:20Z",
  "stats": {
-  "last_run_new": 2,
+  "last_run_new": 3,
   "by_source": {
-   "google_news": 64
+   "google_news": 59
   },
-  "total": 216
+  "total": 219
  },
  "categories": [
   {
@@ -60,6 +60,78 @@ window.WAICO = {
   }
  ],
  "items": [
+  {
+   "id": "e24213334499",
+   "title": "2026人工智能合作与治理国际论坛分论坛一“从技术到增长——人工智能最佳实践驱动范式转移”成功举办",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBNMmdFa1BybjdDa2NneVZTbGI1LTRjWTM1eHdfRUN4Znl3alBQNkNFNFRPdExCbmdRSFo0YldIXzZYcEFvcmN4ZA?oc=5",
+   "outlet": "智源社区",
+   "outlets": [
+    "智源社区"
+   ],
+   "published": "2026-12-05T14:40:00Z",
+   "first_seen": "2026-12-05T20:51:20Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "governance",
+    "events"
+   ],
+   "matched": {
+    "governance": [
+     "治理"
+    ],
+    "events": [
+     "论坛"
+    ]
+   }
+  },
+  {
+   "id": "3aab64019556",
+   "title": "2026人形机器人与具身智能实景实训挑战赛开幕",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nQk5BVzlqcElqWkdiTmxkMmwyOTd1VHNiYnRSQm9ueG9lY0xzeEg0Ym9CeHZ2MEE1cXBEZm5PVnhpMkc0Q3FQMG5BRXdwNVR4UHhqaHhmallnakVjakV0SWtzWGhDR1lJWkU0QTQ1eDVId2RzQk05bmVR?oc=5",
+   "outlet": "紫牛新闻",
+   "outlets": [
+    "紫牛新闻"
+   ],
+   "published": "2026-12-05T12:41:00Z",
+   "first_seen": "2026-12-05T20:51:20Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
+   "id": "2e546bbb5ae1",
+   "title": "2026人形机器人与具身智能实景实训挑战赛在马鞍山开幕",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HdUJUUEF3NVQ0bkRBNkRRNWp0VENKRThxNFg5SndOcWFkcDU4Wi1JR3lxVDlJYm5pMUNNLU9SUjhXMUthTTlBTFJoUVZvUUhDd3BtSjF2eF9nWjBfOXQ1T0ZoNVV6R2tDd3c?oc=5",
+   "outlet": "人民网－安徽频道",
+   "outlets": [
+    "人民网－安徽频道",
+    "Sohu"
+   ],
+   "published": "2026-12-05T09:16:00Z",
+   "first_seen": "2026-12-05T20:51:20Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
   {
    "id": "22d1b2f51da1",
    "title": "Walls won't advance AI development. Only cooperation will",
