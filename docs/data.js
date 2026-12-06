@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-06T08:05:45Z",
+ "generated": "2026-12-06T20:53:13Z",
  "stats": {
-  "last_run_new": 2,
+  "last_run_new": 1,
   "by_source": {
-   "google_news": 58
+   "google_news": 65
   },
-  "total": 221
+  "total": 222
  },
  "categories": [
   {
@@ -60,6 +60,34 @@ window.WAICO = {
   }
  ],
  "items": [
+  {
+   "id": "744a6cb6181c",
+   "title": "Senate backs bill to ratify global AI cooperation pact",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUHJtcXFHOWNSbnV6ZGpOQzJMX1R2YXFaSVV0bk5UYktvSVVjc3dJU3BlclBPQjNaN2NOTVltYVF0a044UFdXZFdiTWlyTW5hWG8wcDR1X2R1SnY3QXg4eHJYSlhibFJ4ZHBxUzdkelU0bk9TMnR6TS0xc3h0VmhjNWFpWTJCcFpHellLRl9tcVdJTzJQNjN2bjZn?oc=5",
+   "outlet": "Khmer Times",
+   "outlets": [
+    "Khmer Times"
+   ],
+   "published": "2026-12-06T17:22:46Z",
+   "first_seen": "2026-12-06T20:53:13Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "membership"
+   ],
+   "matched": {
+    "membership": [
+     "ratif*"
+    ]
+   }
+  },
   {
    "id": "b63f730f9134",
    "title": "【赛事活动】2026人形机器人与具身智能实景实训挑战赛在马鞍山开幕",
@@ -311,7 +339,8 @@ window.WAICO = {
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1MZC1CVDJDMjB5ZG85TGtJZndwT0xaRE0zRVVaUjlRSm95SVJUVHN3YmJqVTdlelhnLXR4dERXdEphN05TYUd2aS1yQ3JWcjFadlItMw?oc=5",
    "outlet": "https://www.hkong.cn/",
    "outlets": [
-    "https://www.hkong.cn/"
+    "https://www.hkong.cn/",
+    "人民日报"
    ],
    "published": "2026-12-03T09:33:00Z",
    "first_seen": "2026-12-04T21:09:24Z",
