@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-05T20:51:20Z",
+ "generated": "2026-12-06T08:05:45Z",
  "stats": {
-  "last_run_new": 3,
+  "last_run_new": 2,
   "by_source": {
-   "google_news": 59
+   "google_news": 58
   },
-  "total": 219
+  "total": 221
  },
  "categories": [
   {
@@ -60,6 +60,27 @@
   }
  ],
  "items": [
+  {
+   "id": "b63f730f9134",
+   "title": "【赛事活动】2026人形机器人与具身智能实景实训挑战赛在马鞍山开幕",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOemh2ZWNMdW53YTdGaXlXTmRkOF9INVlZbThWTWlWa0RPempPX3d4bGo3dkItQWVLTmJlc0FVZEFzdHVYYTgzQVQ4MkM1RHhSNU9fMkRuRnN0dnp0TENPdnZVWEVlUUE5Vk1nV1BPNDRuZDRKMXRncVlNSjB6akpwSVdXQm5GV01FMXhYdw?oc=5",
+   "outlet": "Sohu",
+   "outlets": [
+    "Sohu"
+   ],
+   "published": "2026-12-06T00:11:02Z",
+   "first_seen": "2026-12-06T08:05:45Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
   {
    "id": "e24213334499",
    "title": "2026人工智能合作与治理国际论坛分论坛一“从技术到增长——人工智能最佳实践驱动范式转移”成功举办",
@@ -312,6 +333,27 @@
      "论坛"
     ]
    }
+  },
+  {
+   "id": "54d078888c3b",
+   "title": "AI“亲测推荐”靠谱吗？消委会：数字人冒充消费者虚构使用体验涉嫌虚假宣传",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNckJuUmZSNC1YRkpYQ01nUDFzdVdnNVRhdlpfRmRmanR6T0pZaWZXbF9vQUFCTWhrbTg4dW02OGdiNHE4NTVQZFdmTFBkWFdiaUhJWm8tTjdCWktHQ2VWUGtZZmR5WGFhenhxRW5mSFRkSjlFNnpNb0JjQUZNaUVIbGh5TnJaMnpKX2w0UEJUejhONV9tMmZWVE5aeTFVZVdlLW9OaHEyeWZYbHBkM0c5V2ZjdnQ5Z2N6eDJQQ3lmYWczMWlmVzQ1eW03RjJLQUw1SmVpSWRKQVg?oc=5",
+   "outlet": "新浪财经_金融信息服务商",
+   "outlets": [
+    "新浪财经_金融信息服务商"
+   ],
+   "published": "2026-12-03T08:00:00Z",
+   "first_seen": "2026-12-06T08:05:45Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
   },
   {
    "id": "ea5dabafeed8",
