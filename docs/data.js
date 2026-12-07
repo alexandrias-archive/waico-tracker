@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-06T20:53:13Z",
+ "generated": "2026-12-07T08:52:34Z",
  "stats": {
   "last_run_new": 1,
   "by_source": {
-   "google_news": 65
+   "google_news": 64
   },
-  "total": 222
+  "total": 223
  },
  "categories": [
   {
@@ -89,6 +89,27 @@ window.WAICO = {
    }
   },
   {
+   "id": "fecaf81e44f6",
+   "title": "“实景实训、以赛促产” 2026人形机器人与具身智能挑战赛在马鞍山举行",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zd1hEckQyOFpkbmhzZnBIaGJwMG1wbzdaTk82VWR5cEp4Q3JEMDlzaHl6SUEzSzRsTm1QYlgtd2IweUdXdFVYVk1GTnRsTWFXVVRrenZ3?oc=5",
+   "outlet": "腾讯新闻",
+   "outlets": [
+    "腾讯新闻"
+   ],
+   "published": "2026-12-06T04:04:17Z",
+   "first_seen": "2026-12-07T08:52:34Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
    "id": "b63f730f9134",
    "title": "【赛事活动】2026人形机器人与具身智能实景实训挑战赛在马鞍山开幕",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOemh2ZWNMdW53YTdGaXlXTmRkOF9INVlZbThWTWlWa0RPempPX3d4bGo3dkItQWVLTmJlc0FVZEFzdHVYYTgzQVQ4MkM1RHhSNU9fMkRuRnN0dnp0TENPdnZVWEVlUUE5Vk1nV1BPNDRuZDRKMXRncVlNSjB6akpwSVdXQm5GV01FMXhYdw?oc=5",
@@ -144,7 +165,8 @@ window.WAICO = {
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5nQk5BVzlqcElqWkdiTmxkMmwyOTd1VHNiYnRSQm9ueG9lY0xzeEg0Ym9CeHZ2MEE1cXBEZm5PVnhpMkc0Q3FQMG5BRXdwNVR4UHhqaHhmallnakVjakV0SWtzWGhDR1lJWkU0QTQ1eDVId2RzQk05bmVR?oc=5",
    "outlet": "紫牛新闻",
    "outlets": [
-    "紫牛新闻"
+    "紫牛新闻",
+    "中国日报网"
    ],
    "published": "2026-12-05T12:41:00Z",
    "first_seen": "2026-12-05T20:51:20Z",
@@ -166,7 +188,8 @@ window.WAICO = {
    "outlet": "人民网－安徽频道",
    "outlets": [
     "人民网－安徽频道",
-    "Sohu"
+    "Sohu",
+    "凤凰网"
    ],
    "published": "2026-12-05T09:16:00Z",
    "first_seen": "2026-12-05T20:51:20Z",
@@ -285,7 +308,8 @@ window.WAICO = {
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE94Q0tBcmNwWkVYeml3aTZIOW1qRURLbDRVWmNOTWVWQ18waWxQcUtfVk9MS21YcndUVkRCSkFzbl9mamFFaDFyZw?oc=5",
    "outlet": "智源社区",
    "outlets": [
-    "智源社区"
+    "智源社区",
+    "news.qq.com"
    ],
    "published": "2026-12-03T13:30:00Z",
    "first_seen": "2026-12-04T08:07:52Z",
