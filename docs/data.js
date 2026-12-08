@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-08T02:31:03Z",
+ "generated": "2026-12-08T19:00:04Z",
  "stats": {
-  "last_run_new": 5,
+  "last_run_new": 1,
   "by_source": {
-   "google_news": 50
+   "google_news": 37
   },
-  "total": 228
+  "total": 229
  },
  "categories": [
   {
@@ -66,7 +66,8 @@ window.WAICO = {
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nUGpDSEJLcU9IS01taEpUUHpsanQxRzh2UmktQmpLSUllMTBrRHdTa2JuM1F0Ym04M0JzemhncHlXZXVJMlhvSVNybmI2OFZjS21WcFVTV3RHLW8yUVpwQ2JR?oc=5",
    "outlet": "光明网",
    "outlets": [
-    "光明网"
+    "光明网",
+    "凤凰网"
    ],
    "published": "2026-12-07T13:31:23Z",
    "first_seen": "2026-12-08T02:31:03Z",
@@ -84,6 +85,27 @@ window.WAICO = {
      "治理"
     ]
    }
+  },
+  {
+   "id": "72c278227ad2",
+   "title": "2026人形机器人与具身智能实景实训挑战赛在安徽马鞍山举办",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tbHgwM2tZNWE5Q3Z1LTZJZHRMeTFKY3ZMZDQtN2NRUlBKa1NZRnR0eVlhQXlhZGFodFNSMTF5RXhTbmNINUs5WUR2SVZvbVR5R1Nqc0NIblRHS0tkTTMxYXdjOA?oc=5",
+   "outlet": "http://www.jingjiribao.cn/",
+   "outlets": [
+    "http://www.jingjiribao.cn/"
+   ],
+   "published": "2026-12-07T12:20:46Z",
+   "first_seen": "2026-12-08T19:00:04Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
   },
   {
    "id": "744a6cb6181c",
