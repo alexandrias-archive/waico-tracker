@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-07T08:52:34Z",
+ "generated": "2026-12-08T02:31:03Z",
  "stats": {
-  "last_run_new": 1,
+  "last_run_new": 5,
   "by_source": {
-   "google_news": 64
+   "google_news": 50
   },
-  "total": 223
+  "total": 228
  },
  "categories": [
   {
@@ -61,6 +61,31 @@
  ],
  "items": [
   {
+   "id": "d0feda176ec1",
+   "title": "共探人工智能发展与治理 携手把握智能时代机遇 ——多国人士热议人工智能发展和治理",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nUGpDSEJLcU9IS01taEpUUHpsanQxRzh2UmktQmpLSUllMTBrRHdTa2JuM1F0Ym04M0JzemhncHlXZXVJMlhvSVNybmI2OFZjS21WcFVTV3RHLW8yUVpwQ2JR?oc=5",
+   "outlet": "光明网",
+   "outlets": [
+    "光明网"
+   ],
+   "published": "2026-12-07T13:31:23Z",
+   "first_seen": "2026-12-08T02:31:03Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "governance"
+   ],
+   "matched": {
+    "governance": [
+     "治理"
+    ]
+   }
+  },
+  {
    "id": "744a6cb6181c",
    "title": "Senate backs bill to ratify global AI cooperation pact",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUHJtcXFHOWNSbnV6ZGpOQzJMX1R2YXFaSVV0bk5UYktvSVVjc3dJU3BlclBPQjNaN2NOTVltYVF0a044UFdXZFdiTWlyTW5hWG8wcDR1X2R1SnY3QXg4eHJYSlhibFJ4ZHBxUzdkelU0bk9TMnR6TS0xc3h0VmhjNWFpWTJCcFpHellLRl9tcVdJTzJQNjN2bjZn?oc=5",
@@ -85,6 +110,31 @@
    "matched": {
     "membership": [
      "ratif*"
+    ]
+   }
+  },
+  {
+   "id": "8c45074af09a",
+   "title": "2026腾冲科学家论坛人工智能论坛举行",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeHlfUmVIeXNUampoa3k4N1VKLVphOHMzRUtRNlRRMEtDWWllVi1FT0JNYXllMlRYV2xka05nNXN6X1dGQjZCMjVJUUcycWFZMkZWY1B1b0RvbFRiZHZnNmw2NE9KcVR1b2ZuQXJuUGduTlpKSk5jaTltU0M5am9iSkhCOFk?oc=5",
+   "outlet": "微博",
+   "outlets": [
+    "微博"
+   ],
+   "published": "2026-12-06T11:11:01Z",
+   "first_seen": "2026-12-08T02:31:03Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "events"
+   ],
+   "matched": {
+    "events": [
+     "论坛"
     ]
    }
   },
@@ -205,6 +255,35 @@
    "matched": {}
   },
   {
+   "id": "034edf7e4be8",
+   "title": "CCG在多哈论坛举办人工智能治理分论坛",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16VUg5alJnTGtMR0xzTEFEM29hNFFfRm1mLVpHaEpRRExTaVlWTWF6LTBNcjRZZDN6c3laamdlOS1wSUg3T3lERWg2R24?oc=5",
+   "outlet": "全球化智库（CCG）",
+   "outlets": [
+    "全球化智库（CCG）"
+   ],
+   "published": "2026-12-05T08:00:00Z",
+   "first_seen": "2026-12-08T02:31:03Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "governance",
+    "events"
+   ],
+   "matched": {
+    "governance": [
+     "治理"
+    ],
+    "events": [
+     "论坛"
+    ]
+   }
+  },
+  {
    "id": "22d1b2f51da1",
    "title": "Walls won't advance AI development. Only cooperation will",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVlNUem5IcjdwOEE0LU44ay1oS1hpSEdJX0hIUE1vOU0wNUI3WG9FSWp0X210OHZPdnBJSVlHOHA0MHlFYVhNRkpXQ1U0dnhFYzFqREVQR0x1RHVGUVhFbDFFMzh5LWhEc0R1by1hZ0VUYkp2aU1ZZ2RVbkpSM2hsMk5OVkR1aFBHSXpVRW9FZlBxY3pXRy1MY3hFS2xoVjJyNVhseU14cHhjRmxINmxEWXZETjBQUDl3MDdyQnd3?oc=5",
@@ -301,6 +380,40 @@
     "other"
    ],
    "matched": {}
+  },
+  {
+   "id": "c94d5f623d34",
+   "title": "【埃及AI】埃及承办“AI Everything”中东与非洲峰会构建区域人工智能创新与投资枢纽国家人工智能战略全面推进",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdXh4UUlJRENtcDEzVHpDQ2JabzhTWHdnclh3M3pIZ21uTEVEeVJuaDhiaXVLT0tNdzJRS2NJYUlUb19zYlM5dkl0VmotTV9fVExXZ3VTdmdTREZEeXoxRERoZENTSEx3ZXJHMjRBZENqUW1zaG5aRzNuMUJCUDhUczlEMTFqWDNmZ3I4N19CVUFBNU83Yko0Mw?oc=5",
+   "outlet": "华人头条",
+   "outlets": [
+    "华人头条"
+   ],
+   "published": "2026-12-04T10:18:00Z",
+   "first_seen": "2026-12-08T02:31:03Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "africa",
+    "tech_industry",
+    "events"
+   ],
+   "matched": {
+    "africa": [
+     "非洲",
+     "埃及"
+    ],
+    "tech_industry": [
+     "投资"
+    ],
+    "events": [
+     "峰会"
+    ]
+   }
   },
   {
    "id": "633231a3480b",
@@ -492,6 +605,38 @@
    "matched": {
     "analysis": [
      "geopoliti*"
+    ]
+   }
+  },
+  {
+   "id": "13e93153f32e",
+   "title": "China’s outbound AI strategy starts with models and governance and ends with chips",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMk5XYzAwcW56UDBCRG9PZzlBTWJubkJCQ1k3TEE4c2otQmpQdXNkcUk5cVpEZDFZUnlYNFJuTjRIMDJZUC1wc01ybHRGOHZEN0hwLWhjbHVrdFVpT2xuNG81TDdJV0pscXo5VjhnQ0pKaWkzSEtXVmhXWGF0OWV0YlZNXzdQanctS3Job1F0WF81c196dmJmSTctQ21xX0x2MEZXR2l3UQ?oc=5",
+   "outlet": "Bruegel",
+   "outlets": [
+    "Bruegel"
+   ],
+   "published": "2026-12-01T08:00:00Z",
+   "first_seen": "2026-12-08T02:31:03Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "governance",
+    "tech_industry"
+   ],
+   "matched": {
+    "governance": [
+     "governance"
+    ],
+    "tech_industry": [
+     "chip*"
     ]
    }
   },
