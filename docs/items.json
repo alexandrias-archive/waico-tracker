@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-08T19:00:04Z",
+ "generated": "2026-12-09T11:55:40Z",
  "stats": {
-  "last_run_new": 1,
+  "last_run_new": 4,
   "by_source": {
-   "google_news": 37
+   "google_news": 55
   },
-  "total": 229
+  "total": 233
  },
  "categories": [
   {
@@ -61,6 +61,34 @@
  ],
  "items": [
   {
+   "id": "838cb555173c",
+   "title": "Georgia Considers Joining China-Based International AI Organization",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNjF1ZWoxTHdTNk5VaEdYTGpaZjVXWDQ3aW1EUUNNOHQ3emtJQzZzeVk5Z1VrR0F4Um9pV1N2U2RFLVp4UHJFaDhObEN3WnhmZkZmSHZIcU9pLXRoLVh2enRJLTdmR3NNNEFKWE1Pd3Y5Nm1xcTJYTVN0cng4Q3F4d0xjYVJaNS1Eak41TzdCMDhRQmptNDJ0U2F5S1dXTE1B?oc=5",
+   "outlet": "Caspian Post",
+   "outlets": [
+    "Caspian Post"
+   ],
+   "published": "2026-12-09T10:40:10Z",
+   "first_seen": "2026-12-09T11:55:40Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "membership"
+   ],
+   "matched": {
+    "membership": [
+     "joining"
+    ]
+   }
+  },
+  {
    "id": "d0feda176ec1",
    "title": "共探人工智能发展与治理 携手把握智能时代机遇 ——多国人士热议人工智能发展和治理",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nUGpDSEJLcU9IS01taEpUUHpsanQxRzh2UmktQmpLSUllMTBrRHdTa2JuM1F0Ym04M0JzemhncHlXZXVJMlhvSVNybmI2OFZjS21WcFVTV3RHLW8yUVpwQ2JR?oc=5",
@@ -106,6 +134,52 @@
     "other"
    ],
    "matched": {}
+  },
+  {
+   "id": "e4d1bb57caf7",
+   "title": "2026人形机器人与具身智能实景实训挑战赛在马鞍山举办",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JeERCaXZfRUVUTEw5NlBhTE9zSXc3dndhNGt5ZTNrYTFxU254Z3RiQ1BCb0NjcVU3OEJhcF9CN1BBRVBTV09WT24waHNLZUJmMzR3WFhQd19EN1FXTER3?oc=5",
+   "outlet": "中国经济网",
+   "outlets": [
+    "中国经济网"
+   ],
+   "published": "2026-12-07T09:03:00Z",
+   "first_seen": "2026-12-09T11:55:40Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
+   "id": "188005a2d038",
+   "title": "京畿道携手31个市郡争取承接“全球人工智能枢纽”……召开联合战略会议- 阿视亚经济",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xLWpLbnFJWDJqQkY5MFRMTFlINDFmTDZlTzFZUVBYNnhCVHIxWkFoNUlPMWtQY09jekRlck54YVJYUGpMR2FsUDdfdVRwVW5MZVhlaTM1YVFBQXZHODlUTGR4ZURrQQ?oc=5",
+   "outlet": "아시아경제",
+   "outlets": [
+    "아시아경제"
+   ],
+   "published": "2026-12-07T00:50:51Z",
+   "first_seen": "2026-12-09T11:55:40Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "events"
+   ],
+   "matched": {
+    "events": [
+     "会议"
+    ]
+   }
   },
   {
    "id": "744a6cb6181c",
@@ -464,6 +538,35 @@
     ],
     "events": [
      "论坛"
+    ]
+   }
+  },
+  {
+   "id": "fcd1ccecf4c7",
+   "title": "AI 从数字世界走向实体：首个工业物理AI大模型亿脑万象亮相联合国",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44a3VtY1c0bl8yay12cDQ5NUlEQkhDYVFMTmxIcUxrczhBeVZLUFpoOUY1THlPMTBZcVpCUXd2OGJqV0FQUExyNHl5VGlsMUZLVmJIODBYNGJhY1BqYllFLQ?oc=5",
+   "outlet": "ThePaper.cn",
+   "outlets": [
+    "ThePaper.cn"
+   ],
+   "published": "2026-12-03T11:20:20Z",
+   "first_seen": "2026-12-09T11:55:40Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "governance",
+    "tech_industry"
+   ],
+   "matched": {
+    "governance": [
+     "联合国"
+    ],
+    "tech_industry": [
+     "大模型"
     ]
    }
   },
