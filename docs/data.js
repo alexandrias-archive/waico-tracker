@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-09T11:55:40Z",
+ "generated": "2026-12-10T03:33:42Z",
  "stats": {
-  "last_run_new": 4,
+  "last_run_new": 2,
   "by_source": {
-   "google_news": 55
+   "google_news": 64
   },
-  "total": 233
+  "total": 235
  },
  "categories": [
   {
@@ -60,6 +60,60 @@ window.WAICO = {
   }
  ],
  "items": [
+  {
+   "id": "3b5df269ac15",
+   "title": "China Deepens Energy and AI Ties Across Central Asia",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQckZoNkJFMURWRENOT1dIZUh4OEZVakIwQm1MUkdNeEZadlgwaWFuVWZ2d2lLZk1CM0lmcE9Ea2dfTHVBZTJ3Vm1Fd3RoX1FfeXBHMXRtVkI5YlI3bWNOY0EycmFkZHVqRVVvVzhEUHJiWmxtVzRuWWpHOWJCMGxIX0Rnal9DX3N0Vm9GYU4wQ1BYRXZGMG81blBHWQ?oc=5",
+   "outlet": "Dosya Haber",
+   "outlets": [
+    "Dosya Haber"
+   ],
+   "published": "2026-12-09T21:17:55Z",
+   "first_seen": "2026-12-10T03:33:42Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
+   "id": "0e88b63cefef",
+   "title": "Georgia May Join AI Organization Featuring China, Russia, and Iran, but No Western Nations",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd3RndEFlM0wtazhnZ0ZFejllQkZrSnpGNVBKc09aZlBTWjB2alJBVmU0dkdmTGtmX3pzbFZIbzl0MW5ZU184UEJpakIzbHNiYmdQMmZ3dWNsME1KY2lseGlKZW1WcVdMdGNzRGt4RGY2MDNoMGNOelk5dWhKRkRWVldzRmRWa3JZZXhYODJhUWpjNzdHMVB5ODFyZllQdFJUMkx2RE1YSUtMSjNUUVdRVnJWRzZFX0ZHU1k3ekNXMNIBxAFBVV95cUxPbWRPbzd2V2NjWDN0cmhZZlRpckxOZUFWX3BRTDdUM3h6OWl5U0sxZUNoZkI1TmxSemdXb1JuQTNqdU9EM19TMklkbnZkLTVOaVRONFZ2bGFRYkVkdDkwdlZrTmlteU5hOENkR3JSZmtILW5xYWY3c0xHU3ZzZHA5NkRmeXNoU3FPY3I1dFNNMlBmWkpWUzRyemU0WGFtUDk2cVlaVWs5MTRQYXlGWnZ3bWxlaWtKZmxVbEVzR0c3LXJGdWww?oc=5",
+   "outlet": "SOVA",
+   "outlets": [
+    "SOVA"
+   ],
+   "published": "2026-12-09T11:28:52Z",
+   "first_seen": "2026-12-10T03:33:42Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "membership",
+    "analysis"
+   ],
+   "matched": {
+    "membership": [
+     "join"
+    ],
+    "analysis": [
+     "Western"
+    ]
+   }
+  },
   {
    "id": "838cb555173c",
    "title": "Georgia Considers Joining China-Based International AI Organization",
