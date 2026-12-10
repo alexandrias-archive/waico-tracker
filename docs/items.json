@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-10T03:33:42Z",
+ "generated": "2026-12-10T23:27:27Z",
  "stats": {
-  "last_run_new": 2,
+  "last_run_new": 4,
   "by_source": {
    "google_news": 64
   },
-  "total": 235
+  "total": 239
  },
  "categories": [
   {
@@ -60,6 +60,117 @@
   }
  ],
  "items": [
+  {
+   "id": "af2ab8e5529d",
+   "title": "Georgia joins China-initiated organisation on AI: what does it mean?",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZWVtOHNsaE5UYk1uRXRpcy1oWlBEUlBVMnFxdVlhN2JldkYwRnUwSUtxQnRRd1FtOG1hVmRXQlluNEtWb2RjQVJ4Sm9LTkE0OVlKbTlWWEFKUnEySDlvcDRDOEJoOTRfeUc0VVAtQUNQSElwQmtWdDJKZ3lDUDNWRERGNENaYTR6LXRIMENjM1JFdw?oc=5",
+   "outlet": "JAMnews",
+   "outlets": [
+    "JAMnews"
+   ],
+   "published": "2026-12-10T09:59:19Z",
+   "first_seen": "2026-12-10T23:27:27Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "membership"
+   ],
+   "matched": {
+    "membership": [
+     "joins"
+    ]
+   }
+  },
+  {
+   "id": "4de9a85d976e",
+   "title": "2027 世界人工智能程式设计大赛（WAIPC）启动仪式暨全球发布会在港举行",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56ZEo2RFh6Y2ptWWo5NUN2MzlzQ1N4XzdlaFIzMmx5Y0FFLWNzSFdNMDdFN2hnLXVXVFdzZjNRZ3ZwVFViR2Y2OEhmb3I?oc=5",
+   "outlet": "凤凰网科技",
+   "outlets": [
+    "凤凰网科技"
+   ],
+   "published": "2026-12-10T09:30:20Z",
+   "first_seen": "2026-12-10T23:27:27Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution",
+    "events"
+   ],
+   "matched": {
+    "institution": [
+     "启动"
+    ],
+    "events": [
+     "仪式"
+    ]
+   }
+  },
+  {
+   "id": "5ee64673b934",
+   "title": "Georgia joins AI organization created at China's initiative",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc0luWGFybUpKX0Z0Tjk2b2h4OGlqM1J4NFRxc05RZXBFcXlrd010aEhhMzM0dXdwMnNLUWloOVctRHk5ajBNa21ZRE02ZTlVZXMyYTBobzJhYXF2SmhfLXhNcWQ4b3d5U3pyT0w2VTBRYmpaTTN0em1TdTZfQ2FmX1hTZmttbHBtT25yMmN6ckJOZEZhY0swZmZiY2RudUVDbG5Ncw?oc=5",
+   "outlet": "1News.az",
+   "outlets": [
+    "1News.az"
+   ],
+   "published": "2026-12-10T09:06:13Z",
+   "first_seen": "2026-12-10T23:27:27Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "membership"
+   ],
+   "matched": {
+    "membership": [
+     "joins"
+    ]
+   }
+  },
+  {
+   "id": "b25e7eb61ec8",
+   "title": "世界人工智能大会今揭幕 诺奖得主肯定港科研实力",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xeHlSaW1wcmZqRjBsX2hMYjQ0eGNzcGI5Tndkd1M4eDNrYU4tbEs1aWFfMDN0R3p1VW4wMk9jejYwLUlQNkt2X0JTQWl0QVJteTFLag?oc=5",
+   "outlet": "https://www.hkong.cn/",
+   "outlets": [
+    "https://www.hkong.cn/"
+   ],
+   "published": "2026-12-10T03:30:00Z",
+   "first_seen": "2026-12-10T23:27:27Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "events"
+   ],
+   "matched": {
+    "events": [
+     "世界人工智能大会",
+     "大会"
+    ]
+   }
+  },
   {
    "id": "3b5df269ac15",
    "title": "China Deepens Energy and AI Ties Across Central Asia",
@@ -149,7 +260,8 @@
    "outlet": "光明网",
    "outlets": [
     "光明网",
-    "凤凰网"
+    "凤凰网",
+    "中国网新闻中心"
    ],
    "published": "2026-12-07T13:31:23Z",
    "first_seen": "2026-12-08T02:31:03Z",
@@ -516,7 +628,8 @@
    "outlet": "Sohu",
    "outlets": [
     "Sohu",
-    "新华网"
+    "新华网",
+    "见道网"
    ],
    "published": "2026-12-04T12:47:42Z",
    "first_seen": "2026-12-04T21:09:24Z",
