@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-10T23:27:27Z",
+ "generated": "2026-12-11T15:42:58Z",
  "stats": {
-  "last_run_new": 4,
+  "last_run_new": 3,
   "by_source": {
-   "google_news": 64
+   "google_news": 74
   },
-  "total": 239
+  "total": 242
  },
  "categories": [
   {
@@ -60,6 +60,63 @@ window.WAICO = {
   }
  ],
  "items": [
+  {
+   "id": "29dcf9da23a3",
+   "title": "Civic IDEA: The ratification of the agreement \"On the Establishment of the World Artificial Intelligence Cooperation Organization\" reflects another manifestation of a foreign policy shift and raises serious questions",
+   "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQYmZiV1puWFZvMld4S1VGajlfWkx2QUo4UG1pYzVReTRxYlhISmQ3SENvLUdYbDg0STdmY3FQeHg0VnJITVdwOWRSVTJOek1QZS1iV3J0NUFldHJJWGtRU1VKUWF3d3BHVEg5cEwwdURJN1pwbHlCX1VVZEk2Nmc3QWR3OGYwd21sX2xJcGgweFQ3SHpDTlNFREM0UXF4NE9ndDk5Sl9VTU9iWVRMUjQtNXJ3MHZMelNpeGQxNkJXaktHRGppS1RESDdkd0ZHLVExVTVCQkR5SEFjdXUyVnpLckxpLVM4bGRMUGpCM0hIaFBhQ25TS1hJRmFSRm05dXhJTFBrcnFvTnUyelVzQ0UyeUhVUXB0VWVGdmtvbVNjbU1KZmhoMVpYeEkzWG5QemdHQ2pxRkVkRllyTWdaTGU5aXVQakt6T09ubTEwVWlYalV2cG5FZi1EODdXbUpyQTdvNjk3c3BqQ1ZWYXNSdWplMkNZT2c?oc=5",
+   "outlet": "ინტერპრესნიუსი",
+   "outlets": [
+    "ინტერპრესნიუსი"
+   ],
+   "published": "2026-12-11T07:37:00Z",
+   "first_seen": "2026-12-11T15:42:58Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "membership",
+    "institution"
+   ],
+   "matched": {
+    "membership": [
+     "ratif*"
+    ],
+    "institution": [
+     "establish*"
+    ]
+   }
+  },
+  {
+   "id": "0f6bdb089123",
+   "title": "上汽通用五菱智能岛制造体系获评颁联合国工发组织“全球人工智能制造标杆”案例证书！",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qcjZWSTFEV05IRmQ4WUpVZUMtWXZZeHVRQWlyN0Y3SG4wRXFRRVhsYlo3WkhfZWJ6WVFSRE9rTWpCanNqSUhVOTFCMDNtU01ldFBrZ3d3M19qOXA4YTlmc1BnQjBZLVk?oc=5",
+   "outlet": "泰山财经",
+   "outlets": [
+    "泰山财经"
+   ],
+   "published": "2026-12-11T02:29:36Z",
+   "first_seen": "2026-12-11T15:42:58Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "governance"
+   ],
+   "matched": {
+    "governance": [
+     "联合国"
+    ]
+   }
+  },
   {
    "id": "af2ab8e5529d",
    "title": "Georgia joins China-initiated organisation on AI: what does it mean?",
@@ -172,6 +229,27 @@ window.WAICO = {
    }
   },
   {
+   "id": "0d9d80d731c7",
+   "title": "世界人工智能合作组织获批 6G与AI融合部署推进 科创创业人工智能ETF易方达（159140）景气度攀升",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9RdjdKYTc0QmItVEFFWUVLdER3SEswMFAzZ1dZcmtqZFhTSmM3dkI0YmYzM1huZUJvM0w3VkxNVDl1U3Zpbnl5Yi1ObGlHQmJ6cG8w?oc=5",
+   "outlet": "FX168财经",
+   "outlets": [
+    "FX168财经"
+   ],
+   "published": "2026-12-10T03:04:28Z",
+   "first_seen": "2026-12-11T15:42:58Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
    "id": "3b5df269ac15",
    "title": "China Deepens Energy and AI Ties Across Central Asia",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQckZoNkJFMURWRENOT1dIZUh4OEZVakIwQm1MUkdNeEZadlgwaWFuVWZ2d2lLZk1CM0lmcE9Ea2dfTHVBZTJ3Vm1Fd3RoX1FfeXBHMXRtVkI5YlI3bWNOY0EycmFkZHVqRVVvVzhEUHJiWmxtVzRuWWpHOWJCMGxIX0Rnal9DX3N0Vm9GYU4wQ1BYRXZGMG81blBHWQ?oc=5",
@@ -261,7 +339,8 @@ window.WAICO = {
    "outlets": [
     "光明网",
     "凤凰网",
-    "中国网新闻中心"
+    "中国网新闻中心",
+    "紫牛新闻"
    ],
    "published": "2026-12-07T13:31:23Z",
    "first_seen": "2026-12-08T02:31:03Z",
