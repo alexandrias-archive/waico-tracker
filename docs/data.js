@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-11T15:42:58Z",
+ "generated": "2026-12-12T09:54:05Z",
  "stats": {
-  "last_run_new": 3,
+  "last_run_new": 2,
   "by_source": {
-   "google_news": 74
+   "google_news": 72
   },
-  "total": 242
+  "total": 244
  },
  "categories": [
   {
@@ -118,6 +118,31 @@ window.WAICO = {
    }
   },
   {
+   "id": "f3dcdd594ef7",
+   "title": "人工智能风险治理的挑战、实践与建议",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DSXJMcWpORmNGRHliRlJ6YzNJSFplVGdjNzN4cWptTUVDQzNLVjVVWWEySHd1S1g1VE9DYnVaLXRXYkt2VUxfakgyMkpfUQ?oc=5",
+   "outlet": "安全内参",
+   "outlets": [
+    "安全内参"
+   ],
+   "published": "2026-12-10T12:10:03Z",
+   "first_seen": "2026-12-12T09:54:05Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "governance"
+   ],
+   "matched": {
+    "governance": [
+     "治理"
+    ]
+   }
+  },
+  {
    "id": "af2ab8e5529d",
    "title": "Georgia joins China-initiated organisation on AI: what does it mean?",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZWVtOHNsaE5UYk1uRXRpcy1oWlBEUlBVMnFxdVlhN2JldkYwRnUwSUtxQnRRd1FtOG1hVmRXQlluNEtWb2RjQVJ4Sm9LTkE0OVlKbTlWWEFKUnEySDlvcDRDOEJoOTRfeUc0VVAtQUNQSElwQmtWdDJKZ3lDUDNWRERGNENaYTR6LXRIMENjM1JFdw?oc=5",
@@ -199,6 +224,38 @@ window.WAICO = {
    "matched": {
     "membership": [
      "joins"
+    ]
+   }
+  },
+  {
+   "id": "5b624b826f07",
+   "title": "Georgia Joins China-Initiated AI Organization Amid Concerns Over Safeguards",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GX1BDTTQ4WmtjOXcwOThZLUc4bjlrTkFZMnZfbnp0ai1XLUx5eGdMc2ZKWVpPUVBsQkFZeXVYUWdpbW5qa1Nv0gFMQVVfeXFMTkYzdXd1Rm4wQkxGZFQtbElyQ2NGdTNLNjVmN0ZqN3BQQlVlVE5KVWJoQjhiWkNNaXgyNXVXMGlVelZuWmxTM2o1QU5qbA?oc=5",
+   "outlet": "Civil Georgia",
+   "outlets": [
+    "Civil Georgia"
+   ],
+   "published": "2026-12-10T08:00:00Z",
+   "first_seen": "2026-12-12T09:54:05Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "membership",
+    "analysis"
+   ],
+   "matched": {
+    "membership": [
+     "joins"
+    ],
+    "analysis": [
+     "concern*"
     ]
    }
   },
