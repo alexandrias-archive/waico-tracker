@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-12T09:54:05Z",
+ "generated": "2026-12-13T04:51:54Z",
  "stats": {
-  "last_run_new": 2,
+  "last_run_new": 0,
   "by_source": {
-   "google_news": 72
+   "google_news": 71
   },
   "total": 244
  },
@@ -205,7 +205,8 @@
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNc0luWGFybUpKX0Z0Tjk2b2h4OGlqM1J4NFRxc05RZXBFcXlrd010aEhhMzM0dXdwMnNLUWloOVctRHk5ajBNa21ZRE02ZTlVZXMyYTBobzJhYXF2SmhfLXhNcWQ4b3d5U3pyT0w2VTBRYmpaTTN0em1TdTZfQ2FmX1hTZmttbHBtT25yMmN6ckJOZEZhY0swZmZiY2RudUVDbG5Ncw?oc=5",
    "outlet": "1News.az",
    "outlets": [
-    "1News.az"
+    "1News.az",
+    "شبكة تواصل الإخبارية"
    ],
    "published": "2026-12-10T09:06:13Z",
    "first_seen": "2026-12-10T23:27:27Z",
