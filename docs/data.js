@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-13T04:51:54Z",
+ "generated": "2026-12-13T22:10:49Z",
  "stats": {
-  "last_run_new": 0,
+  "last_run_new": 1,
   "by_source": {
-   "google_news": 71
+   "google_news": 60
   },
-  "total": 244
+  "total": 245
  },
  "categories": [
   {
@@ -60,6 +60,27 @@ window.WAICO = {
   }
  ],
  "items": [
+  {
+   "id": "c187e74f89e1",
+   "title": "Who will control the future of AI?",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFSkZaUXlEbERRTmpyd0FxM0dKMWxKcDZaU2lDVi1XYXdhRkRrSUg1Q2ZGaFBQN3pRa1dQNExDSjJLQmN5Z1RhY1VNSjJZX2tPWmFZSXdoNHNWeThqelREdjAxVGZ0dw?oc=5",
+   "outlet": "Explained PH",
+   "outlets": [
+    "Explained PH"
+   ],
+   "published": "2026-12-12T00:37:59Z",
+   "first_seen": "2026-12-13T22:10:49Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-GB"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
   {
    "id": "29dcf9da23a3",
    "title": "Civic IDEA: The ratification of the agreement \"On the Establishment of the World Artificial Intelligence Cooperation Organization\" reflects another manifestation of a foreign policy shift and raises serious questions",
