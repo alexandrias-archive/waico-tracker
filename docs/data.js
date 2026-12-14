@@ -1,9 +1,9 @@
 window.WAICO = {
- "generated": "2026-12-13T22:10:49Z",
+ "generated": "2026-12-14T14:50:29Z",
  "stats": {
-  "last_run_new": 1,
+  "last_run_new": 0,
   "by_source": {
-   "google_news": 60
+   "google_news": 44
   },
   "total": 245
  },
@@ -74,7 +74,9 @@ window.WAICO = {
    "summary": "",
    "focus": "search",
    "found_via": [
-    "google_news:en-GB"
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
    ],
    "categories": [
     "other"
