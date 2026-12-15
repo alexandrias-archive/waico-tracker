@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-14T14:50:29Z",
+ "generated": "2026-12-15T14:23:10Z",
  "stats": {
-  "last_run_new": 0,
+  "last_run_new": 1,
   "by_source": {
-   "google_news": 44
+   "google_news": 52
   },
-  "total": 245
+  "total": 246
  },
  "categories": [
   {
@@ -61,6 +61,36 @@
  ],
  "items": [
   {
+   "id": "21e85d2e763e",
+   "title": "弥合智能鸿沟 完善治理规则（聚焦G20①）",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTWo2ZkVxMTJLLVN0c2NwLXB0R1JkcGR0VklVVVJaWEpOR2ljR3NPRDRXTE83Rmc4QUN6LWZZT2JFLTZBbE9iTHJnRm94T01FX0lRdVRzdjNBeTFtMlNaX0UtclZsYTRjbjNlUlJKWlZZWGVzaEg1NjVsZHVNanE2N0N2WW1pLUhZcU5qUA?oc=5",
+   "outlet": "Sohu",
+   "outlets": [
+    "Sohu"
+   ],
+   "published": "2026-12-15T00:52:01Z",
+   "first_seen": "2026-12-15T14:23:10Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "governance",
+    "global_south"
+   ],
+   "matched": {
+    "global_south": [
+     "智能鸿沟"
+    ],
+    "governance": [
+     "治理",
+     "规则"
+    ]
+   }
+  },
+  {
    "id": "c187e74f89e1",
    "title": "Who will control the future of AI?",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBFSkZaUXlEbERRTmpyd0FxM0dKMWxKcDZaU2lDVi1XYXdhRkRrSUg1Q2ZGaFBQN3pRa1dQNExDSjJLQmN5Z1RhY1VNSjJZX2tPWmFZSXdoNHNWeThqelREdjAxVGZ0dw?oc=5",
@@ -76,7 +106,8 @@
    "found_via": [
     "google_news:en-GB",
     "google_news:en-KE",
-    "google_news:en-NG"
+    "google_news:en-NG",
+    "google_news:en-US"
    ],
    "categories": [
     "other"
