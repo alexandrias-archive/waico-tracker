@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-16T08:47:37Z",
+ "generated": "2026-12-16T21:21:56Z",
  "stats": {
-  "last_run_new": 20,
+  "last_run_new": 4,
   "by_source": {
-   "google_news": 102
+   "google_news": 82
   },
-  "total": 266
+  "total": 270
  },
  "categories": [
   {
@@ -60,6 +60,70 @@
   }
  ],
  "items": [
+  {
+   "id": "44f88bd8182a",
+   "title": "Xi Jinping Calls for Inclusive Global AI and Open Science Cooperation at G20 Summit",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTmo3ZGlrUE1lVmNpUnM5Z3JQMmszODZKSXpid3dSTVBhM2hjeHZCbkFiSU5YRW5EcFFNTkk3UkJpX2xuLWlGU0s4aV9yLXVGUkZ3MlFQMUJkaGRPZWFUVXlfLUp2QkFTNm1HdG15VlBod2ExV3F2UU1HdFBqemw2Wjh0WDZla3VmVFRPTHNmaWVCRkJua0YyaWJOWW5UNVdsQmtyTUtvZmtZSEIwTU50dldTSTBHTi1fZnlz?oc=5",
+   "outlet": "citybuzz -",
+   "outlets": [
+    "citybuzz -"
+   ],
+   "published": "2026-12-16T17:48:29Z",
+   "first_seen": "2026-12-16T21:21:56Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "official",
+    "global_south",
+    "events"
+   ],
+   "matched": {
+    "official": [
+     "Xi Jinping",
+     "Xi"
+    ],
+    "global_south": [
+     "inclusive"
+    ],
+    "events": [
+     "summit*"
+    ]
+   }
+  },
+  {
+   "id": "d08fca0c1290",
+   "title": "Indonesia eyes WAICO leadership role to advance AI, chip industries",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMWg3OUhJQTg5RTBEQnVEZFFmNnEyVEl5eW40Z2p1cjB4TlZKcVBPeXVsZWNVZXNHNndrY1J1ei1pLWI5MUN4SzhvRXlSb196dWlWS1RlVTRvd1hyaU44TnRvdDZsRTl0LTlURWFPUWxMMmpJam13UHRyTG41UGpvV25tX01xLXY5Y1lDcGF1VHdmcXNPOTBsdXBpU2s4TTBuTzdBNVp5SGg4N2pM0gGsAUFVX3lxTE0xaDc5SElBODlFMERCdURkUWY2cTJUSXl5bjRnanVyMHhOVkpxUE95dWxlY1Vlc0c2d2tjUnV6LWktYjkxQ3hLOG9FeVJvX3p1aVZLVGVVNG93WHJpTjhOdG90NmxFOXQtOVRFYU9RbEwyaklqbXdQdHJMbjVQam9Xbm1fTXEtdjljWUNwYXVUd2Zxc085MGx1cGlTazhNMG5PN0E1WnlIaDg3akw?oc=5",
+   "outlet": "ANTARA News",
+   "outlets": [
+    "ANTARA News"
+   ],
+   "published": "2026-12-16T14:39:21Z",
+   "first_seen": "2026-12-16T21:21:56Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "tech_industry"
+   ],
+   "matched": {
+    "tech_industry": [
+     "chip*",
+     "industr*"
+    ]
+   }
+  },
   {
    "id": "c13e3b212eb4",
    "title": "China, Brazil to deepens cooperation on AI, minerals and satellite communications at G20 Summit",
@@ -380,6 +444,64 @@
    }
   },
   {
+   "id": "5dc781c78f1a",
+   "title": "習近平 G20講話 倡建世界 AI 合作組織、籲創新領域避免「馬太效應」",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lOVNBaVRvNkRWaXpYa0U4c1RXQWdJd2g2TnZ4V2d2MnZHYjUyZlNRTThWb3ItNjdjcXVabEJiaURoR2F2dWVpTHZUM3AxWmNnR0Rvc0JqSEE3UWlmN1dqalhoNkNEUlF4OG5jcGs2YVFNZy1SR2fSAV9BVV95cUxPTzJ3XzdnODFqTVFJdWYtYjk1OWdfMFZnaEJlWkNOUjZxUFliNlZYZ01Sd3V4allYS2p4ZndrY3ZxS1UtOW1CVllhZEJfYVo4LW5JWFJaLU5McnlTUjVQSQ?oc=5",
+   "outlet": "經濟日報",
+   "outlets": [
+    "經濟日報"
+   ],
+   "published": "2026-12-16T00:44:24Z",
+   "first_seen": "2026-12-16T21:21:56Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-TW",
+    "google_news:zh-HK"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
+   "id": "2440c9b94339",
+   "title": "Xi Invites G20 to Join WAICO: Said vs Reported on EU, UK",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQk0wNmQxQ2ZnNEtMc2hhZ01acGJsX2plRGNVOWhqRG1QNGpfUDU5QjhfR3hHRk9OQjdvS0lQdDRTM0NIckc5LWk3bEZQcmJGczZ3QW1GRWxQOGpfeTVrVnRmWmZEVmxoVERiVG5obTZoNUpxdHVzMDZuNWJUcXBwUEdjbHY3RUVPcVJYY0dST1FMYU43TE16UGVEQW1iamZkN3YwSGE0VXpTbjNVMjFhbWlqYXFCZW5USEdHVlQwNkx2eHct?oc=5",
+   "outlet": "explainx.ai",
+   "outlets": [
+    "explainx.ai"
+   ],
+   "published": "2026-12-16T00:00:00Z",
+   "first_seen": "2026-12-16T21:21:56Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "membership",
+    "official",
+    "analysis"
+   ],
+   "matched": {
+    "membership": [
+     "join"
+    ],
+    "official": [
+     "Xi"
+    ],
+    "analysis": [
+     "EU"
+    ]
+   }
+  },
+  {
    "id": "82a6a13d3518",
    "title": "Xi says China and US open AI dialogue channel, urges access for poorer nations",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWXdiclJGdlpncDhXaWtrN1IySlk2Ri1mX3RNZERiWEdxNFY0OTJ5b2VsNk5aT1RUN2Zya1hRMmwwOGQ5QUZiWV8yUHdocGRIM25oS2RSVEVvSzdRZVJJalZWRThHdzRjc0ZHLXBXanotLU1SUjBkV1didC1fVTFWanRVMjRxc00y0gGcAUFVX3lxTE44b2hoVUpXLVFWbG9PZFlfUk84azJXeXQ4M211bGh0c3FWWV9DcWM4UzVreV95VTUtdWZ3UDdMZFlhdnlDRUtiS1NGazdFUE05Si1pWTU1bHNCaG00bmcxek1LeW5RdXF6ME15S0hHMXc0T3d5WFpHSDZwaUhCdFlCRUxTRHhWWURabHZBN1hCMjVwZ2hiYUFzb1Q2Tg?oc=5",
@@ -474,7 +596,8 @@
    "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxQdmMweWYzbV95Unp2YWs4R2FIbnU4TG9xc29XN3FLbDZaMlg5R2VlRXJHekhXdEZYQ0JhSFpOSm5jdkcxZ3ZPTnlCOHJxVG8yeFNIYi01TlpUQU1VOUpsUXI1MmlhR2t6S1A2eXc1cEU4enlCTGctcW1IMmNzWE8wUmRyMGhncGlCdG1EZS1GaTZaQXhTUXNVMnIxZm5rZFVxaVVFbVJuUnBPcHVQVTJpNHRhaDM5MC1lQlp2alZpMVYtbnQ2NzR2Tkl5bk4tM0ViaXJfbVNJSlNGY2wwOURVdExFM1lLNDhQMDNBVHdMUnRFcWtxTHVVdzE5YnFKT21GblVBdldOeW5uU2h2TDQyWXNFWUhZN0szVjFtQXVYOUtMMHI0dVpLM0F6bkRlTmJ2dUtJYTQ0RXQzNVg4MWJuWndnb1lOYWtodWtxM2x0Wl9STW1IOUVvdGlheFk3YllucU16V1dYU2tmOTQwcjk2SjktMGhPcmdqTVUtR3UxTnJzb093dTd4OHlNWV9QTF9Cd0E?oc=5",
    "outlet": "星島頭條",
    "outlets": [
-    "星島頭條"
+    "星島頭條",
+    "singtao.ca"
    ],
    "published": "2026-12-15T23:32:03Z",
    "first_seen": "2026-12-16T08:47:37Z",
