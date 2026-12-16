@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-15T14:23:10Z",
+ "generated": "2026-12-16T08:47:37Z",
  "stats": {
-  "last_run_new": 1,
+  "last_run_new": 20,
   "by_source": {
-   "google_news": 52
+   "google_news": 102
   },
-  "total": 246
+  "total": 266
  },
  "categories": [
   {
@@ -60,6 +60,615 @@ window.WAICO = {
   }
  ],
  "items": [
+  {
+   "id": "c13e3b212eb4",
+   "title": "China, Brazil to deepens cooperation on AI, minerals and satellite communications at G20 Summit",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZldvUU1yVTRVWEU1aXJ6cTRLcE41eXREaEd1M1YzVk9VSFRFcjFub1JOVVVKWEt2MFlRclFYV2F6elhmZXVlaHkzSFlmQkNlYkNuXzJRU09PYVNUOEMtVnl4VGR2anBabDNsY3I3bE5mWDM2Y2JNSXB5a1pyV1FBTnJvS0pXeE0wT29vdEVtcm9kZnVVS0dFOF9yUXN2OEhxOFhGc1ZiU2RWSXJZVXdSYWMzUEl5X1VmeWlneTlLRDVaQkN5eXc?oc=5",
+   "outlet": "Connected to India",
+   "outlets": [
+    "Connected to India"
+   ],
+   "published": "2026-12-16T06:52:27Z",
+   "first_seen": "2026-12-16T08:47:37Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "events"
+   ],
+   "matched": {
+    "events": [
+     "summit*"
+    ]
+   }
+  },
+  {
+   "id": "173fdbb3e793",
+   "title": "Xi finds opening among U.S. allies in strategy to shape AI rules",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcDJQblduRU5ySHMzV2ZJcXN2dHdRMUtQdG1pNUZpdkVKd3pxVUQ4VmVhUGJDV0FMcll5YldsaERUaFV3NEFXVkFLTms1cTV3VkNBTUNwZUZDZnRPZlI0Nlo1WmIzcjdsNTZJVzVOeE14eW9yLURZRGVkLTM0dWx0TXYyZktLcVhFMWdNeWowYUZQclhMQ0Q3anZvbw?oc=5",
+   "outlet": "The Japan Times",
+   "outlets": [
+    "The Japan Times"
+   ],
+   "published": "2026-12-16T04:57:00Z",
+   "first_seen": "2026-12-16T08:47:37Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "official",
+    "governance",
+    "analysis"
+   ],
+   "matched": {
+    "official": [
+     "Xi"
+    ],
+    "governance": [
+     "rules"
+    ],
+    "analysis": [
+     "U.S."
+    ]
+   }
+  },
+  {
+   "id": "7ef2aba598dc",
+   "title": "习近平倡建世界人工智能合作组织 吁G20维护全球能源市场稳定",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1pRlpnVlRUSGlUYzkwbzJlSmJKZUpjaXUyajhtT2xfV3Q5dWRFZU5OVkdSX2NsOV9zSUdWUTlveWczYUtUYXJHNXlhcEt6MDBTeDRDMFcyVzdCWE9yVm92TkRwa0Jjc1lFbGVn?oc=5",
+   "outlet": "e南洋",
+   "outlets": [
+    "e南洋"
+   ],
+   "published": "2026-12-16T04:54:02Z",
+   "first_seen": "2026-12-16T08:47:37Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "official"
+   ],
+   "matched": {
+    "official": [
+     "习近平"
+    ]
+   }
+  },
+  {
+   "id": "ad0533a73231",
+   "title": "Trump, Xi and Europeans differ over global AI rules",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLTYzWDR2aTdfQ2wzOG16OUNGd3JHTFhuOEZCd1JsMERCNGZ1cHQyZThNU3hqNC1IOG5ZMmsyZU5QaTZkWU5TeDFLZERWeW1lOHBzbGZ0dUlsTHQ1MnZiQTRsWkNkdWdFZ0xXaXg2LXM1QU85TVh6a25URHJucmRka0RCZk0zUGNxeGY3NnNZUlA?oc=5",
+   "outlet": "WKZO",
+   "outlets": [
+    "WKZO"
+   ],
+   "published": "2026-12-16T02:50:34Z",
+   "first_seen": "2026-12-16T08:47:37Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "official",
+    "governance",
+    "analysis"
+   ],
+   "matched": {
+    "official": [
+     "Xi"
+    ],
+    "governance": [
+     "rules"
+    ],
+    "analysis": [
+     "Europe*"
+    ]
+   }
+  },
+  {
+   "id": "fa97403dd8e6",
+   "title": "G20 \"Doral Declaration\" Leaves AI Regulation to Individual Nations; U.S. and China Discuss Safeguards Only",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rNDZUSGVlSk82bGxkejZhSGowMEhTckFmOG1CT1RzVHZPLWo0Z2ttM3BUUDc0eFFWVUVuZzc0UjJQckp1cVlpdXNjOXNCNkpjWFBSU3EzTnkxS1lYWXlZYTFUcDVQMlM4LU8wRDNkcTI1b3YxeFE?oc=5",
+   "outlet": "BigGo Finance",
+   "outlets": [
+    "BigGo Finance"
+   ],
+   "published": "2026-12-16T02:25:00Z",
+   "first_seen": "2026-12-16T08:47:37Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "governance",
+    "analysis"
+   ],
+   "matched": {
+    "governance": [
+     "regulat*"
+    ],
+    "analysis": [
+     "U.S."
+    ]
+   }
+  },
+  {
+   "id": "556db192b75b",
+   "title": "AI Guardrails, Trade Truce on Agenda for U.S.-China Summit; Talks Face Rocky Road (Roundup)",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9IZjhiczU1b2hPT1dHSE14T3JhLXZmcUhxMF9qUVI1U2FDM1llSXN2V243Z0thbHhOTy05S0FrQmE1aURRbnNNNHJ0VzFXN0tUejVyYlhGUEhsdzBweFhBZlQxTGE?oc=5",
+   "outlet": "아시아경제",
+   "outlets": [
+    "아시아경제"
+   ],
+   "published": "2026-12-16T02:10:39Z",
+   "first_seen": "2026-12-16T08:47:37Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "events",
+    "analysis"
+   ],
+   "matched": {
+    "events": [
+     "summit*"
+    ],
+    "analysis": [
+     "U.S."
+    ]
+   }
+  },
+  {
+   "id": "6440c1c223d8",
+   "title": "Xi at G20 Urges US Allies to Join China-Led WAICO in Bid to Shape Global AI Rules",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKSlFoSndiNlllYmxJLW9nVzV4c2x6aG9kRmJYWUEyS1dadnpyenJaZWxKMGplZEEyeWNITjdCd3ZhX2h3cGM4c2tQR191aUQ3U3dVSA?oc=5",
+   "outlet": "bloomingbit",
+   "outlets": [
+    "bloomingbit"
+   ],
+   "published": "2026-12-16T02:02:25Z",
+   "first_seen": "2026-12-16T08:47:37Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "membership",
+    "official",
+    "governance",
+    "analysis"
+   ],
+   "matched": {
+    "membership": [
+     "join"
+    ],
+    "official": [
+     "Xi"
+    ],
+    "governance": [
+     "rules"
+    ],
+    "analysis": [
+     "US"
+    ]
+   }
+  },
+  {
+   "id": "6fb6f65a04df",
+   "title": "Xi Jinping: \"AI Must Not Become a Monopoly of Wealthy Nations... Establishing AI Dialogue Channel with the US\"",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wcXEySk9MWTVzeVl3OXhjRUsxNkRpTUF1bE5tMVBmNWlVS19HMU5VUWFHYXRlYXZYaXN0MllDQ01jWWx5YXV2YXFXZkZxeDVWdlhHWFNPR1R1elBEWXh1MEthelVVM0p0cS1qQkhn?oc=5",
+   "outlet": "news.sbs.co.kr",
+   "outlets": [
+    "news.sbs.co.kr"
+   ],
+   "published": "2026-12-16T01:51:12Z",
+   "first_seen": "2026-12-16T08:47:37Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "official",
+    "institution",
+    "analysis"
+   ],
+   "matched": {
+    "institution": [
+     "establish*"
+    ],
+    "official": [
+     "Xi Jinping",
+     "Xi"
+    ],
+    "analysis": [
+     "US"
+    ]
+   }
+  },
+  {
+   "id": "3de50935d0ae",
+   "title": "Xi Calls on US Allies to Help Shape Global AI Rules",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNUFqaUJ4VkdpMi1LUkJUS0wxNm55VjNfS1RQMm5MbEdpMUZuZXhEUTZCQ3NtY0pXUEdxY0txMlZ2cGtGdjhtY2pmRHJYeFRhbkNyUVFrSHlPbUlCWFk1NTYwcDBzTmI4SThhb29CTk45ZXNZR0RZUW1tUFRUcDc2UlRkdTdhS1N1czFMdEU1RF9LS1dvN00yODFRRFBmc1EwWG5UZkRCZGhwbUUzNl9EdmhtOVNuWDIxcW1NT0lR?oc=5",
+   "outlet": "Bloomberg",
+   "outlets": [
+    "Bloomberg"
+   ],
+   "published": "2026-12-16T01:07:00Z",
+   "first_seen": "2026-12-16T08:47:37Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "official",
+    "governance",
+    "analysis"
+   ],
+   "matched": {
+    "official": [
+     "Xi"
+    ],
+    "governance": [
+     "rules"
+    ],
+    "analysis": [
+     "US"
+    ]
+   }
+  },
+  {
+   "id": "ac45fd8876f5",
+   "title": "China-Brazil Summit... Expanding Cooperation on AI and Critical Minerals",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA3NzdaZzVJQ2l2c2NVSlpOQnFwSU5LZDRyT3lHbDR2UTRiVFRHOEl6eWE4ODJzN2I4SUpLZ2UtUjBiQmlHc2pSVG45UWNoWlNZbV9oaHhFSWlYVXdXcm5Rb2NB?oc=5",
+   "outlet": "재경일보",
+   "outlets": [
+    "재경일보"
+   ],
+   "published": "2026-12-16T00:50:08Z",
+   "first_seen": "2026-12-16T08:47:37Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "events",
+    "analysis"
+   ],
+   "matched": {
+    "events": [
+     "summit*"
+    ],
+    "analysis": [
+     "critic*"
+    ]
+   }
+  },
+  {
+   "id": "82a6a13d3518",
+   "title": "Xi says China and US open AI dialogue channel, urges access for poorer nations",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWXdiclJGdlpncDhXaWtrN1IySlk2Ri1mX3RNZERiWEdxNFY0OTJ5b2VsNk5aT1RUN2Zya1hRMmwwOGQ5QUZiWV8yUHdocGRIM25oS2RSVEVvSzdRZVJJalZWRThHdzRjc0ZHLXBXanotLU1SUjBkV1didC1fVTFWanRVMjRxc00y0gGcAUFVX3lxTE44b2hoVUpXLVFWbG9PZFlfUk84azJXeXQ4M211bGh0c3FWWV9DcWM4UzVreV95VTUtdWZ3UDdMZFlhdnlDRUtiS1NGazdFUE05Si1pWTU1bHNCaG00bmcxek1LeW5RdXF6ME15S0hHMXc0T3d5WFpHSDZwaUhCdFlCRUxTRHhWWURabHZBN1hCMjVwZ2hiYUFzb1Q2Tg?oc=5",
+   "outlet": "Chosunbiz",
+   "outlets": [
+    "Chosunbiz"
+   ],
+   "published": "2026-12-15T23:48:00Z",
+   "first_seen": "2026-12-16T08:47:37Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "official",
+    "analysis"
+   ],
+   "matched": {
+    "official": [
+     "Xi"
+    ],
+    "analysis": [
+     "US"
+    ]
+   }
+  },
+  {
+   "id": "1e30f0572efe",
+   "title": "习近平：坚持互利共赢，让智能技术安全可靠普惠",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfVWhoRUtRVWU4NmRZT2VuMFFhWXhjTW1nQ2I0RGV0RHhHSUhmTFpMaEd5WFdjOTQtRXR1dHdHQ0JTUC1sM2U1Y1QxUkNpQmt5clJHWV8xYUpuMGFjQTNXR29jWmxicWNVdkE?oc=5",
+   "outlet": "财新",
+   "outlets": [
+    "财新"
+   ],
+   "published": "2026-12-15T23:45:00Z",
+   "first_seen": "2026-12-16T08:47:37Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "official",
+    "global_south",
+    "governance"
+   ],
+   "matched": {
+    "official": [
+     "习近平"
+    ],
+    "global_south": [
+     "普惠"
+    ],
+    "governance": [
+     "安全"
+    ]
+   }
+  },
+  {
+   "id": "55494f31cc69",
+   "title": "G20｜ 习近平倡建世界人工智能合作组织 吁避免科创现「马太效应」",
+   "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxPUkxDeXFrbmZQMFFPcWM0bUkxWkdrQ1A4OU56X001VXpQQ0F6NU93WEd3d19Vei1yTFJwWWQ4T18zdXVSZExtbUNqMTNRaXZSdzVfRjdaVkwtT2Z6MGZOZTRwclVWMjQ2TFV3eWxaVWhHbm03QXZzZ0VHWkZaa0pUdmc4eVVLbjRuOGp6cjQ4YXZwMmc2QnNHWHRkcDBmN3JYOUhvN3VOSmV5WFF1MXJEZ1Zmck9DU095LTdkZjFNZExleldDWjRtZ25PeGF2djdIVF9rOHN6c2ZYS1oyakM5MW5NSlFqZ2hkSlZZcGZFM0pIdXhaaHBzckdQc0c1Ym43MVpja0xaRnpCWjdzeVFIX3dEQTZSTHpLTGx0dUhnLXFiUDJQMzg1ZmpzbF9DMktTT0hSMGpuOGM0R0trNDMwNWVIUGVoYTFSOVppbXlkUmZ6QzZ2WHZKV2ZONlRja3Nna24ySnNqVHJ6T214bmxBcG9sQm1fOXhEUHJzMG80ejZiVmNuamtBcUNJcTlIbVlnZFp5UDBvVnhMR2xq?oc=5",
+   "outlet": "星島頭條",
+   "outlets": [
+    "星島頭條",
+    "加拿大都市网"
+   ],
+   "published": "2026-12-15T23:32:03Z",
+   "first_seen": "2026-12-16T08:47:37Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "official"
+   ],
+   "matched": {
+    "official": [
+     "习近平"
+    ]
+   }
+  },
+  {
+   "id": "01f910c3c73f",
+   "title": "G20｜ 習近平倡建世界人工智能合作組織 籲避免科創現「馬太效應」",
+   "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxQdmMweWYzbV95Unp2YWs4R2FIbnU4TG9xc29XN3FLbDZaMlg5R2VlRXJHekhXdEZYQ0JhSFpOSm5jdkcxZ3ZPTnlCOHJxVG8yeFNIYi01TlpUQU1VOUpsUXI1MmlhR2t6S1A2eXc1cEU4enlCTGctcW1IMmNzWE8wUmRyMGhncGlCdG1EZS1GaTZaQXhTUXNVMnIxZm5rZFVxaVVFbVJuUnBPcHVQVTJpNHRhaDM5MC1lQlp2alZpMVYtbnQ2NzR2Tkl5bk4tM0ViaXJfbVNJSlNGY2wwOURVdExFM1lLNDhQMDNBVHdMUnRFcWtxTHVVdzE5YnFKT21GblVBdldOeW5uU2h2TDQyWXNFWUhZN0szVjFtQXVYOUtMMHI0dVpLM0F6bkRlTmJ2dUtJYTQ0RXQzNVg4MWJuWndnb1lOYWtodWtxM2x0Wl9STW1IOUVvdGlheFk3YllucU16V1dYU2tmOTQwcjk2SjktMGhPcmdqTVUtR3UxTnJzb093dTd4OHlNWV9QTF9Cd0E?oc=5",
+   "outlet": "星島頭條",
+   "outlets": [
+    "星島頭條"
+   ],
+   "published": "2026-12-15T23:32:03Z",
+   "first_seen": "2026-12-16T08:47:37Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-TW",
+    "google_news:zh-HK"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
+   "id": "322aec20c830",
+   "title": "Xi offers to work with other G20 countries to improve global AI safeguards",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNW9yWFhSSVQtbUVON2VaeGxKdkdUT0puRUNmNDNKNkVvMjVoemJBRXpBNUNZckxIZkZiNUFaUzAtbXFtUVc4Z3lLNENjZ2Z6aTRYX2drM3J0U0JNUEYtdlEzbXlLRGQ4dVhObTBkc1BwQTJuVFRSenpQX0NhdGN3bUt0cjA2eExHM19wNFhSbVF4VFlnZV9lVWQta3J2dVg3d0c5YkhCbHZVaFVhbzgwTWdQajhseUt6S3ZmNmNRc0pBb2R0M3RVWtIByAFBVV95cUxPTFpKbGozdm5MODVfelpuZlV5RFpKMTdaRmszMkg4dkhIbTMwT2xxdUE1RXZSdkRhOWlOUU9nRk9zVW9lWGpSSTJnODg0TWZHMTNDUmdHZjRnWGszbkdnVDM0ZGM3VGlTQ29YNUNJNmcxd1h6MENOREdtelRCZU9obFpBMWVXTWhYMGFlOUwxcnBQSi1MeThvU0ZBTmY1dDlfeVBKVlBPOHZhSGNiT0dPOUpRUlJ4N2luSXRXVkpGWjZHdnRlRGM3bA?oc=5",
+   "outlet": "South China Morning Post",
+   "outlets": [
+    "South China Morning Post"
+   ],
+   "published": "2026-12-15T23:14:19Z",
+   "first_seen": "2026-12-16T08:47:37Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "official"
+   ],
+   "matched": {
+    "official": [
+     "Xi"
+    ]
+   }
+  },
+  {
+   "id": "be615a4f39d0",
+   "title": "习近平称中国愿与巴西深化人工智能合作—— 阿纳多卢",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUHZZZDVLYUJJWmQyTHpEZnBRVnF1NXRTQWxuMUhRQ1dlaG9ST3VkU3JKcEtlenJRekJUTExqMlE1ZGtVdnZ0WkQ5X2NRTzRmRV9oWHJGVHd6WGF4RER0cUdBbHByaHJCWmp2WGpQU0YtSnBPYl9pMHFNQkFvWUFuZ0xMeGdPWmtyc2JqWW9qcTZoX2NjeWdMbjNEaVRpbzJ5SkFlTGFIU2ZTQzI2?oc=5",
+   "outlet": "UA.NEWS",
+   "outlets": [
+    "UA.NEWS"
+   ],
+   "published": "2026-12-15T22:40:00Z",
+   "first_seen": "2026-12-16T08:47:37Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "official"
+   ],
+   "matched": {
+    "official": [
+     "习近平"
+    ]
+   }
+  },
+  {
+   "id": "70b6d44d968a",
+   "title": "Xi calls for people-centred AI development at G20",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tV29yU3IydXJBOVR2XzU0SXhKcG1ZRG94X1lrdHNnNFh2SDJuSUJRNGZ6Y3RBbVNTREFmYTNFMmZiZlRaTWstd1dRU0R1cDNVaXFaX0VSb3haVnZMUVFQckZ0WjRadUg5Z0syLU1jRQ?oc=5",
+   "outlet": "香港電台新聞網",
+   "outlets": [
+    "香港電台新聞網"
+   ],
+   "published": "2026-12-15T22:34:00Z",
+   "first_seen": "2026-12-16T08:47:37Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "official"
+   ],
+   "matched": {
+    "official": [
+     "Xi"
+    ]
+   }
+  },
+  {
+   "id": "f2655a359ec3",
+   "title": "China's Xi Jinping: \"'People-Centered' AI Is Important\"... Dialogue Framework Established with U.S.",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01TFRmRmVYRmZRVFBLMnFYWkRDR1drZzNQWmN5eVJpdkduaTRYXzRiRUpSR1BydUJxYVlubEVZcUIxSGR1S1dNSDhfQXh4ZFdVUXNQU1BXNnVBVE1seGFMVmU3NHQ?oc=5",
+   "outlet": "아시아경제",
+   "outlets": [
+    "아시아경제"
+   ],
+   "published": "2026-12-15T21:26:55Z",
+   "first_seen": "2026-12-16T08:47:37Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "official",
+    "institution",
+    "governance",
+    "analysis"
+   ],
+   "matched": {
+    "institution": [
+     "establish*"
+    ],
+    "official": [
+     "Xi Jinping",
+     "Xi"
+    ],
+    "governance": [
+     "framework*"
+    ],
+    "analysis": [
+     "U.S."
+    ]
+   }
+  },
+  {
+   "id": "bfaf197b021c",
+   "title": "中国国家主席习近平：“人工智能应坚持‘以人为本’”……已与美国建立对话机制- 阿视亚经济",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1cVNteDh6b2V6U1E2YVg5RE5OVUMzbmNMRTNCV1pmaFZ4WVJfMjlIaFVDaEgzRmcyUXd2V2tvYnAzY1pmS1pvNGhTSHd0bGJiZlR4bm45Vm4xWERpd1h6WVh5eU0?oc=5",
+   "outlet": "아시아경제",
+   "outlets": [
+    "아시아경제"
+   ],
+   "published": "2026-12-15T21:26:55Z",
+   "first_seen": "2026-12-16T08:47:37Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "official",
+    "analysis"
+   ],
+   "matched": {
+    "official": [
+     "习近平"
+    ],
+    "analysis": [
+     "美国"
+    ]
+   }
+  },
+  {
+   "id": "075beeedc12c",
+   "title": "Xi Jinping Says AI Must Remain \"People-Centric,\" Emphasizes \"AI Dialogue\" with U.S.",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Nc0lCMUpOVk01QXlrYWY2bUhOTmFEWDJ3eGxQckZTTWFOYUtBdERIZXNUNjRLbFBRX1pTcWVxRnBIdHFHMlpoeThqanRMbUpucnd2d0k3ZEktYm5yM0FPVFRVWEtqVlZGUTVoeWlB?oc=5",
+   "outlet": "news.sbs.co.kr",
+   "outlets": [
+    "news.sbs.co.kr"
+   ],
+   "published": "2026-12-15T20:54:48Z",
+   "first_seen": "2026-12-16T08:47:37Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "official",
+    "analysis"
+   ],
+   "matched": {
+    "official": [
+     "Xi Jinping",
+     "Xi"
+    ],
+    "analysis": [
+     "U.S."
+    ]
+   }
+  },
   {
    "id": "21e85d2e763e",
    "title": "弥合智能鸿沟 完善治理规则（聚焦G20①）",
