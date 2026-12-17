@@ -1,9 +1,9 @@
 window.WAICO = {
- "generated": "2026-12-17T06:31:14Z",
+ "generated": "2026-12-17T13:42:29Z",
  "stats": {
-  "last_run_new": 1,
+  "last_run_new": 0,
   "by_source": {
-   "google_news": 85
+   "google_news": 79
   },
   "total": 271
  },
