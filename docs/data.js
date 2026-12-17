@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-17T13:42:29Z",
+ "generated": "2026-12-17T22:26:20Z",
  "stats": {
-  "last_run_new": 0,
+  "last_run_new": 1,
   "by_source": {
-   "google_news": 79
+   "google_news": 82
   },
-  "total": 271
+  "total": 272
  },
  "categories": [
   {
@@ -60,6 +60,36 @@ window.WAICO = {
   }
  ],
  "items": [
+  {
+   "id": "33eb2c44d50e",
+   "title": "High-level Kenyan delegation in China for infrastructure and AI talks",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanpXaXBMaXhpb3E1cFl0MFY3X1lHVC1IYnhGR0xqd2M5NUxMZk9ETzRuTjFwZ1B5Ml9hcWVXekh5TWhNTnlrWjlGVHVkRW9sQ18wLUNoQzZlWnJHd2laSVBIWm83VXp6bkl5VUtMWVpVSEY3a1VHV2pGRzhiVi1KTV9IeXZNYjl4Z2pvRTVLd3R6NG9oZDJB?oc=5",
+   "outlet": "KBC Digital",
+   "outlets": [
+    "KBC Digital"
+   ],
+   "published": "2026-12-17T16:27:19Z",
+   "first_seen": "2026-12-17T22:26:20Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "africa",
+    "tech_industry"
+   ],
+   "matched": {
+    "africa": [
+     "Kenya*"
+    ],
+    "tech_industry": [
+     "infrastructure"
+    ]
+   }
+  },
   {
    "id": "9c1d09a4cf67",
    "title": "中國擔當/成立世界人工智能合作組織中方一呼百應- 中國",
