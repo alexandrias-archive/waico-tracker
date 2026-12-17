@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-16T21:21:56Z",
+ "generated": "2026-12-17T06:31:14Z",
  "stats": {
-  "last_run_new": 4,
+  "last_run_new": 1,
   "by_source": {
-   "google_news": 82
+   "google_news": 85
   },
-  "total": 270
+  "total": 271
  },
  "categories": [
   {
@@ -60,6 +60,32 @@ window.WAICO = {
   }
  ],
  "items": [
+  {
+   "id": "9c1d09a4cf67",
+   "title": "中國擔當/成立世界人工智能合作組織中方一呼百應- 中國",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLWU5PWWkzYXRZTWFyS0gzZU1NTGJXNkk0dGd2Z2g5eElWSkdPdzFBVm01M2RBUXhZNkJYeVZDNXlSZG4xUWU2YzY5ZENjY1BOVm5oV2JMczVGUm9LSG9nMHlZeFQ1aF9rckszZHdRYVpURzVB?oc=5",
+   "outlet": "大公文匯網",
+   "outlets": [
+    "大公文匯網"
+   ],
+   "published": "2026-12-16T20:13:58Z",
+   "first_seen": "2026-12-17T06:31:14Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-TW",
+    "google_news:zh-HK"
+   ],
+   "categories": [
+    "institution"
+   ],
+   "matched": {
+    "institution": [
+     "成立"
+    ]
+   }
+  },
   {
    "id": "44f88bd8182a",
    "title": "Xi Jinping Calls for Inclusive Global AI and Open Science Cooperation at G20 Summit",
@@ -385,7 +411,8 @@ window.WAICO = {
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNUFqaUJ4VkdpMi1LUkJUS0wxNm55VjNfS1RQMm5MbEdpMUZuZXhEUTZCQ3NtY0pXUEdxY0txMlZ2cGtGdjhtY2pmRHJYeFRhbkNyUVFrSHlPbUlCWFk1NTYwcDBzTmI4SThhb29CTk45ZXNZR0RZUW1tUFRUcDc2UlRkdTdhS1N1czFMdEU1RF9LS1dvN00yODFRRFBmc1EwWG5UZkRCZGhwbUUzNl9EdmhtOVNuWDIxcW1NT0lR?oc=5",
    "outlet": "Bloomberg",
    "outlets": [
-    "Bloomberg"
+    "Bloomberg",
+    "Bloomberg.com"
    ],
    "published": "2026-12-16T01:07:00Z",
    "first_seen": "2026-12-16T08:47:37Z",
