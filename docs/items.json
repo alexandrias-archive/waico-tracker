@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-18T05:50:53Z",
+ "generated": "2026-12-18T13:17:08Z",
  "stats": {
-  "last_run_new": 1,
+  "last_run_new": 12,
   "by_source": {
-   "google_news": 81
+   "google_news": 108
   },
-  "total": 273
+  "total": 285
  },
  "categories": [
   {
@@ -60,6 +60,391 @@
   }
  ],
  "items": [
+  {
+   "id": "e713b8be4c52",
+   "title": "中共中央政治局委员、外交部长王毅将于12月19日在上海出席世界人工智能合作组织理事会全体会议",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55dEw1X2hoRTBjcGVORWtUZDBKVUFWNXdGdGM4THhwS3BtY3FVRUpmRVpOZmJrTW03RVlsUS1KVmJRTHd1eExQa3VZRFdOYm5Mc2R0d2d6Mlp2aDlpdkJwUkVHTWhibDRxc0xVRDJBOXFER2c1akE?oc=5",
+   "outlet": "新浪财经",
+   "outlets": [
+    "新浪财经"
+   ],
+   "published": "2026-12-18T09:20:00Z",
+   "first_seen": "2026-12-18T13:17:08Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "official",
+    "institution",
+    "events"
+   ],
+   "matched": {
+    "institution": [
+     "理事会"
+    ],
+    "official": [
+     "外交部",
+     "王毅",
+     "部长"
+    ],
+    "events": [
+     "会议"
+    ]
+   }
+  },
+  {
+   "id": "8965709a8587",
+   "title": "Wang Yi to attend plenary meeting of World AI Cooperation Organization council in Shanghai",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQT2lrOG4yYVlpamhSeXZ3bW52MEtCZWY5SHd6dWJSUW1Dd0Z2QWQ1aDlwclM2VzZUd1VzV3lSdzJDckh2UnpOMU1fcGI2YnZpMTZqNVktZHhiajJBWThWdDNwRm9tS1dkLVpsTWUtdjlNWk05bjh6T3pmVWotUmJyMmFKMjVSbThXLV9rZE9OdTNmZF9pZGVvTGZMTG5ZR1pZZWxwZTBSWm9BWWVkS1pWTnFaaUk2Y1haS0pQUEFn?oc=5",
+   "outlet": "联合早报",
+   "outlets": [
+    "联合早报"
+   ],
+   "published": "2026-12-18T08:47:07Z",
+   "first_seen": "2026-12-18T13:17:08Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "institution",
+    "official",
+    "events"
+   ],
+   "matched": {
+    "institution": [
+     "council"
+    ],
+    "official": [
+     "Wang Yi"
+    ],
+    "events": [
+     "meeting*"
+    ]
+   }
+  },
+  {
+   "id": "614a369e1024",
+   "title": "王毅将出席世界人工智能合作组织理事会全体会议",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zVnhmdXFZZVVYemRCUnZpOXh4anAwSzQydDF0MHdZa0hvcUZsVExmMnlWR25CU1h2QS1GRkJSSDlINlJpSWZZRTJjeGlFU3NzUTk0ZWlCak83YjJOM2RhQ1ZxOVIwaEJ0?oc=5",
+   "outlet": "中国新闻网",
+   "outlets": [
+    "中国新闻网",
+    "中国驻爱丁堡总领馆",
+    "www.hkcna.hk",
+    "手机新浪网",
+    "中国驻宋卡总领馆"
+   ],
+   "published": "2026-12-18T08:44:55Z",
+   "first_seen": "2026-12-18T13:17:08Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution",
+    "official",
+    "events"
+   ],
+   "matched": {
+    "institution": [
+     "理事会"
+    ],
+    "official": [
+     "王毅"
+    ],
+    "events": [
+     "会议"
+    ]
+   }
+  },
+  {
+   "id": "2b10e9fe8830",
+   "title": "王毅赴沪出席世界人工智能合作组织理事会全体会议",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5fc1NFdEJjRFpRbUNHOWN5Rzk5VGI0Vi13MnFqSUJ6NFZkV2lfYUlkRnlIUnJhUU94VnhfdVJROFhlRnlFeFFLc01VRG1KSXVCcTVTMkJIZDA3c2h2V2Rwc21CSi1zTHhnRHQ0?oc=5",
+   "outlet": "联合早报",
+   "outlets": [
+    "联合早报"
+   ],
+   "published": "2026-12-18T08:03:17Z",
+   "first_seen": "2026-12-18T13:17:08Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution",
+    "official",
+    "events"
+   ],
+   "matched": {
+    "institution": [
+     "理事会"
+    ],
+    "official": [
+     "王毅"
+    ],
+    "events": [
+     "会议"
+    ]
+   }
+  },
+  {
+   "id": "cdf0369ca2da",
+   "title": "Chinese FM to attend WAICO council plenary session in Shanghai",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQekEzSlNiTE8taWtkT3N3bUo3a0xhdFh0SnZPZ3ZhMjJqeWcySzdiV2gybkZoNmNxRkljdjBRZTdILVBkM1VUZ01Ta1BQMHJyQTlJcHY1eWxnaHF0UHBlYW4td1RPd2IwTDFDRVRpMEhIVVF6aXAzbnVqdjJYOEJFNVFGVk9TVlRKNXZzQ0hmUU5PUGo2TmNwTExhRVpBanA2Ujh3WnZ0WUstemRVTHZ6Qm9EN3BaQmFWZXJJ?oc=5",
+   "outlet": "CGTN",
+   "outlets": [
+    "CGTN"
+   ],
+   "published": "2026-12-18T07:54:05Z",
+   "first_seen": "2026-12-18T13:17:08Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "institution"
+   ],
+   "matched": {
+    "institution": [
+     "council"
+    ]
+   }
+  },
+  {
+   "id": "dc7a1112a7c4",
+   "title": "外交部：中共中央政治局委员、外交部长王毅将于12月19日在上海出席世界人工智能合作组织理事会全体会议",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IX3lKYTF6bURDeXJjQmlneVQxUFhJMVdTd1FCZk04S19uSDJLMVNlLU9BaDhFZUI3SWpmX1JoVzdKVXZEcWJmUFZ0RzRnMnpSdUtIMXF5TDR1Tk9WT2tfNw?oc=5",
+   "outlet": "ThePaper.cn",
+   "outlets": [
+    "ThePaper.cn",
+    "新浪财经"
+   ],
+   "published": "2026-12-18T07:25:11Z",
+   "first_seen": "2026-12-18T13:17:08Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "official",
+    "institution",
+    "events"
+   ],
+   "matched": {
+    "institution": [
+     "理事会"
+    ],
+    "official": [
+     "外交部",
+     "王毅",
+     "部长"
+    ],
+    "events": [
+     "会议"
+    ]
+   }
+  },
+  {
+   "id": "6a2b162d36e2",
+   "title": "Wang Yi to Attend Plenary Meeting of World AI Cooperation Organization Council Tmr",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTk15U0E4N2pYcUxQZkVxR19wZ0xnd2hjOVE5LW5WZHc3SHdGejFBbGRCamZtaEtxWV9JWnVOQkxRcU9GUDlTOWxkSkw3bDY1R09acWxxb1ZpN3Izdkl4cVNwVzV6anQxVDJtZkZ2WDBUVDFoaUEtU3hLTkNqX0w5N1JTQ0xxUQ?oc=5",
+   "outlet": "AAstocks",
+   "outlets": [
+    "AAstocks"
+   ],
+   "published": "2026-12-18T07:20:00Z",
+   "first_seen": "2026-12-18T13:17:08Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "institution",
+    "official",
+    "events"
+   ],
+   "matched": {
+    "institution": [
+     "council"
+    ],
+    "official": [
+     "Wang Yi"
+    ],
+    "events": [
+     "meeting*"
+    ]
+   }
+  },
+  {
+   "id": "1fffc25f3ee1",
+   "title": "王毅明日出席世界人工智能合作组织理事会全体会议财经新闻Financial News",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdFdlODJSSUg2b3lLYzNhLXRXeEtNZW5wWjZ0YUxJWWJaYlEwV0g2aGFaNjFHNGRSZFRGYjl4RHlfeHJfM002OGg3dXJHemVpZWJyQzdBQTNEajczbWM1VldQSGQtU2p0RjZDQlFfSnZXbzhzeGhwSkptSTAwNmVoMzRZOFRadw?oc=5",
+   "outlet": "AAstocks",
+   "outlets": [
+    "AAstocks"
+   ],
+   "published": "2026-12-18T07:20:00Z",
+   "first_seen": "2026-12-18T13:17:08Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution",
+    "official",
+    "events"
+   ],
+   "matched": {
+    "institution": [
+     "理事会"
+    ],
+    "official": [
+     "王毅"
+    ],
+    "events": [
+     "会议"
+    ]
+   }
+  },
+  {
+   "id": "c55b111e83a1",
+   "title": "王毅明日出席世界人工智能合作組織理事會全體會議財經新聞Financial News",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMWtNVVZWZ1gzZVlrR3VPeEJMa1FWOUNzcDJSZFVZamZQY0JqTlozM21nYzA3VmRjLWlTNVQ3a2ZveUNXdFlDeVZaekFwaVl4cUNWb1IybElyX18yV3E5S2hPdGttZ20wX2o1UXI4X2c1R0dNOWhxeWZpdDYtaDgzNDlvVWdfUQ?oc=5",
+   "outlet": "AAstocks",
+   "outlets": [
+    "AAstocks"
+   ],
+   "published": "2026-12-18T07:20:00Z",
+   "first_seen": "2026-12-18T13:17:08Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-TW",
+    "google_news:zh-HK"
+   ],
+   "categories": [
+    "official"
+   ],
+   "matched": {
+    "official": [
+     "王毅"
+    ]
+   }
+  },
+  {
+   "id": "a08c983766fb",
+   "title": "王毅明日出席世界人工智能合作組織理事會全體會議",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZW1Tc2libjViS2ZVelBuQzBYUE9XazBZc3J2VlYwa2RqaEFsVHhXT2RSOU5fbzFkWThsbGxFOWt3cXhjRUtCS0VCS2hObEdZVlk4VTNYWEhRdFBOOGZYaERoN2JZU09wZ2Y1eExVNS0yeHR5bnNUaHQxQ2U0d2UzTExzSQ?oc=5",
+   "outlet": "AAstocks",
+   "outlets": [
+    "AAstocks"
+   ],
+   "published": "2026-12-18T07:20:00Z",
+   "first_seen": "2026-12-18T13:17:08Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-TW",
+    "google_news:zh-HK"
+   ],
+   "categories": [
+    "official"
+   ],
+   "matched": {
+    "official": [
+     "王毅"
+    ]
+   }
+  },
+  {
+   "id": "28d557c149a5",
+   "title": "外交部宣布：中共中央政治局委员、外交部长王毅将于12月19日在上海出席世界人工智能合作组织理事会全体会议",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03VzFvd3pZX3hubjRZUWtLQVRwWXVuc2FZQTRJMXdhNGlwRU0ycWdwRkF0c2MxUkZhdFRCNDdqNmpaX3EwNVBMUFZmQTRBTFlQaTVQQ0hqUzZONmM3cjJBSHRWRGtSTE9TenhrTnRKbWdIUzh5M1E?oc=5",
+   "outlet": "新浪财经",
+   "outlets": [
+    "新浪财经"
+   ],
+   "published": "2026-12-18T07:12:58Z",
+   "first_seen": "2026-12-18T13:17:08Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "official",
+    "institution",
+    "events"
+   ],
+   "matched": {
+    "institution": [
+     "理事会"
+    ],
+    "official": [
+     "外交部",
+     "王毅",
+     "部长"
+    ],
+    "events": [
+     "会议"
+    ]
+   }
+  },
+  {
+   "id": "1d338f60480f",
+   "title": "王毅將出席世界人工智能合作組織理事會全體會議",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ3Q4eW8zUEZLTWp1cW5hUG1hbzNuY2NKMDZCSHJoU3lQeTFlc2RrZmVLQl8yTEZfR3NaRmU0SXJkYW0yUkx4Uk5Tb0ZfNGJ6N3dYZG5QTFpxLXZvZTZUUldjT0x4TlRnMENpVjNsTXcwWC15R3N0WlJjdll6V1NXTnRuUTVXMEg1WWc4Q2ZBUkMxbm9yVjdPRkFtYkk?oc=5",
+   "outlet": "富途牛牛",
+   "outlets": [
+    "富途牛牛"
+   ],
+   "published": "2026-12-18T07:08:56Z",
+   "first_seen": "2026-12-18T13:17:08Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-TW",
+    "google_news:zh-HK"
+   ],
+   "categories": [
+    "official"
+   ],
+   "matched": {
+    "official": [
+     "王毅"
+    ]
+   }
+  },
   {
    "id": "33eb2c44d50e",
    "title": "High-level Kenyan delegation in China for infrastructure and AI talks",
