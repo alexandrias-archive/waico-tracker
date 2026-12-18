@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-17T22:26:20Z",
+ "generated": "2026-12-18T05:50:53Z",
  "stats": {
   "last_run_new": 1,
   "by_source": {
-   "google_news": 82
+   "google_news": 81
   },
-  "total": 272
+  "total": 273
  },
  "categories": [
   {
@@ -746,6 +746,40 @@ window.WAICO = {
    "matched": {
     "official": [
      "Xi"
+    ]
+   }
+  },
+  {
+   "id": "29ea411baf5a",
+   "title": "Xi urges nations to join China-led AI body while pledging dialogue with US",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1yZE1VR0dzYW9KT0xrTUNhcnZ3V3ZJdmtvVW53Rk9XbmdQZ2ZoZ3U3YW5JMG5vNVdveU43VFFhRXZrWkxFak02bnFUdjVwYzEtbGQwaWRPYw?oc=5",
+   "outlet": "헤럴드경제",
+   "outlets": [
+    "헤럴드경제"
+   ],
+   "published": "2026-12-15T22:03:45Z",
+   "first_seen": "2026-12-18T05:50:53Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "membership",
+    "official",
+    "analysis"
+   ],
+   "matched": {
+    "membership": [
+     "join"
+    ],
+    "official": [
+     "Xi"
+    ],
+    "analysis": [
+     "US"
     ]
    }
   },
