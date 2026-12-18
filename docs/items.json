@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-18T13:17:08Z",
+ "generated": "2026-12-18T22:23:37Z",
  "stats": {
-  "last_run_new": 12,
+  "last_run_new": 6,
   "by_source": {
-   "google_news": 108
+   "google_news": 133
   },
-  "total": 285
+  "total": 291
  },
  "categories": [
   {
@@ -60,6 +60,130 @@
   }
  ],
  "items": [
+  {
+   "id": "d6f76f05dab2",
+   "title": "全球南方就在身边：NDB、WAICO，上海已有两个国际组织总部|讲堂视频",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDX1o5SWxEbkhCVXB6QlY5dHJJTFpUdFR5YVg2N29xMVh0X01kdVJjNXRVMWgwTTlIZjRRUjRlTVlVZXhKQ0xpLW91MVc4cDZBd3lVZzZSWEp5Zw?oc=5",
+   "outlet": "上观新闻",
+   "outlets": [
+    "上观新闻"
+   ],
+   "published": "2026-12-18T21:06:00Z",
+   "first_seen": "2026-12-18T22:23:37Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution",
+    "global_south"
+   ],
+   "matched": {
+    "institution": [
+     "总部"
+    ],
+    "global_south": [
+     "全球南方"
+    ]
+   }
+  },
+  {
+   "id": "27f5d7671cfa",
+   "title": "Economy Minister to attend inaugural World Artificial Intelligence Cooperation Organisation council meeting in Shanghai",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQX0VtNGJkcmk3ZmlDMzFCUFRyaE1MUXFhejVPOUxFZVFVRFJ5OHJ1TWJfbWs4STJBMFNyLUw5b1FQZVA2Ni14aGdDelViajgxRlZuRXlIM2RDSHhKVUVtTWppTEtWSFlhZUVMZGlELURpTE1LUzJKOXp3Njg5SUk3VUlSLTlXcDVJOS1VY3U1YlUyLXkyWS1fWnA3VHdMYlE1enFRa1N0MF9PdDlmUWgwSUYtdU9SRGRLNnQwUVNqcmE2dHdHOTFkNXhSeEhsZFB0dWIyNnRRYWJ1STh0R0ctR2Jn?oc=5",
+   "outlet": "1TV.GE",
+   "outlets": [
+    "1TV.GE"
+   ],
+   "published": "2026-12-18T11:33:00Z",
+   "first_seen": "2026-12-18T22:23:37Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "institution",
+    "official",
+    "events"
+   ],
+   "matched": {
+    "institution": [
+     "council"
+    ],
+    "official": [
+     "minister*"
+    ],
+    "events": [
+     "meeting*"
+    ]
+   }
+  },
+  {
+   "id": "46135f02e469",
+   "title": "王毅将赴上海出席世界人工智能合作组织理事会全会",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE94YnRSa2UyMXdXOTNLZVZQQXRuMTRzYzhUNXVwU1E1YWpRM2JpQ25yUjNiNG92LVBhQTJxWXhCWVpCNE9oQ0h3TVBTV1dsMDFsenFkcndHcWRKQjVOajFFNzFfdHo?oc=5",
+   "outlet": "Dosya Haber",
+   "outlets": [
+    "Dosya Haber"
+   ],
+   "published": "2026-12-18T10:38:00Z",
+   "first_seen": "2026-12-18T22:23:37Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution",
+    "official"
+   ],
+   "matched": {
+    "institution": [
+     "理事会"
+    ],
+    "official": [
+     "王毅"
+    ]
+   }
+  },
+  {
+   "id": "7d942b091df2",
+   "title": "China Leads on AI Rules While U.S. Dominates Models, Report Says",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5sckJ1Y2gwekJwNWF3MUwtc2ROLWhnTTlGc0xyZHhCT1dYQnd6UVBKYTY3XzdvQUN0bkFIQkJnd283UXRkUkRYZlM4MTlwdjdhME91Q2lvY0gxNGlvRkhyeGY0Tk1meUZTVG5kUlNycm1OZmRRQ0E?oc=5",
+   "outlet": "BigGo Finance",
+   "outlets": [
+    "BigGo Finance"
+   ],
+   "published": "2026-12-18T10:35:00Z",
+   "first_seen": "2026-12-18T22:23:37Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "governance",
+    "analysis"
+   ],
+   "matched": {
+    "governance": [
+     "rules"
+    ],
+    "analysis": [
+     "U.S."
+    ]
+   }
+  },
   {
    "id": "e713b8be4c52",
    "title": "中共中央政治局委员、外交部长王毅将于12月19日在上海出席世界人工智能合作组织理事会全体会议",
@@ -140,10 +264,44 @@
     "中国驻爱丁堡总领馆",
     "www.hkcna.hk",
     "手机新浪网",
-    "中国驻宋卡总领馆"
+    "中国驻宋卡总领馆",
+    "中华人民共和国驻大韩民国大使馆"
    ],
    "published": "2026-12-18T08:44:55Z",
    "first_seen": "2026-12-18T13:17:08Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution",
+    "official",
+    "events"
+   ],
+   "matched": {
+    "institution": [
+     "理事会"
+    ],
+    "official": [
+     "王毅"
+    ],
+    "events": [
+     "会议"
+    ]
+   }
+  },
+  {
+   "id": "e9b0beefd840",
+   "title": "[新闻直播间]王毅将出席世界人工智能合作组织理事会全体会议",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNRlBqbVIxeHZBUUpLblNLaUh1eDVIX3FkeUF2dlZnaWlzNHlfdVM0RVc1UENiUGJCc3NwZ0NFd0l0RDR6RUx6Yl9WSXRQckctVkhRZkl2aTJFeUZ5N1RTWVBIYXhnNFAyZUVRZ0xJdVNTcWd4QWc?oc=5",
+   "outlet": "CCTV节目官网",
+   "outlets": [
+    "CCTV节目官网"
+   ],
+   "published": "2026-12-18T08:28:00Z",
+   "first_seen": "2026-12-18T22:23:37Z",
    "lang": "zh",
    "summary": "",
    "focus": "headline",
@@ -390,7 +548,8 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03VzFvd3pZX3hubjRZUWtLQVRwWXVuc2FZQTRJMXdhNGlwRU0ycWdwRkF0c2MxUkZhdFRCNDdqNmpaX3EwNVBMUFZmQTRBTFlQaTVQQ0hqUzZONmM3cjJBSHRWRGtSTE9TenhrTnRKbWdIUzh5M1E?oc=5",
    "outlet": "新浪财经",
    "outlets": [
-    "新浪财经"
+    "新浪财经",
+    "新浪网"
    ],
    "published": "2026-12-18T07:12:58Z",
    "first_seen": "2026-12-18T13:17:08Z",
@@ -444,6 +603,28 @@
      "王毅"
     ]
    }
+  },
+  {
+   "id": "7b33c8794d27",
+   "title": "Beyond a Technology Consumer: Indonesia Seeks Greater Role in Global AI Development",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTE1wVG9zVndvRWpVdVE1dDBsZkZxZ0d5dWtJZTcxMFRuVnVTLTAyMEkyc3dTVXAxSUlVeHhJTkhwQW9oS05aSHJadDFkRGJpWGQ0bFpmeXIxcnNnR1E2cG1LZW8yUjhaX2JPSzBodjRBenA4dmxHUlNvYkxsWjdfUnplQU1QVktPZC15LWN1SG1GT3c2bERuRS1qcnNjQkNiSGZ2ek1rV2djRmFGdkdjMA?oc=5",
+   "outlet": "Jakarta Globe",
+   "outlets": [
+    "Jakarta Globe"
+   ],
+   "published": "2026-12-18T06:06:00Z",
+   "first_seen": "2026-12-18T22:23:37Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
   },
   {
    "id": "33eb2c44d50e",
