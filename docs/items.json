@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-18T22:23:37Z",
+ "generated": "2026-12-19T05:40:44Z",
  "stats": {
-  "last_run_new": 6,
+  "last_run_new": 2,
   "by_source": {
-   "google_news": 133
+   "google_news": 138
   },
-  "total": 291
+  "total": 293
  },
  "categories": [
   {
@@ -60,6 +60,31 @@
   }
  ],
  "items": [
+  {
+   "id": "ab9e3bf0fe1c",
+   "title": "习近平主席以三个“始终有利于”标定人工智能发展前进方向",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRWE5CUFgxdzRHTkZsUk1MTXNqQXQwTENCTU96bU5VNGNTSDdwZ0ZCaEVSdkdYQzhrajIxVTlKemxhNC1CRjJsT3VIQWhaZ05ERERlaVFkcTY2VE1BdEZ3?oc=5",
+   "outlet": "华声在线",
+   "outlets": [
+    "华声在线"
+   ],
+   "published": "2026-12-19T01:19:18Z",
+   "first_seen": "2026-12-19T05:40:44Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "official"
+   ],
+   "matched": {
+    "official": [
+     "习近平"
+    ]
+   }
+  },
   {
    "id": "d6f76f05dab2",
    "title": "全球南方就在身边：NDB、WAICO，上海已有两个国际组织总部|讲堂视频",
@@ -122,6 +147,32 @@
     ],
     "events": [
      "meeting*"
+    ]
+   }
+  },
+  {
+   "id": "21519e2c32b3",
+   "title": "Chinese FM to attend plenary session of Council of World Artificial Intelligence Cooperation Organization",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE11NXRQRGp4SUFlVHlFQk9oMHhFaDZNVXpOVVRiSkM1SzNQU3RwXzRLQ3h2ZDNuQk9sN2I1RlJseE84bE9waHFLQ3lMbw?oc=5",
+   "outlet": "www.nampa.org",
+   "outlets": [
+    "www.nampa.org"
+   ],
+   "published": "2026-12-18T10:53:56Z",
+   "first_seen": "2026-12-19T05:40:44Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "institution"
+   ],
+   "matched": {
+    "institution": [
+     "council"
     ]
    }
   },
@@ -584,7 +635,8 @@
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ3Q4eW8zUEZLTWp1cW5hUG1hbzNuY2NKMDZCSHJoU3lQeTFlc2RrZmVLQl8yTEZfR3NaRmU0SXJkYW0yUkx4Uk5Tb0ZfNGJ6N3dYZG5QTFpxLXZvZTZUUldjT0x4TlRnMENpVjNsTXcwWC15R3N0WlJjdll6V1NXTnRuUTVXMEg1WWc4Q2ZBUkMxbm9yVjdPRkFtYkk?oc=5",
    "outlet": "富途牛牛",
    "outlets": [
-    "富途牛牛"
+    "富途牛牛",
+    "www.hkcna.hk"
    ],
    "published": "2026-12-18T07:08:56Z",
    "first_seen": "2026-12-18T13:17:08Z",
