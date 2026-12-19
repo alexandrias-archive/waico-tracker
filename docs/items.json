@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-19T05:40:44Z",
+ "generated": "2026-12-19T12:43:06Z",
  "stats": {
-  "last_run_new": 2,
+  "last_run_new": 13,
   "by_source": {
-   "google_news": 138
+   "google_news": 166
   },
-  "total": 293
+  "total": 306
  },
  "categories": [
   {
@@ -60,6 +60,355 @@
   }
  ],
  "items": [
+  {
+   "id": "cf7553a00b5f",
+   "title": "世界人工智能合作组织在沪正式投入实体化运行，中国将提供六项支持",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5OVmYzSmVlaHl5eUYybDlKTWJFT21jYl9QRVl2WTVPaU5qakhlMW8zN3VWZFNfVXJ6bUtYTklIMWRYYkhnUmYtNjBzZGlPeGlt?oc=5",
+   "outlet": "第一财经",
+   "outlets": [
+    "第一财经"
+   ],
+   "published": "2026-12-19T12:42:04Z",
+   "first_seen": "2026-12-19T12:43:06Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
+   "id": "c12caf59cf2f",
+   "title": "Wang Yi calls for joint efforts to build AI safety guardrails and prevent unchecked development and competition",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcHFjY3Y2UTBMb2U1UTZjVEhBUm5NcHU0dFExZ29yVDFDeEVObTliUFc0Z0pZSkxTZ2FXZmJnOWt4T0VMTUhkSnVNa0R0SV8xOGZ5TUhncWlMRGZRNUp3bVZVS0tLaW55N0psVXVudW5ILWstbHRrN3RHa293RDZUYVlrSTZtNFVzLWtDVU5MSVNRU1dZWGNNUGN3YWpKYkQydzZEcFJHODJsUnhqbVNTR1lRUjVjZkFCUEh2cnZDc1QtRmZkSXM3QjctRmI?oc=5",
+   "outlet": "联合早报",
+   "outlets": [
+    "联合早报"
+   ],
+   "published": "2026-12-19T12:35:38Z",
+   "first_seen": "2026-12-19T12:43:06Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-GB",
+    "google_news:en-KE"
+   ],
+   "categories": [
+    "official",
+    "governance"
+   ],
+   "matched": {
+    "official": [
+     "Wang Yi"
+    ],
+    "governance": [
+     "safety"
+    ]
+   }
+  },
+  {
+   "id": "9e884852472b",
+   "title": "王毅：共筑保障人工智能安全技术护栏 避免无节制发展和竞争",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNak81d3hjRFNCNnVLYWppMFZhM2I3NVkyZnZ6dkxvZklJbGFDRkdYbE8yODVYcF8zYzhtaWx1ZjNibjVuTUN0Y25QM1ZzYUJ3Y0V2S0dkdERYUXpwVFFtdDdwbEZFV2tWNnQ4?oc=5",
+   "outlet": "联合早报",
+   "outlets": [
+    "联合早报"
+   ],
+   "published": "2026-12-19T12:24:03Z",
+   "first_seen": "2026-12-19T12:43:06Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "official",
+    "governance",
+    "analysis"
+   ],
+   "matched": {
+    "official": [
+     "王毅"
+    ],
+    "governance": [
+     "安全"
+    ],
+    "analysis": [
+     "竞争"
+    ]
+   }
+  },
+  {
+   "id": "cf4885624491",
+   "title": "新华社消息丨世界人工智能合作组织进入实体化运行新阶段",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zNk00ZjlGeW5fR2M5eFRicHBQTDdTcGxaUzloUW9OQ1B5UmNPZGRwVTg1d0tYc25LMG9pUUlsSjVzQU9NUk1DeGNjTkdiZ0V1aXNScHpnLUp2cnNtV3BUWldJX21sYUlmTTZEZklDRF9MR2JXdFhnM1pwRlQ?oc=5",
+   "outlet": "新华网",
+   "outlets": [
+    "新华网"
+   ],
+   "published": "2026-12-19T12:23:31Z",
+   "first_seen": "2026-12-19T12:43:06Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
+   "id": "cc0ba8c34a1d",
+   "title": "为我们共同的事业不懈努力——在世界人工智能合作组织理事会全体会议上的致辞",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LNzItSEdwZ0wtR2RUeHc1MTVrUndld1otNk9DaEwxMnhjbTdFbHpEeGlhNUxJUGYtU3ZWVkhVeXUxS3UySVNaMUZFUDUzNHpHMVNYUkJVWGFoWHFJX3psNU5Va3o0cG1zTmJxVy03NndOcHZhZlE?oc=5",
+   "outlet": "新浪财经",
+   "outlets": [
+    "新浪财经"
+   ],
+   "published": "2026-12-19T11:53:24Z",
+   "first_seen": "2026-12-19T12:43:06Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution",
+    "events"
+   ],
+   "matched": {
+    "institution": [
+     "理事会"
+    ],
+    "events": [
+     "会议"
+    ]
+   }
+  },
+  {
+   "id": "c62f57596cd2",
+   "title": "世界人工智能合作組織投入運行 王毅：各國應團結應對AI伴生風險 (19:40) - 20261219 - 兩岸",
+   "url": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxPaDd5bllnTEFneUJZeGNsaWtwc1QtMHhKeERqaW1aMjNTWDhnbWZPYW51dEFLR3BSQkdTclNSOUYteGVJXzloZURlcUUtT2hPSm1BdExQMmktWWF2cXVvaXVlaVNTcUgtYml1T2pDcklTWWhqVGpqNV9kbHZUS0g1a1VJRU11elUwNmpLV1FGcnZESGhKRmZDcDVRTjBValB1R3F3OTdaTncwWFR1UFE1cTExMnJKNExTQlh0NXdJT0hEZGwwc0RrbXRaREE1V0ZjWWJMa2ZfTzZ0LThwWnkwR0lndXV3Qk50RUpoNnJkSDl2aWdNZEZUQm9maGtMWlZpWl9fQjI4RzB1MmtIY2pwX1pFcWpnWGhSVmF2OTE5NXNGWlhtNFhtOXh2MWkwNGFEd2VTTkFOVDZ5MXF4QjRIVW5pUDYta0EyR3ByalFpNWRhN1Q1bTJ6WWRIZmJ0c0NQdDdrSXdDWE1UZ1VNbld6elVBVXIzRWwtMUJUb1E3R3htaTNzZ3lXTk54Y0MtZ1FGTHpsbmJpVkxoNHdLMXNuZEUzMTN5a25Oc2pGaWJCdUVYVEdyNVY3ZDMyS0lPOWt4S2V4TEt0NkctdlVJU21VNlhxNUM4VDYx?oc=5",
+   "outlet": "明報新聞網",
+   "outlets": [
+    "明報新聞網"
+   ],
+   "published": "2026-12-19T11:40:43Z",
+   "first_seen": "2026-12-19T12:43:06Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-TW",
+    "google_news:zh-HK"
+   ],
+   "categories": [
+    "official"
+   ],
+   "matched": {
+    "official": [
+     "王毅"
+    ]
+   }
+  },
+  {
+   "id": "729a66d10bb5",
+   "title": "World AI Cooperation Organization enters new phase of substantive operation",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43N2J4OFE4YzFOMU1MM3E2QkU0d0prU19sNGNJRDI5Z3plSjFUMjVTMEZVeV9mcVJXZ0JGbnl0UjhhNEhKM1ExbThhQmtqQ3hlcUFwREwxZ04xRlZzT2ducjVn?oc=5",
+   "outlet": "Global Times",
+   "outlets": [
+    "Global Times"
+   ],
+   "published": "2026-12-19T11:16:00Z",
+   "first_seen": "2026-12-19T12:43:06Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
+   "id": "c3fdf002b1ec",
+   "title": "China’s Wang Warns Against Unchecked AI Development, Competition",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVlRLWUs5SGZiRlJwZVlZb0FDOFA5X0h6eS1aOFNiam1IaXNtcU85VVNNM1dTSUlJWTVGRlJFNllyM1RLR0FHRzJCTWRhNFRBSUFMeXFVQU80VjIwMlNtRWpjQW5vdTZ2dkFvYl9jTFZFOUpFZDNYUS05eklhNjRJN3ZaZkMtQVgyU1RoV2w2ODh4MHpJR2FQMnk1SmRlZmtMSnVSZlBjQlJScXQ3YTN2WFRRMnc?oc=5",
+   "outlet": "Bloomberg",
+   "outlets": [
+    "Bloomberg"
+   ],
+   "published": "2026-12-19T11:03:54Z",
+   "first_seen": "2026-12-19T12:43:06Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
+   "id": "e361722c69d5",
+   "title": "王毅出席世界人工智能合作组织理事会全体会议",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UeGt1WGJpUE9WNnR5R3Q1cms2cXp4azhHNDlKOWkyQ3lEWTB1cFo0UWVfc3dfYzhkTVU4cTRLQk0xWnJmWE56dzQtMWtlMWJ2M3czVWpMS0Vma2xYRzhRblRmd2VLU0dGS1dSRGZ3RVd1ZWdH?oc=5",
+   "outlet": "驻刚果共和国大使馆",
+   "outlets": [
+    "驻刚果共和国大使馆"
+   ],
+   "published": "2026-12-19T10:18:00Z",
+   "first_seen": "2026-12-19T12:43:06Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution",
+    "official",
+    "events"
+   ],
+   "matched": {
+    "institution": [
+     "理事会"
+    ],
+    "official": [
+     "王毅"
+    ],
+    "events": [
+     "会议"
+    ]
+   }
+  },
+  {
+   "id": "5081058accf5",
+   "title": "世界人工智能合作组织进入实体化运行新阶段",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5yTEhvRldvNDZraTBjQmN3MUt0akZucFE0WkVXMUFrX2VObXRyMW91NHd0NnJTNzNJUFdGekt1TTdVN0daRlhFMU1OdC10R3JmazVqSVFJcXdEVm5PSmtiNzMwTDZXUQ?oc=5",
+   "outlet": "观察者网",
+   "outlets": [
+    "观察者网",
+    "中国新闻网",
+    "大河财立方",
+    "手机新浪网",
+    "www.itsdw.cn",
+    "富途牛牛"
+   ],
+   "published": "2026-12-19T09:57:00Z",
+   "first_seen": "2026-12-19T12:43:06Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
+   "id": "aaf1d0a8c19c",
+   "title": "世界人工智能合作組織進入實體化運行新階段",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVExwMWhBbmZRWXFXMnQ0RWROazlGSlhsM3JOemU5RWJYRWlFNUhtVXp4Vm82Um5vV05yZnlSQW5sTmpwQkUxVWNyQmpDcXZzUlV1aV9haU13Q3B6RmNzZTZvcGNwMWxSOUtuOFFxdHBKb09najNwWW4tLVVqU1p0X3ZXa2xjdDQ4VkNZVkp5bC1remRJLTloSzRNeDVLdmN4M3U2SEUxZzJENzFqUDQzVGZqZzdRUEZLUkViMV9wcW1QUVlMeWdVaWx3?oc=5",
+   "outlet": "富途牛牛",
+   "outlets": [
+    "富途牛牛"
+   ],
+   "published": "2026-12-19T09:11:49Z",
+   "first_seen": "2026-12-19T12:43:06Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-TW",
+    "google_news:zh-HK"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
+   "id": "5062250ac876",
+   "title": "Mudavadi pushes for greater African role in shaping global AI policies",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQekhkXzVPenlOS0ZyRkxra2JoU2UtdkVUWEJaTURoTkZnR1lESWhQQ1h3UGN2ZDY4NFIzbjZURk5vY0ktLWJCZndxUE1MTG8tREg1WjFLX0xKazRheTFoNmVZMVNNUU9XWnk3N1UyNW90U193b1V2VUkxaVZrS1Vtck1sWmMtVGRJOFhrWHJtS0ZsdmswNGxPWXV2bFN5dmRzeEhjTGpqMWF6Z3hIUWRUQXJOLWU?oc=5",
+   "outlet": "The Kenyan Diaspora Media",
+   "outlets": [
+    "The Kenyan Diaspora Media"
+   ],
+   "published": "2026-12-19T08:41:09Z",
+   "first_seen": "2026-12-19T12:43:06Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "africa"
+   ],
+   "matched": {
+    "africa": [
+     "Africa*"
+    ]
+   }
+  },
+  {
+   "id": "c4637f302c7d",
+   "title": "Georgia's Economy Minister Travels to China for the Sixth Time This Year to Attend WAICO Meeting",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQV05XVE1DN3FWZVprTVBJRVZid1l3dzNIMTlIRXJZMGtpcTlnRDdaaFBnakJVTTIxT1lNZHEtRktPQkw2NmVORjg0aVNUeWhwcGIyMDRYR0x5Qmp3NFc5Tmo5TnEybDY3SlFHMFUzZktFR0h4WkJ0WnBZZUVSdHQyVE8xdnRqTWtFM2oxd1g0ODBoVzd0ZnlhWjgyX2JZLXFEZ2VjUnFFcDNNZHJMMmZacWRrckhvZVIyWU5OMWpkRTZtbDlpSV9xdEpn0gHPAUFVX3lxTE9RTGVCcU1KbjZjeEFqaGhhTUc3dDFER21jMjJIUGJHVFRqNnVDRnpIcTE5NE41U3pyNUFxUGo3TFdlMzN3NTdTdHZ6TDh6NGJjVTVsUUZjbGRxZGNzZzlvZmF2dU1yU1E0ZHRld3hNWS1aM0djSWJHNmFQaHQyU1pqVGd4X3lIR25fQTJpU3h2N3NucGdKVWJGSnByam1QVmRFSnZ6eDJYclNtNG1hdEFKZFc4WktMYXpJbmtpQ1ZUMXhibDZfR3JPQ0hBV2Vmbw?oc=5",
+   "outlet": "SOVA",
+   "outlets": [
+    "SOVA"
+   ],
+   "published": "2026-12-19T06:44:03Z",
+   "first_seen": "2026-12-19T12:43:06Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "official",
+    "events"
+   ],
+   "matched": {
+    "official": [
+     "minister*"
+    ],
+    "events": [
+     "meeting*"
+    ]
+   }
+  },
   {
    "id": "ab9e3bf0fe1c",
    "title": "习近平主席以三个“始终有利于”标定人工智能发展前进方向",
@@ -316,7 +665,8 @@
     "www.hkcna.hk",
     "手机新浪网",
     "中国驻宋卡总领馆",
-    "中华人民共和国驻大韩民国大使馆"
+    "中华人民共和国驻大韩民国大使馆",
+    "ThePaper.cn"
    ],
    "published": "2026-12-18T08:44:55Z",
    "first_seen": "2026-12-18T13:17:08Z",
@@ -749,7 +1099,8 @@
    "focus": "search",
    "found_via": [
     "google_news:en-US",
-    "google_news:en-NG"
+    "google_news:en-NG",
+    "google_news:en-KE"
    ],
    "categories": [
     "official",
