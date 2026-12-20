@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-20T05:35:22Z",
+ "generated": "2026-12-20T12:48:43Z",
  "stats": {
-  "last_run_new": 12,
+  "last_run_new": 24,
   "by_source": {
-   "google_news": 254
+   "google_news": 310
   },
-  "total": 358
+  "total": 382
  },
  "categories": [
   {
@@ -61,6 +61,433 @@ window.WAICO = {
  ],
  "items": [
   {
+   "id": "0dd5dfffae52",
+   "title": "China’s World AI Cooperation Organization Starts Work in Shanghai",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYWg2WWl0TTdFQVFRTU40ckdIQmFJdTRibnJFS0tFVThOanV4ZTVGOFNCQ0ZIbjBYa0oxYTVvRmpFZHhiM3ROcWZYRW5nNTNXRXZYZER4STBaY1NFb3lCbVhDZUFtczY0NW5HczdBa2JBekNpNVMyRE5jUnBaVUhLMko2NTFRb09uZjB0WUVxOXdIU0NQQmc?oc=5",
+   "outlet": "Arageek",
+   "outlets": [
+    "Arageek"
+   ],
+   "published": "2026-12-20T12:04:10Z",
+   "first_seen": "2026-12-20T12:48:43Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
+   "id": "475bc91c3137",
+   "title": "Commisionned by President Tebboune, Benmouloud represents Algeria at 1st WAICO meeting in Shanghai",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPM0ZQNVRGTXRqMG1NSnZoOHI4SUkwZlhqY21vU2hyQ3AtNzN5UkZUSHNmaFlEd3MzcmNkbkt4UDRlUXYxY0hrdTIyZEZLamtudnpZbXJHS0F3QnREUWNYOXlJZmtQRmg3eExSM1RXejFoeUl4X3ZwQXNiUnBZX080Y1ZqbTQwVGRiX1BFcWo4cktLT3QtVW5OSUctc3BCVmZVV2QwNFpvb09SdEthLTVqR1htZkZzYXY1UDhudXRFeFZTUFVxLUhyS3ZWdlk1aFAtSkhpWXBxemtsaWFSWmtraUFlLTlTdUppbURyRl9n?oc=5",
+   "outlet": "وكالة الأنباء الجزائرية",
+   "outlets": [
+    "وكالة الأنباء الجزائرية"
+   ],
+   "published": "2026-12-20T11:40:00Z",
+   "first_seen": "2026-12-20T12:48:43Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "africa",
+    "events"
+   ],
+   "matched": {
+    "africa": [
+     "Algeria*"
+    ],
+    "events": [
+     "meeting*"
+    ]
+   }
+  },
+  {
+   "id": "9a019fe4c2de",
+   "title": "Pakistan demands equitable access of resources at AI summit in Shanghai",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQVdJNTBMb1o4ZEthYXdod1hCbUpUbHYxU3czNnUwQUxzaVV0eG5RNGx3cGhseFAtNDd0cy0zYVFPZ3ZUUXlLcW45QkJ6SzZxSXdqbjZ2cEMxVk1LZnRtM2tJc3hENHB1emcxTS05Nnl1NXBaU1JIbmNZSEE4X0NwN2xQX0M5YzBmVl95cDVBNGJ1bGxJa0E5b043TFd1MHlVRTZySEVsdnltVGFBX3RVay1n?oc=5",
+   "outlet": "Arab News PK",
+   "outlets": [
+    "Arab News PK"
+   ],
+   "published": "2026-12-20T11:27:28Z",
+   "first_seen": "2026-12-20T12:48:43Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "events"
+   ],
+   "matched": {
+    "events": [
+     "summit*"
+    ]
+   }
+  },
+  {
+   "id": "794a0eae338a",
+   "title": "张国清会见来沪出席世界人工智能合作组织理事会全体会议的伊朗副总统阿夫辛",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYVQ1OWdfUzdVblFCR1JfSTJyMXBfMXBRR0VYT3BXdGZTay1NOWtlS3V6WjRDZmY2c01YcGhyclZQejZEOFdRR09fZ2dmQnlKVjJFXy1YYm1tWlRkeXd2U3JxanZTV1hrbkx1YjB0NjkycGNEeDgtZVBxRkhDRlEtS081N0hQYnRZZFkyYl9pMDEyQ1VBeXVIMDJtWThYNk1DVEVZTjA5QXllM0U?oc=5",
+   "outlet": "富途牛牛",
+   "outlets": [
+    "富途牛牛"
+   ],
+   "published": "2026-12-20T11:01:09Z",
+   "first_seen": "2026-12-20T12:48:43Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution",
+    "events"
+   ],
+   "matched": {
+    "institution": [
+     "理事会"
+    ],
+    "events": [
+     "会议"
+    ]
+   }
+  },
+  {
+   "id": "2f3d9fd83407",
+   "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWG9kOUljYmhEYmkwWkkwSXREV1E2aS1RcVRwdHkxdEtJU1ZPQU1vNDd5Wk9lYTQ5Yl9vYUN5dm1oZTJTcmFna3BPTVhELTRySHptVkhoQXRGOU5nQUhIRFlPRllBRGk1RTRhUEdPQ29kZnNMcVlLb2JPMnlsdVQwNFItbzdUdHFXOU1sVnlYci1GXzJXT3ZzbjJsOGloUmlHc0FRQnh5Nk9fUQ?oc=5",
+   "outlet": "The Decoder",
+   "outlets": [
+    "The Decoder"
+   ],
+   "published": "2026-12-20T10:35:53Z",
+   "first_seen": "2026-12-20T12:48:43Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
+   "id": "2d9c1eef948e",
+   "title": "WAICO: Iran calls for inclusive global AI value chain to counter tech monopoly",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTE9HNjZHU2UzV2R4RDlwOUUyMHItdExPNkRkc2Z5aHhzZUVadVoxanBjNlBNZjNua25yZTh5T09qZUpnaVdiYk0ySGk4TnpIMUFPV2NNUG8xdjllLTVFUlV1Q1dpOVpJTjFaaFFTM0tLVE4xUGluamZSeGRESy1XbnBzYV9HWnVVdzNzcHh3UDlCU3pPV2toUkNuc0xBYWxaYVJvRjVR?oc=5",
+   "outlet": "Tehran Times",
+   "outlets": [
+    "Tehran Times"
+   ],
+   "published": "2026-12-20T10:25:43Z",
+   "first_seen": "2026-12-20T12:48:43Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "global_south"
+   ],
+   "matched": {
+    "global_south": [
+     "inclusive"
+    ]
+   }
+  },
+  {
+   "id": "559c67baf6fd",
+   "title": "Commissioned by the President of the Republic, Benmouloud Represents Algeria at the First Meeting of the World Artificial Intelligence Cooperation Organization in Shanghai",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OT3A2eGhFWHdodGZzQW9vcEFuWTY4aUFLeF92QlNSdkhyRkYzVHlYbUJlNDFvbmdlcGVmX0lISGVSVnNhUnZVYkVJYWRHRV93XzNrcUdR?oc=5",
+   "outlet": "الإذاعة الجزائرية |",
+   "outlets": [
+    "الإذاعة الجزائرية |"
+   ],
+   "published": "2026-12-20T10:05:11Z",
+   "first_seen": "2026-12-20T12:48:43Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "africa",
+    "events"
+   ],
+   "matched": {
+    "africa": [
+     "Algeria*"
+    ],
+    "events": [
+     "meeting*"
+    ]
+   }
+  },
+  {
+   "id": "dc8f9fc9fff8",
+   "title": "世界人工智能合作组织各国代表在上海玩转人工智能",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yREZSdzBTbXFZSjN2RWd5MnBqSzZWOVBQU0hIaW5objhPdmF0aXBqdTR0VjJvXy0wc3VxUUUwVjVoQkR4V25tYXNlQkw3ZzVXblNfRDlFeXZyQQ?oc=5",
+   "outlet": "上观新闻",
+   "outlets": [
+    "上观新闻"
+   ],
+   "published": "2026-12-20T09:46:00Z",
+   "first_seen": "2026-12-20T12:48:43Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
+   "id": "1bc16bd146d4",
+   "title": "“让AI为所有人服务”：世界人工智能合作组织助力全球南方共享机遇",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxcWlfcTNTUHlkMnh5bHZOOG54ZTUtZERzVGs1dnRZYk9XaTQ4Wng0LUxobzhzaGsyWExvc2N4dXRLRnpnUzVTYkN4TkZVbnhVY2ladjhORWhFSHBtbVU1RQ?oc=5",
+   "outlet": "ThePaper.cn",
+   "outlets": [
+    "ThePaper.cn"
+   ],
+   "published": "2026-12-20T09:35:16Z",
+   "first_seen": "2026-12-20T12:48:43Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "global_south"
+   ],
+   "matched": {
+    "global_south": [
+     "全球南方"
+    ]
+   }
+  },
+  {
+   "id": "7c35d2d40d99",
+   "title": "Kenya seeks bigger role in global AI revolution as Mudavadi courts partners",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONUZ2UHdKM1hYT044dFdnclM2ckxXU214eUtEa196VHRLcldJUzF1TzFUdDgzeGxkV1NzRkQwTXpQX1gxM3ZZandPRWdrdmVqeHNZZkl6WVhFcWo3a3FhTTV3YVlLN0ctVkV5aVltdnpVMkwxeng3UnNBRjQ0SGZENjRNeVhKYmpVVUV6a2NYejJHQ3p0dXpxQmRtbnR5MGJlOGJjSFJPTFhzZHJaeFdN?oc=5",
+   "outlet": "Radio47 - Hapa Ndipo",
+   "outlets": [
+    "Radio47 - Hapa Ndipo"
+   ],
+   "published": "2026-12-20T09:34:47Z",
+   "first_seen": "2026-12-20T12:48:43Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-GB",
+    "google_news:en-KE"
+   ],
+   "categories": [
+    "africa"
+   ],
+   "matched": {
+    "africa": [
+     "Kenya*"
+    ]
+   }
+  },
+  {
+   "id": "b0fd5c07abbb",
+   "title": "Mudavadi calls for stronger international partnerships to harness AI",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa3ZsOGxMaWtfUmdqazlHM2hoZk80RDJiMmJ5QnhXT2tkLXV0N1NKdmdNQXlKMmRUNE5rcDRFMHAtODNPYzFRMTFPYklCUl9naWpuSFoxZjVMbHpFRVFKQ0NtQmFJQlplY0JHc0VFYnBuQVFJd250SHpOTlhGTGxrY3Vuak82QjBMLTM5WkxTUm1YNVRTZFE?oc=5",
+   "outlet": "KBC Digital",
+   "outlets": [
+    "KBC Digital"
+   ],
+   "published": "2026-12-20T09:33:23Z",
+   "first_seen": "2026-12-20T12:48:43Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
+   "id": "7eed3ced0586",
+   "title": "Pakistan Calls for Greater Role of Developing Countries in Global AI Governance",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcVl0MmludFVFZndkdnI4QWN0TlRqYW43enQ1elFFVnBIOTI3TXlSbkl2Y0RsX0JaZzlJbkM0RF9CcXhQd01YNDRETHVVaW1yaWdld2xEUVYwT05MVUJhOExqVXBZTkpEZWlObFlYVWFGSTBacW9aRFdHZkg4b1ZnLWQ1NGhWeXJQRXVmOUNiV291dEVjS0NtRmtVak04ZmRBc2o0RjVJT0hZRjNfNUJjS1F6eWRPM2I4WUVQeHVWUGZSNTRtamc?oc=5",
+   "outlet": "Daily Independent",
+   "outlets": [
+    "Daily Independent"
+   ],
+   "published": "2026-12-20T08:37:59Z",
+   "first_seen": "2026-12-20T12:48:43Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "global_south",
+    "governance"
+   ],
+   "matched": {
+    "global_south": [
+     "developing countr*"
+    ],
+    "governance": [
+     "governance"
+    ]
+   }
+  },
+  {
+   "id": "33f3453483cc",
+   "title": "Unchecked AI Race is Risky, Wang Yi Tells Countries at WAICO",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRUpOWE9wdFVBUktBRUdGdElxME1feUc5NmJ5UUVSSUNEb1NmSGNiaXNrRHFVa1dUdXNsMU5kMjNKVHZFVlBNeVJpeGV1Nm50WGliX1Fzc2o1VDBvYnpwVW5yZHdSbm5TamdLNzltVnJIaHJPVHNocFB0SXh6NU1WdjZlV09JWVR3VlpUdm5Za0VIdmtwZkZRZDdTNmRqUdIBqwFBVV95cUxOaFlOOHNHTzlHeFRUQXc0RHZoUTRLY1A5X1FIazdINkRtbml1cy1tZUVpXzFpZkt5ak9sZ2ZQeUhPNGtrYkZFYXNKMzkzWEV2NWJabzBlMlhSc0tJWUhaRWFxekdKRjBuc0I1cnNDVXVhTWY2Yk12b0dBZWdEX1lTNFpvSHg0a1BURW1XbzJ3MDFId09IOXZsNTdJU0JxQ0VwYVBxb0JZdHoyNms?oc=5",
+   "outlet": "Analytics Insight",
+   "outlets": [
+    "Analytics Insight"
+   ],
+   "published": "2026-12-20T07:45:00Z",
+   "first_seen": "2026-12-20T12:48:43Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "official"
+   ],
+   "matched": {
+    "official": [
+     "Wang Yi"
+    ]
+   }
+  },
+  {
+   "id": "559e1be43672",
+   "title": "世界人工智能合作组织理事会全体会议与会嘉宾参观上海AI创新场景",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NdzNNWjNXX0pwZlhjMi1BYWFnUUlJblkzUS1LYW4wV2UtSmdINWNHWlR2TERTSjc4RENrVHRCcVoxcVJqYXhRTkJIQUZUb2VMZzRWOGxZV3BWd2dSM055aDFfOEhwWlZM?oc=5",
+   "outlet": "中国新闻网",
+   "outlets": [
+    "中国新闻网"
+   ],
+   "published": "2026-12-20T07:20:30Z",
+   "first_seen": "2026-12-20T12:48:43Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution",
+    "events"
+   ],
+   "matched": {
+    "institution": [
+     "理事会"
+    ],
+    "events": [
+     "会议"
+    ]
+   }
+  },
+  {
+   "id": "a8c87e260f32",
+   "title": "Mudavadi outlines four priorities in Kenya’s global AI push",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQkdYak9ZOXJXeVE2SWw2bk85S3RJWVZCQmltMHNDMkR5S3lIX1VmSlhyUjZ6eHQ5RDBtODlRMlVTWFBSZDI4UXNZQmV3U1lOSlVXZE1TSzR6LWNDaGRnZV91UkxWMkFRa1Y1cFJENWxWc3ZZVk83NmJBckY3UUR1VjdGTndGSERYLTIyT3NaMm5mdG13T0E?oc=5",
+   "outlet": "People Daily",
+   "outlets": [
+    "People Daily"
+   ],
+   "published": "2026-12-20T07:14:20Z",
+   "first_seen": "2026-12-20T12:48:43Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "africa"
+   ],
+   "matched": {
+    "africa": [
+     "Kenya*"
+    ]
+   }
+  },
+  {
+   "id": "e9ddd47653db",
+   "title": "在上海，他们看到了人工智能走进生活的模样",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85TzZESU5GLThkM09LTDZiamU2b3ZaeU00Y3Y5Rmg5SW1xUVFXNFAtZG5hM2lvdkFBYnluR29TVGtHN0g5bDd6MjE1XzR5Y28wbUhpNm1NSDJCa1VDZ0E?oc=5",
+   "outlet": "上观新闻",
+   "outlets": [
+    "上观新闻"
+   ],
+   "published": "2026-12-20T05:42:00Z",
+   "first_seen": "2026-12-20T12:48:43Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
    "id": "33d2bfe70480",
    "title": "AI时代谁能连接发达国家和发展中国家 弥合智能鸿沟",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6a1lVZ0sxMlRmbWxZeC1rNEdhUjZqZU81RFo0d1BFZlg3VUVpM3F3UHkteXE0RFVnMy10MW1sb2ZiNFpqa0dkVFFFeWxXWlV3X0FMV2N1eWMxOS1qMEN6MnhpVXBZRTJoRDAtWkU3eU4?oc=5",
@@ -85,6 +512,30 @@ window.WAICO = {
      "智能鸿沟"
     ]
    }
+  },
+  {
+   "id": "6d73b00c4bce",
+   "title": "China-led AI cooperation body begins operations | NHK WORLD-JAPAN News",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84d3ZjeVE1OHdPUVhnMUUyOTFnTjIyODVCODdyc3I4V1NXYlkwSTNCNmlpZXYza0l2UWNsTzRpU1ZIQ21oSmJzV1hfZktYSXNfb3JMd2szQTBNVVVpWXdwV1Nhbw?oc=5",
+   "outlet": "NHKニュース",
+   "outlets": [
+    "NHKニュース"
+   ],
+   "published": "2026-12-20T04:18:58Z",
+   "first_seen": "2026-12-20T12:48:43Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
   },
   {
    "id": "4282f7a7b602",
@@ -154,6 +605,27 @@ window.WAICO = {
    "matched": {}
   },
   {
+   "id": "c6a4254e3f57",
+   "title": "世界人工智能合作组织正式运作 中国吁缩小全球AI发展差距",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TUDNtQ3dWNGRhcVlucGR4TGpleDFUMmRsQjlPcm43TXQwMU11SDlqalltQ0hCN0ZjRjl4NnQ5RzN6TlJia1RmR20zdklIaGJKeWs3cmUtbUZUMXN1YVQ4c1UwdnhEOW9vUFBqUVo3bEtyWGlNbVE?oc=5",
+   "outlet": "星洲人",
+   "outlets": [
+    "星洲人"
+   ],
+   "published": "2026-12-20T03:34:40Z",
+   "first_seen": "2026-12-20T12:48:43Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
    "id": "b9d0007e0394",
    "title": "王毅：反对借人工智能打造 “硅幕” ·支持联合国主导 AI 治理规则",
    "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNLXB4Ti1Jd1diZlJYVHNxa0NJSVgwZDdDZVZLR2tVWExvc2RDQUxiYmJrdExCTno1eWFaYnlEYmZ4WXpSUzJfOFZEbWVjbDFYU0VxM1poR045VmpLZVd5VGNMa2tFTTBOVFFnQ0ozN3BXd1NUN1pTMVJVVUJfNEJxWVY4bHhScVlZUFo1Z1dabU5tbE5JVjNqRlJLSzVHZVpvaVZPT2ZiU3lzVmh4cGRhd1FIMHhJUFFrRGtWM0REQjhwT19KYWdtZ0xUSWkyeWp5cEFVb05xZTdpRFByRFBoLVpoZ2FQeTJwWmVHbG95blg2d3lIbFVqbkpTMWdXSERHLV81UHp5Z3JUN18xVWN0QUstSFFqVWRpUFkwWEVIOEpGb2hqUWlKbnNFc3B6UkJxXzJQVW9HU1pGR1BKRmpIYTRrTGJXZ2M?oc=5",
@@ -181,6 +653,33 @@ window.WAICO = {
      "治理",
      "规则",
      "联合国"
+    ]
+   }
+  },
+  {
+   "id": "85da0f42f47b",
+   "title": "China Proposes Establishment of World Artificial Intelligence Cooperation Organization, Now Operational",
+   "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNTkNzbGdpalFjd2d2YTBFYUhrX3FXcm1ld2JZMWs5YmNRbTFWcXVfN08wbk91RXNoVktaNUxDMy1IVktGNkR2dFc3YVVGb2t2VU4tX2s2d3ZkdHZWNW9MVGw0NjlrYU96d0k1bGVmcWlNVnRFS3BSMDZnVXhRMml4SGJMZDRENWliV3lqR0Q5ckcxSl8ydHhwUXZTUlB1aW0xV3BGY3JfREtkNzEyaldNUkZmQVFpeFYyTlhBd3VwQjR2UGJINC1jdjhTSlBMZE8yM0JZQlNSZmxyVF9EWDBfZDB4Qmp3bWlDRGJoTXRJZ0QtajI2SDZ6RmRqWXpCdFQxRUdfU0VEM0R4NlNRbm1mTzJQemR5bnFZTEpMUEJPVUtxa2RRLUExSlk2WU84eVhkbkJZZHhPUTFfS1VCcEJHampuNXpjaHZxRl9COW1LZVBzWmlwQnB6N2Y2Ylgwd1hy?oc=5",
+   "outlet": "联合日报",
+   "outlets": [
+    "联合日报"
+   ],
+   "published": "2026-12-20T03:09:57Z",
+   "first_seen": "2026-12-20T12:48:43Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "institution"
+   ],
+   "matched": {
+    "institution": [
+     "establish*",
+     "operational*"
     ]
    }
   },
@@ -215,7 +714,8 @@ window.WAICO = {
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45NS1MVnhwSC1yeFlubk9zSkpRek5VZF9RT0k1UVhlaDhRNGxKTFktcXBkWk1ZOVNiN21memZKdUlza1dWcVo3RFp3c0VzLVJDbU84UXJTYV9CT0xleWgyUXg0Z281Z2xGa1gyMjMzRQ?oc=5",
    "outlet": "Sin Chew Daily",
    "outlets": [
-    "Sin Chew Daily"
+    "Sin Chew Daily",
+    "Sin Chew"
    ],
    "published": "2026-12-20T02:49:47Z",
    "first_seen": "2026-12-20T05:35:22Z",
@@ -305,13 +805,67 @@ window.WAICO = {
    "matched": {}
   },
   {
+   "id": "6b9f5a0c2499",
+   "title": "WAICO First Council Meeting: Chen Jie Named Chief",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeWJCUDFNNWhOTXg4OERReG51TFExVmc4NTZfVWVKZnlrUFpRUTM0ODMyY2JhN1FQXzl6aFhKcWFCLXJLdGFpS0ZfUl8tV21abzJHaks1SjB2UWZtYndQcUlBM2szaUduUTkwbzg4UVZaN2lEaHVQSktGczhuanlwWUNRWkthZ0M4akxGTjA4NlVEYVE5WjdHWWtieldvWVAwcDQtTWlLcUxTbDRaTkp4QVFGZmpiUQ?oc=5",
+   "outlet": "explainx.ai",
+   "outlets": [
+    "explainx.ai"
+   ],
+   "published": "2026-12-20T00:00:00Z",
+   "first_seen": "2026-12-20T12:48:43Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "institution",
+    "events"
+   ],
+   "matched": {
+    "institution": [
+     "council"
+    ],
+    "events": [
+     "meeting*"
+    ]
+   }
+  },
+  {
+   "id": "9dab50c4d76b",
+   "title": "世界人工智能合作组织投入实体化运行",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Nd00zOFgzblppSzBpUmJSMkdJbkctUXhubmFvUV9sY0FnUHMwU2gzeGlyckVINi1iOE1uVFlCU0hLbjhGc3R6Z2ItVk9YUjdEeHlzMkZ4Mzk2ckJ5dFJFUnROdGZ3YV9rZkxDVzdkdlNqTkE?oc=5",
+   "outlet": "上观新闻",
+   "outlets": [
+    "上观新闻"
+   ],
+   "published": "2026-12-19T23:36:56Z",
+   "first_seen": "2026-12-20T12:48:43Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
    "id": "e1837583acdb",
    "title": "早读｜世界人工智能合作组织在上海实体化运行，中国将提供六项支持",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1VSkh4WU5jN01fbFlQeTRhMC00djdyQWRPUGgyYXlKcUs3TE5tdVhfRnZ0Z1dvWVZXaXpfeEpfaU9xdjlzM1Nsc3A1ZTNnMzd1ZDhvYzdpb2lkdXVpdDJVSnJvckNsd3lpUDlYOFFoTVpXaU5CMWdSZzlMUGY?oc=5",
    "outlet": "新浪财经",
    "outlets": [
     "新浪财经",
-    "Sohu"
+    "Sohu",
+    "上观新闻"
    ],
    "published": "2026-12-19T22:41:04Z",
    "first_seen": "2026-12-20T05:35:22Z",
@@ -499,6 +1053,31 @@ window.WAICO = {
    }
   },
   {
+   "id": "04a5a1978904",
+   "title": "世界人工智能合作组织在上海正式投入实体化运行 王毅提四点建议_天维新闻频道 - Skykiwi.com",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYUV9qWjFFZHBoSXE2aHNNbzNJdVhHUWtreDNLREprM0VCdW15YThqVWxVV21yVkwtZXQwd1NOY1YtenpEMERUYXQ1WVpUaEhGcW4zdVU1WUhZV1ZYd3V2dll3LVlGN2VlcHlpXw?oc=5",
+   "outlet": "SKYKIWI",
+   "outlets": [
+    "SKYKIWI"
+   ],
+   "published": "2026-12-19T18:17:43Z",
+   "first_seen": "2026-12-20T12:48:43Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "official"
+   ],
+   "matched": {
+    "official": [
+     "王毅"
+    ]
+   }
+  },
+  {
    "id": "ae69950f6812",
    "title": "IFC Oman to attract global AI investments",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcG52dWo0NGp3bHFQVEJRdFd5c0lBTDYtN2dqS1NaOC1ERVdBR1VVUUVqejcyRnZRMjdmcDlNMERqdF9RNUY2V0dqTlIzMGNMUDF5SUV1SFBuck1uLUJxaC1HOVdrNm5TN2xUZXc3MFROcTV2WEF6U3NfaXV1cHUzNEpFMG55eVZnRjNTWF9LZ3UtdXpE0gFaQVVfeXFMTTNOc0hwbFZ6MzFNVkd2c3VMUUVSVG1lWlNIYk5seVZzakRLdUhkOVJhY3BHeFB3MWJZOTkxYmtyeUhBeTdKU3BJWWZ4YS1XNWI4Zi1janFKaXJn?oc=5",
@@ -584,7 +1163,8 @@ window.WAICO = {
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRmhab0JqVTF0Q2ItdHgxY2IwR0tvUFZMaFlHWnd4UHVyd3ZrR1hpOGZIOXpPa3NhT3JldldianZOYlZuU2xZRTJHV1Q2TnBuQms4T3VSQkZxMEstSUZOSjFpZUk0aG9NTU9ZUU5SVV94YzRRMExELU9iel9MR0FqVUJRVURGUG8wbF9oUXp0RkxmdEd2Y213WlRmSkdvaXM?oc=5",
    "outlet": "TDM",
    "outlets": [
-    "TDM"
+    "TDM",
+    "澳門廣播電視股份有限公司"
    ],
    "published": "2026-12-19T16:07:51Z",
    "first_seen": "2026-12-19T21:38:50Z",
@@ -610,7 +1190,8 @@ window.WAICO = {
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZERoYXlFblRpbHBDdFdUaEtsb3lHRjlkUXFpNnp0bHRoOHg2Z3l0b1dvNWswUVA5N3VkN1VfLTVlOWN6NlpSWkpYOUhGRFlGMHlid2IzV0VzXzhoU2VGcFUxc1R5VFJYVWdoTlhhejRpdkJ5N3ZRMzdHSTl5cTFtMUQySEhMLUk1UnBv?oc=5",
    "outlet": "Sohu",
    "outlets": [
-    "Sohu"
+    "Sohu",
+    "新浪财经"
    ],
    "published": "2026-12-19T16:03:42Z",
    "first_seen": "2026-12-19T21:38:50Z",
@@ -816,6 +1397,31 @@ window.WAICO = {
     ],
     "events": [
      "meeting*"
+    ]
+   }
+  },
+  {
+   "id": "63cdd5b66205",
+   "title": "Wang Yi Calls for Safeguards to Prevent Unchecked AI Development",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRl9aTWhMbjk2WW45OVlqU1ZRVzRuZXBsTHJENl9pWE1ZZEhfWFNNUnpqbnB1czRYLU95dG9weFBLVVlMdkNNSzVsNEg3a2hEZVo1MFFqc29mc0VNMkE0OTJpNExFU3RJQ2hmV284dHVnOUhZQktYWVBXVHZmZGljdHNCUEpmVzhTRk5paUNUSmtZVHh2RERvVzdRMA?oc=5",
+   "outlet": "China Labour Bulletin",
+   "outlets": [
+    "China Labour Bulletin"
+   ],
+   "published": "2026-12-19T14:35:09Z",
+   "first_seen": "2026-12-20T12:48:43Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-KE"
+   ],
+   "categories": [
+    "official"
+   ],
+   "matched": {
+    "official": [
+     "Wang Yi"
     ]
    }
   },
@@ -1420,7 +2026,8 @@ window.WAICO = {
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9YTFVVQjVVX3hRcGhLVXREb1pncGtsb1c2TERWczdfWk1KVGZnNjF5cDNUSWlELWpCRmNSV21OYk84MWRlSTItNQ?oc=5",
    "outlet": "凤凰网",
    "outlets": [
-    "凤凰网"
+    "凤凰网",
+    "新浪财经"
    ],
    "published": "2026-12-19T12:16:12Z",
    "first_seen": "2026-12-20T05:35:22Z",
@@ -1533,7 +2140,8 @@ window.WAICO = {
    "outlets": [
     "Global Times",
     "China Daily",
-    "Xinhua"
+    "Xinhua",
+    "China Daily Global Edition"
    ],
    "published": "2026-12-19T11:16:00Z",
    "first_seen": "2026-12-19T12:43:06Z",
@@ -1619,7 +2227,8 @@ window.WAICO = {
     "中国新闻网",
     "中华人民共和国外交部",
     "新浪财经",
-    "网易新闻客户端"
+    "网易新闻客户端",
+    "ThePaper.cn"
    ],
    "published": "2026-12-19T10:18:00Z",
    "first_seen": "2026-12-19T12:43:06Z",
@@ -1842,6 +2451,39 @@ window.WAICO = {
    }
   },
   {
+   "id": "3b74373067f3",
+   "title": "王毅出席世界人工智能合作组织理事会全体会议_苏里南_新闻",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qTDZoT19qQzk0ZnI3Y19vQWVZdXhvUDMyaThoYlBRZVhOSjUzSTBFUXFqTF84a1lXVVdBcmFqYzViU2JUbVRIbDR5bXFHSHNYU2Y2a2l5NDdzc0w4ODRr?oc=5",
+   "outlet": "华人头条",
+   "outlets": [
+    "华人头条"
+   ],
+   "published": "2026-12-18T19:05:00Z",
+   "first_seen": "2026-12-20T12:48:43Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution",
+    "official",
+    "events"
+   ],
+   "matched": {
+    "institution": [
+     "理事会"
+    ],
+    "official": [
+     "王毅"
+    ],
+    "events": [
+     "会议"
+    ]
+   }
+  },
+  {
    "id": "27f5d7671cfa",
    "title": "Economy Minister to attend inaugural World Artificial Intelligence Cooperation Organisation council meeting in Shanghai",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQX0VtNGJkcmk3ZmlDMzFCUFRyaE1MUXFhejVPOUxFZVFVRFJ5OHJ1TWJfbWs4STJBMFNyLUw5b1FQZVA2Ni14aGdDelViajgxRlZuRXlIM2RDSHhKVUVtTWppTEtWSFlhZUVMZGlELURpTE1LUzJKOXp3Njg5SUk3VUlSLTlXcDVJOS1VY3U1YlUyLXkyWS1fWnA3VHdMYlE1enFRa1N0MF9PdDlmUWgwSUYtdU9SRGRLNnQwUVNqcmE2dHdHOTFkNXhSeEhsZFB0dWIyNnRRYWJ1STh0R0ctR2Jn?oc=5",
@@ -2045,7 +2687,9 @@ window.WAICO = {
     "手机新浪网",
     "中国驻宋卡总领馆",
     "中华人民共和国驻大韩民国大使馆",
-    "ThePaper.cn"
+    "ThePaper.cn",
+    "上观新闻",
+    "驻宋卡总领事馆"
    ],
    "published": "2026-12-18T08:44:55Z",
    "first_seen": "2026-12-18T13:17:08Z",
