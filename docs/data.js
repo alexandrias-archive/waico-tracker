@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-20T21:53:47Z",
+ "generated": "2026-12-21T06:13:01Z",
  "stats": {
-  "last_run_new": 18,
+  "last_run_new": 11,
   "by_source": {
-   "google_news": 325
+   "google_news": 346
   },
-  "total": 400
+  "total": 411
  },
  "categories": [
   {
@@ -61,6 +61,203 @@ window.WAICO = {
  ],
  "items": [
   {
+   "id": "43f9f00e6831",
+   "title": "China-led AI organization begins operations amid rivalry with US",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNFpWSUgweE9LdFpGTGJEUVpCLWZxS2E5OWNtYzR0NjRBV2oxd0stb0xhTTUwUDQ2V2Z5YU95c1M2MEx5YjFwSzlwWmF1UHB2OGJsQ25iUlV6UUF3eTRNNmpYckpZd0JXRFpVc2Jvd09vSVdhZlNBLWFkcks3ZkgtNDM4aDRxUDhD0gGcAUFVX3lxTE1mT0w3blB4Rm5YSzd5ZEJCRjJuSEpMQmcxX3FHcEltczFjcC1JamNmV0hDOGo2dVBOOXZYM1FCUURKWGhoVFd6dXdQWS1zb1V3dC1JNFN2SjRpMGlsemdvaVZWRHNPWDRZVF9YeVUzWUJxbVgzMHZOeXZCSzByS3RMbTdZMENyZUxMbk0yc200bFEtS3JvOXg2VG9mOA?oc=5",
+   "outlet": "Chosunbiz",
+   "outlets": [
+    "Chosunbiz"
+   ],
+   "published": "2026-12-21T04:47:00Z",
+   "first_seen": "2026-12-21T06:13:01Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "analysis"
+   ],
+   "matched": {
+    "analysis": [
+     "rival*",
+     "US"
+    ]
+   }
+  },
+  {
+   "id": "16d1b2d4bbc6",
+   "title": "王毅：中国全力支持世界人工智能合作组织 助成员国部署主权大模型",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LQThCZ0hqNE5XWkMxaW4zS1BMbmZ3TXF2NndlRFNqaWNuSFhjTzZMQS1MZ1c2bTlLNGpmWDhLN0tEVERJVUh2bmJVa3JhM2x4YTdWOUY5N3M0OVFqVWlYZTZtOEl6MTBBQlN2emZEb1E?oc=5",
+   "outlet": "AAstocks",
+   "outlets": [
+    "AAstocks"
+   ],
+   "published": "2026-12-21T04:04:00Z",
+   "first_seen": "2026-12-21T06:13:01Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "membership",
+    "official",
+    "tech_industry"
+   ],
+   "matched": {
+    "membership": [
+     "成员"
+    ],
+    "official": [
+     "王毅"
+    ],
+    "tech_industry": [
+     "大模型"
+    ]
+   }
+  },
+  {
+   "id": "6bfa1b8f5a3f",
+   "title": "王毅：中國全力支持世界人工智能合作組織助成員國部署主權大模型財經新聞Financial News",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZXdUMHN1SmRNcUVFT3gyejlaaFNRelpBTXdOU29UNGZXQVhVMlNtQXlUcEtuRWVUbTNoMlptVV9DMGdzYXlmRXJMNGIwNFJuYTVuQ0VwRmo2S25QaVc1ay0zaFNEcjZVODdJdUM1bXg4RDF0MlY1OHV0WjdnY3lET0lMbjhhRXhNOEMycTZ4T0hCOHZJYmc?oc=5",
+   "outlet": "AAstocks",
+   "outlets": [
+    "AAstocks"
+   ],
+   "published": "2026-12-21T04:04:00Z",
+   "first_seen": "2026-12-21T06:13:01Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-TW",
+    "google_news:zh-HK"
+   ],
+   "categories": [
+    "official",
+    "tech_industry"
+   ],
+   "matched": {
+    "official": [
+     "王毅"
+    ],
+    "tech_industry": [
+     "大模型"
+    ]
+   }
+  },
+  {
+   "id": "bf77be085c51",
+   "title": "世界人工智能合作组织理事会走访模速空间 AI如何改变生活 他们来上海找答案",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTk5zcUtDWER1V3dpeVF0elZERWxEcUdXeEo2MzFXZkRVa200azJzRmdadnliVzJTcUlfMWVKN2V4Szc0UTNMbVhTaTdHLUQ1ZUhlUVN1SE9YXy1DRXp4aUlVZjR0VGNVOXBLNjNNN05ZWFB4S3FNeXUyWDlUWlZnVg?oc=5",
+   "outlet": "新浪网",
+   "outlets": [
+    "新浪网"
+   ],
+   "published": "2026-12-21T03:01:22Z",
+   "first_seen": "2026-12-21T06:13:01Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution"
+   ],
+   "matched": {
+    "institution": [
+     "理事会"
+    ]
+   }
+  },
+  {
+   "id": "30bfbddcc1cb",
+   "title": "China pledges AI financing and model training help as WAICO begins operations",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFSFlJandINXhrak9IUkstNmlfWHBwdGhtTkdSdTgwMVdnQ3Q5ZXIxVUxOVlVXYS1qeUlvWUYxVWNYY0lsSVhLc1V3TmtMY0w1UWd4MHBPN3RxSFlTWFZyMHpMU1dXR09jbWZCNVJHT0VGc19mMmNYcXpB?oc=5",
+   "outlet": "Crypto Briefing",
+   "outlets": [
+    "Crypto Briefing"
+   ],
+   "published": "2026-12-21T01:06:59Z",
+   "first_seen": "2026-12-21T06:13:01Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "global_south"
+   ],
+   "matched": {
+    "global_south": [
+     "training"
+    ]
+   }
+  },
+  {
+   "id": "3e7d7d6c3602",
+   "title": "China pledges financing and help building national AI models as WAICO begins operations",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRmZIWE9CcWRPSW1GMWFwQldLNjFTc2d4cV93aFJ4STdLV2FCTnc2T0w1QkdEQ3UxTDNHbG80cTVuSUpjRHFYN0hhTVpkSV9DbkR6Vm5yTGpUQ1pWRGR1dzlscjRvQjJTeXE4MG5MLVlTTEc3YnRmR2xwWGRFQlZkc0VHSGRXdzJHLVBGT0tfSk1SbTF6NWVlUlV3?oc=5",
+   "outlet": "digitimes",
+   "outlets": [
+    "digitimes"
+   ],
+   "published": "2026-12-21T00:57:05Z",
+   "first_seen": "2026-12-21T06:13:01Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "tech_industry"
+   ],
+   "matched": {
+    "tech_industry": [
+     "AI model*"
+    ]
+   }
+  },
+  {
+   "id": "4a2bc57c2d53",
+   "title": "World AI cooperation body starts operations in Shanghai",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSXZvbFp4N1NHQjl6YlFGaEQwU05neWdidmloaVpfRmc1VkFTMnBPemllWWFRMm1fbkVBU2c4YnRMRFk3Xy1lUUpsQXJFT2xrVnBrUE0xUnQ2M2d5Qnk5alBQRm9CckxUUGp1aDd4YWlPbGViUVJad2VjVWxWYVBTag?oc=5",
+   "outlet": "China Daily Global Edition",
+   "outlets": [
+    "China Daily Global Edition"
+   ],
+   "published": "2026-12-20T23:07:05Z",
+   "first_seen": "2026-12-21T06:13:01Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
    "id": "8b308f1c658b",
    "title": "Iran, China discuss expanding cooperation in AI, advanced technologies",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMktEVGJCQW9JajBjSkdkdUFMRDhtLXdRQ0pSdXVZQlpMVDhHVHlQY3hHS0pNdWh5aXF5d0FEc3RyNVRNRHN4Zm05dk5tVWpQYWdHS2RIMm43U0dpRnUzVTBFOFZrNUk4bGFUeUNxeU9VNVQzWWdlM1VjQWkySlFMMnlHaEdLdWljMzhVc0R4R1gxQVNRQ1I5bHhkZnIwd1RVSl9EUUFn?oc=5",
@@ -82,6 +279,97 @@ window.WAICO = {
     "other"
    ],
    "matched": {}
+  },
+  {
+   "id": "c7aae0bd1301",
+   "title": "AI regulation: What WAICO’s launch means for China’s AI ambitions",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObFlDR0JmeXEzYjdpanNERDBqNDBic1ZlRXNwM0w2WVJ0cVlMcjRINUxZVkVjVVl4Tnh5VVptSHplRTBfM1RLOU9OR2FzU1ZCVEJvNk5zNUFYMmRDbXhWd0w3djdQRk1KUnBrc0txQUJmbDJFWFRSZVZMWHAtcVhsUHJxM081NU5qOXdWdHRadmJlRTFUZnJNcVY4UGxBdXZJYTN5RlZNSVAyOFRC?oc=5",
+   "outlet": "Table.Briefings",
+   "outlets": [
+    "Table.Briefings"
+   ],
+   "published": "2026-12-20T21:25:26Z",
+   "first_seen": "2026-12-21T06:13:01Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "institution",
+    "governance"
+   ],
+   "matched": {
+    "institution": [
+     "launch*"
+    ],
+    "governance": [
+     "regulat*"
+    ]
+   }
+  },
+  {
+   "id": "be056388985e",
+   "title": "At Shanghai summit, Pakistan calls for greater global south role in shaping AI",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbS1fRzkzek9TdkNuQ0FQOVR3aEZaNkFTWUhJS2ZpTVhBeUxUd2RVelhSeWl0M1JpOW1QMUNOUC1fRVFTeFhGVWNSdmNUODJyVGpQM0pjekw0aEFNbGNyTUo0OTlWcXFKY3VoRi1LNTFaSFUyMFlyZTlKS05SSlMza2RQMkVkNnhudVVqSmg3MnpFXzRpY0FCXzJYeFJ6eWo5M0F5blJqWFh0b0VvM1FiN0J3?oc=5",
+   "outlet": "Daily Times",
+   "outlets": [
+    "Daily Times"
+   ],
+   "published": "2026-12-20T21:15:43Z",
+   "first_seen": "2026-12-21T06:13:01Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "global_south",
+    "events"
+   ],
+   "matched": {
+    "global_south": [
+     "Global South"
+    ],
+    "events": [
+     "summit*"
+    ]
+   }
+  },
+  {
+   "id": "0ce3b69f8140",
+   "title": "Bilal Bin Saqib demands equitable access to AI resources for developing countries",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOTkwaEcwZWxqNnUteGhXcGI4OTRCWm81OXI4a1RhTVB6VU1qXzNrTEtVT3R0LUZBbHIwYWVfWUVocHFNd1k1NHpHdHVfR29sTDlWOWRXSnQ0Z20tQm83S3c2ZEtmbDNiZWNJVmRsa3BmdS01cm1ncTc1UHVTYzJ3UWVaV0FKSHIzR3JFSXAybExZV2VkUWdWbzgtaFNZV28wS1BSOXJ6SDJZQlZlSzRxUWVR?oc=5",
+   "outlet": "The Nation (Pakistan )",
+   "outlets": [
+    "The Nation (Pakistan )"
+   ],
+   "published": "2026-12-20T21:06:00Z",
+   "first_seen": "2026-12-21T06:13:01Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "global_south"
+   ],
+   "matched": {
+    "global_south": [
+     "developing countr*"
+    ]
+   }
   },
   {
    "id": "5135ec6d9bd6",
@@ -226,6 +514,28 @@ window.WAICO = {
    "matched": {}
   },
   {
+   "id": "8f9de23e643b",
+   "title": "世界人工智能合作組織通過內部規章 進入實質運作新階段",
+   "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxOdHJaUFZtdGJOVDlxLVU0NEVqa054MUJKTUNQOU1ZcEFWRFFsenNMV1NJQnJfa1FvUFYyZW54OVF6bVlLS0FCVU1GNTRfTXhoeXNfckpJOXF2UGFqaUFhVXlkd2lHR0Fja1ktNmZxM2V6dFhWSWx2SWVpMXRoYTVJRjg3T0g3Z3hoWWR3RlVyX1lsUmRnWUJXVTBRTkpzU0VnakVZNXIzTTBrTHpxcHFfelA2WnZlWnRWZDRMdTd0R3NISmNuLVRtdVBNbWpzN3N1UVU2dTJabGtmb2RvMkxITFV1T0YtZ0hST0FaRkM1SGpQUFFOZHVlMDU2WEV0bUx5QUxiYVFFMFYxYVlxaWZIb3BwMHpIOUVJczc5Qk13dU5iRU5EQkl2MTAtMXNtRzRmYlpxWTRQelpwR2pqZkZ4OHlFZUU4eTV0VkFzRkdoOEo4NE1maFhucG1GZ0ZDOF9ENlNIX05VV3phbXl2NmRF?oc=5",
+   "outlet": "巴士的報",
+   "outlets": [
+    "巴士的報"
+   ],
+   "published": "2026-12-20T15:52:00Z",
+   "first_seen": "2026-12-21T06:13:01Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-TW",
+    "google_news:zh-HK"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
    "id": "efa7315d463d",
    "title": "世界AI合作组织总部设在上海，会给本地带来啥发展红利？",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kemJzWldCT0JueHV5VEdLUUtpckRyanBNTnp3YnhQN1ZXWnhDOVpLTE1OUWFvaTNMbi1mMmZVSFExNGdNZTMyQWNxc215dG05N2NsU09mczNlVTRPRUs0RS1BSGM4b2NUV0lhcU1CaUF1NEZrRVE?oc=5",
@@ -355,7 +665,8 @@ window.WAICO = {
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVUJTUDh1OUFjNjdYeS1fallmdVk4bzlhT1RKb1FzeTVESk5MNXY4Sjh4cnZiLUR4ZFZmZVhJS2wxV1huTWV1bXZUa0RnYmszNDIweGsycU9zNnN5cjFKY3huaW8zZzhTUi1rMmU2WUVydS1jQlVtZG5haWxEMFJOSWpR?oc=5",
    "outlet": "China Daily Global Edition",
    "outlets": [
-    "China Daily Global Edition"
+    "China Daily Global Edition",
+    "China Daily"
    ],
    "published": "2026-12-20T13:15:35Z",
    "first_seen": "2026-12-20T21:53:47Z",
@@ -559,7 +870,8 @@ window.WAICO = {
    "outlet": "富途牛牛",
    "outlets": [
     "富途牛牛",
-    "Sohu"
+    "Sohu",
+    "搜狐网"
    ],
    "published": "2026-12-20T11:01:09Z",
    "first_seen": "2026-12-20T12:48:43Z",
@@ -697,7 +1009,8 @@ window.WAICO = {
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yREZSdzBTbXFZSjN2RWd5MnBqSzZWOVBQU0hIaW5objhPdmF0aXBqdTR0VjJvXy0wc3VxUUUwVjVoQkR4V25tYXNlQkw3ZzVXblNfRDlFeXZyQQ?oc=5",
    "outlet": "上观新闻",
    "outlets": [
-    "上观新闻"
+    "上观新闻",
+    "搜狐网"
    ],
    "published": "2026-12-20T09:46:00Z",
    "first_seen": "2026-12-20T12:48:43Z",
@@ -932,7 +1245,8 @@ window.WAICO = {
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85TzZESU5GLThkM09LTDZiamU2b3ZaeU00Y3Y5Rmg5SW1xUVFXNFAtZG5hM2lvdkFBYnluR29TVGtHN0g5bDd6MjE1XzR5Y28wbUhpNm1NSDJCa1VDZ0E?oc=5",
    "outlet": "上观新闻",
    "outlets": [
-    "上观新闻"
+    "上观新闻",
+    "搜狐网"
    ],
    "published": "2026-12-20T05:42:00Z",
    "first_seen": "2026-12-20T12:48:43Z",
@@ -1206,7 +1520,8 @@ window.WAICO = {
    "found_via": [
     "google_news:en-US",
     "google_news:en-GB",
-    "google_news:en-NG"
+    "google_news:en-NG",
+    "google_news:en-KE"
    ],
    "categories": [
     "governance"
@@ -1680,7 +1995,8 @@ window.WAICO = {
    "outlets": [
     "Sohu",
     "新浪财经",
-    "京报网"
+    "京报网",
+    "腾讯新闻"
    ],
    "published": "2026-12-19T16:03:42Z",
    "first_seen": "2026-12-19T21:38:50Z",
@@ -2723,7 +3039,8 @@ window.WAICO = {
     "中华人民共和国外交部",
     "新浪财经",
     "网易新闻客户端",
-    "ThePaper.cn"
+    "ThePaper.cn",
+    "人民日报"
    ],
    "published": "2026-12-19T10:18:00Z",
    "first_seen": "2026-12-19T12:43:06Z",
