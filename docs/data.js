@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-22T00:58:28Z",
+ "generated": "2026-12-22T14:32:59Z",
  "stats": {
-  "last_run_new": 6,
+  "last_run_new": 12,
   "by_source": {
-   "google_news": 379
+   "google_news": 404
   },
-  "total": 440
+  "total": 452
  },
  "categories": [
   {
@@ -61,6 +61,278 @@ window.WAICO = {
  ],
  "items": [
   {
+   "id": "f1a5d73509f1",
+   "title": "WAICO begins operations and appoints its first secretary-general",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FY3FyY3RvZHFPZUZxWk1ONlRCUmZZek50WVRMTFM3SWlQMkRRSDg4bWR0YS1mdXI0WjBmbms1VW5PZ0hCZ2tpdnYycGpQeGhJeDU4TW5xNy1fRlFBeU14N1pvYk1IUmFvUGxNNDBHa2R1dzR4?oc=5",
+   "outlet": "International Business Times",
+   "outlets": [
+    "International Business Times"
+   ],
+   "published": "2026-12-22T11:51:22Z",
+   "first_seen": "2026-12-22T14:32:59Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "institution"
+   ],
+   "matched": {
+    "institution": [
+     "secretary-general"
+    ]
+   }
+  },
+  {
+   "id": "93fefc5b948c",
+   "title": "Senegal strengthens role in global AI governance through WAICO",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYmNHcldPclFBVlpZYVlSMnpPSTNGNDRVT1JBSDhFT1BUOFBnaEJMMmxhaUowOUtzNVNTTDBiV2ctT0JLbFhlZGRXMFg1ZWF4dzYtOFp3NHVQSnZzc0pkNEoyUHd0SXlZdDlqRDI4allTXzN0akZvV2xmYVF5cVdNR1JrTDd3M1FveFp3MnNXb3RoR2duSlBtdW1sd2Z4MWxJMGVv?oc=5",
+   "outlet": "Tech Review Africa",
+   "outlets": [
+    "Tech Review Africa"
+   ],
+   "published": "2026-12-22T11:41:23Z",
+   "first_seen": "2026-12-22T14:32:59Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "africa",
+    "governance"
+   ],
+   "matched": {
+    "africa": [
+     "Senegal*"
+    ],
+    "governance": [
+     "governance"
+    ]
+   }
+  },
+  {
+   "id": "744cd2ea5188",
+   "title": "Ethiopia participates in inaugural world AI cooperation organisation council meeting in Shanghai",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUjBubjR2UXNvOGxlNVk2TW9xTERRU2w5MC1MWVZkREpoT1pxRmtlRUNfRTJlaXdLMjI0Uk9oZkM2Sk42ZHhNUEZEOF83SEtyTkNvbXlyU0FkdXVleHM4THBnX0xMVmx6Q2hyWFREZUJjT3lxTl8xUE5yV0o3dmpWODY3QkFXZE5XY3dMcTRPaGVmSGRYY0J6Q20xM0lOWVpRMk1BWGk5QW5DenBYbVNaWVB3cmlNRkdpNmdsRldZbDJ6S0FfQWJJN3V6VEZLOFNQ?oc=5",
+   "outlet": "Tech Review Africa",
+   "outlets": [
+    "Tech Review Africa"
+   ],
+   "published": "2026-12-22T11:36:35Z",
+   "first_seen": "2026-12-22T14:32:59Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-GB"
+   ],
+   "categories": [
+    "institution",
+    "africa",
+    "events"
+   ],
+   "matched": {
+    "institution": [
+     "council"
+    ],
+    "africa": [
+     "Ethiopia*"
+    ],
+    "events": [
+     "meeting*"
+    ]
+   }
+  },
+  {
+   "id": "409696951a52",
+   "title": "王毅出席世界人工智能合作组织会议，反对以人工智能编织“硅幕”",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QYmxCbjFuWkRiRDVTVlRLYTg0ZlUwcngwaTVDYVZWNEQ4QmpJSFl3VEJ5QldOQzFjYTdmMmNSbllwWXJWYnlhNERKN3k?oc=5",
+   "outlet": "凤凰网科技",
+   "outlets": [
+    "凤凰网科技"
+   ],
+   "published": "2026-12-22T11:19:22Z",
+   "first_seen": "2026-12-22T14:32:59Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "official",
+    "events"
+   ],
+   "matched": {
+    "official": [
+     "王毅"
+    ],
+    "events": [
+     "会议"
+    ]
+   }
+  },
+  {
+   "id": "80bf31acd2c9",
+   "title": "China AI cooperation organization: 38 Nations and a bold bid to rival U.S.",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTEVmc0o0eTlrN0pzalBjOHY5SXJLNWRCdTFKek1zbFAyaFZOcjNVcG9xZ2dvS2lYeWE0WW9VNjBZX1RoOGpiYmp3b1l3VnZqaTJwYWVVM2l3eXA2eDlwVGRMYUdzVDJEZUVZb3JJUDhCYXF5QnBBU185R182RUhNUnhhVWo0S0wtbnFGNmI3aFlTOC1DMDhTbWpSSWo0MS1HNmhaVlhtUUw?oc=5",
+   "outlet": "Monthly Review",
+   "outlets": [
+    "Monthly Review"
+   ],
+   "published": "2026-12-22T11:08:56Z",
+   "first_seen": "2026-12-22T14:32:59Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "analysis"
+   ],
+   "matched": {
+    "analysis": [
+     "rival*",
+     "U.S."
+    ]
+   }
+  },
+  {
+   "id": "26e98b3ec95e",
+   "title": "Indonesia champions developing nations at WAICO session in China",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU1lxZUtWTTVOdDAzMDJVeFBCMlpkZTNyXzJPMXJKcUJqdlE2aHpvOEU0ckctekRqWVh5eTIwMXlhWUJVOXI0WWZiS1pzNVNFUmotRVBEdnh5YVBCQUcwUUhXT29lS01wcWZlQXpHNU9XUldIN2VLLWdlWUVjTEh0S1dNOVFuQXhsU0dheERORlBmcUJxaV9PQTFzRUJtOEh2T0xZYVFqYTVWQdIBqgFBVV95cUxQU1lxZUtWTTVOdDAzMDJVeFBCMlpkZTNyXzJPMXJKcUJqdlE2aHpvOEU0ckctekRqWVh5eTIwMXlhWUJVOXI0WWZiS1pzNVNFUmotRVBEdnh5YVBCQUcwUUhXT29lS01wcWZlQXpHNU9XUldIN2VLLWdlWUVjTEh0S1dNOVFuQXhsU0dheERORlBmcUJxaV9PQTFzRUJtOEh2T0xZYVFqYTVWQQ?oc=5",
+   "outlet": "ANTARA News",
+   "outlets": [
+    "ANTARA News"
+   ],
+   "published": "2026-12-22T09:42:18Z",
+   "first_seen": "2026-12-22T14:32:59Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "global_south"
+   ],
+   "matched": {
+    "global_south": [
+     "developing nation*"
+    ]
+   }
+  },
+  {
+   "id": "7a4ee05181ea",
+   "title": "世界人工智能合作组织理事会任命陈杰为该组织首任秘书长，外交部：陈杰秘书长是中国工程院院士，中方提名得到各成员国的广泛支持",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEQ3poYVV1UTNGU3lPNFN4bzFneVpSbXE1aC1vTkZzTGJYM29DLVhpSmRrTjhjdXNNNEpQajRMUXI3czNtUHhEclJlVEJpcE1IVVZpS3FBSS1NN19HSURFcko4VG5DSGxyU2pCSUg5OTRzUQ?oc=5",
+   "outlet": "新浪网",
+   "outlets": [
+    "新浪网"
+   ],
+   "published": "2026-12-22T06:33:00Z",
+   "first_seen": "2026-12-22T14:32:59Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution",
+    "membership",
+    "official"
+   ],
+   "matched": {
+    "membership": [
+     "成员"
+    ],
+    "institution": [
+     "秘书长",
+     "理事会"
+    ],
+    "official": [
+     "外交部"
+    ]
+   }
+  },
+  {
+   "id": "9b949c5da927",
+   "title": "外交部介绍世界人工智能合作组织首任秘书长陈杰情况：曾任同济大学校长，中方提名获一致通过",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMRUViUjVKakV4ZXZUdllla1Z3Z2FrNDlqNDZ0WXprY3I3OXdNR21zOHpqSHVmdkd6Z0dVdFg0YXNETy1xX1RnUkF6cXpqYUxFMFRfVDZyR21XcDBLakFEcGs0SDNYV1k0TlBpYUtBQ0N5QmZkRHM4NllwZXRWcFU?oc=5",
+   "outlet": "新浪网",
+   "outlets": [
+    "新浪网"
+   ],
+   "published": "2026-12-22T05:27:33Z",
+   "first_seen": "2026-12-22T14:32:59Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution",
+    "official"
+   ],
+   "matched": {
+    "institution": [
+     "秘书长"
+    ],
+    "official": [
+     "外交部"
+    ]
+   }
+  },
+  {
+   "id": "a63e41615ee1",
+   "title": "US export controls; WAICO meets; Central Rural Work Conference; MERS; China in the center of the world stage",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZRU50U2hjdjE0bTViNkk1RVZJTkNOWi1ZWkFxX094YUMxV2xIaXVXRm55UHozc3FoVlVfZnBhUTJMLURfQnY3QUpuS3JhNEhCMlVCdFVmdXdDWXVRc1RrTFRob2t4TTg?oc=5",
+   "outlet": "Sinocism | Bill Bishop",
+   "outlets": [
+    "Sinocism | Bill Bishop"
+   ],
+   "published": "2026-12-21T22:53:36Z",
+   "first_seen": "2026-12-22T14:32:59Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "events",
+    "analysis"
+   ],
+   "matched": {
+    "events": [
+     "conference*"
+    ],
+    "analysis": [
+     "US"
+    ]
+   }
+  },
+  {
    "id": "a94b02b7e68e",
    "title": "中方欢迎更多志同道合国家尽快加入世界人工智能合作组织",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41Tm1GMzNqSFdvZkc2NGJ2VlF1c1gycDlTMXFHbjRrYm5URk9ObjNaS0xJRmlTNGJsR2J2M0ZuTWNKTktfR1lqUnRKQk9jTGk5NHI4MXV5VnpFUjVWUnVaeGExU3pxTXpVMTRHTHNMcU9QaDA?oc=5",
@@ -75,6 +347,32 @@ window.WAICO = {
    "focus": "headline",
    "found_via": [
     "google_news:zh-CN"
+   ],
+   "categories": [
+    "membership"
+   ],
+   "matched": {
+    "membership": [
+     "加入"
+    ]
+   }
+  },
+  {
+   "id": "fcd8cae14633",
+   "title": "中方歡迎更多志同道合國家盡快加入世界人工智能合作組織",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByZVVFTm12V1h1Qng2ZVRaZVZsU3BmT3FvSzNqZERrSHk5dmtQV3AxckVwYWF0UEZjdUd3MW4xaW02eXFHaFhvMWtVUXptczN5YlpyazJtNWp0UUdwWTdwRDF0NC1zVnh0YjliaWh1UQ?oc=5",
+   "outlet": "www.hkcna.hk",
+   "outlets": [
+    "www.hkcna.hk"
+   ],
+   "published": "2026-12-21T13:55:00Z",
+   "first_seen": "2026-12-22T14:32:59Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-TW",
+    "google_news:zh-HK"
    ],
    "categories": [
     "membership"
@@ -243,7 +541,8 @@ window.WAICO = {
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWpoRnQ0Q1VFak5tX1owMnRWUjdrZmhNdllZWXg4Vm02ZjA1VzM4UUpfX3c1RmhrZHI1XzFKc1pSRi1MeHo5Q2xBbGM2ZWNBajYwOW1lZk5aUDB2TXZfb1pzTC1ucmRFRDRmZzhROGlmaDhydXdKZmkxZnh6Zlh4c3dpaEo?oc=5",
    "outlet": "ARYnews.tv",
    "outlets": [
-    "ARYnews.tv"
+    "ARYnews.tv",
+    "Geo News"
    ],
    "published": "2026-12-21T11:44:05Z",
    "first_seen": "2026-12-21T16:06:04Z",
@@ -252,7 +551,9 @@ window.WAICO = {
    "focus": "search",
    "found_via": [
     "google_news:en-US",
-    "google_news:en-NG"
+    "google_news:en-NG",
+    "google_news:en-GB",
+    "google_news:en-KE"
    ],
    "categories": [
     "global_south"
@@ -437,6 +738,35 @@ window.WAICO = {
     "institution": [
      "secretary-general",
      "operational*"
+    ]
+   }
+  },
+  {
+   "id": "ecc48796f872",
+   "title": "世界人工智能合作组织理事会全体会议与会嘉宾参观上海AI创新场景-欧时大参–欧时网",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS2hZVEJvbHFXYkF6d3NZVFR2ZXNUdzY3c1B6aFZ3SlY1V2hMSEsyZnlaNS0wcm9mSk1rM3dpclN1bDdiOFpVQzk2aHlqejJFcEZtOFBXb1BoT0hvNnVxN0tHUXlJbTkyME1FTFRvNExkTFdRSkFtTXBRdlh5TERKUHg2Yjhob2diVGZxNVlGekQzazVUTXc?oc=5",
+   "outlet": "欧洲时报",
+   "outlets": [
+    "欧洲时报"
+   ],
+   "published": "2026-12-21T09:19:40Z",
+   "first_seen": "2026-12-22T14:32:59Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution",
+    "events"
+   ],
+   "matched": {
+    "institution": [
+     "理事会"
+    ],
+    "events": [
+     "会议"
     ]
    }
   },
@@ -816,7 +1146,8 @@ window.WAICO = {
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSjhGa3dBNlhqY3B2UlRjcTVJblFwVTdjWUNOd01rU1V3czJMOE5pUkpxdDRtRG9LNE5VSXpjNHV0b1hvcTU1NjlfZDJUZ1p4WkV6Q2poRlVZcVQzamQwaVVKeW5zcjA1ZVBRS3p5bDBMUTFka20wNG9UWElzS0duVS02Ml93UQ?oc=5",
    "outlet": "AAstocks",
    "outlets": [
-    "AAstocks"
+    "AAstocks",
+    "AASTOCKS.com"
    ],
    "published": "2026-12-21T04:04:00Z",
    "first_seen": "2026-12-22T00:58:28Z",
@@ -824,7 +1155,8 @@ window.WAICO = {
    "summary": "",
    "focus": "headline",
    "found_via": [
-    "google_news:zh-TW"
+    "google_news:zh-TW",
+    "google_news:zh-HK"
    ],
    "categories": [
     "official",
@@ -1746,6 +2078,31 @@ window.WAICO = {
    "matched": {}
   },
   {
+   "id": "8b1a0a2b3b5d",
+   "title": "中国工程院院士，任世界人工智能合作组织首任秘书长",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tOGJwaG9wVUZHZG5scU0xQmlwdkw0LVgySUJld0xNQjNjc2psWnkzNHVrSlB0M05VV2plTkFXSzNBcUtyODBreEhRb3lydEpqRXhucWNR?oc=5",
+   "outlet": "QQ News",
+   "outlets": [
+    "QQ News"
+   ],
+   "published": "2026-12-20T10:31:28Z",
+   "first_seen": "2026-12-22T14:32:59Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution"
+   ],
+   "matched": {
+    "institution": [
+     "秘书长"
+    ]
+   }
+  },
+  {
    "id": "2d9c1eef948e",
    "title": "WAICO: Iran calls for inclusive global AI value chain to counter tech monopoly",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTE9HNjZHU2UzV2R4RDlwOUUyMHItdExPNkRkc2Z5aHhzZUVadVoxanBjNlBNZjNua25yZTh5T09qZUpnaVdiYk0ySGk4TnpIMUFPV2NNUG8xdjllLTVFUlV1Q1dpOVpJTjFaaFFTM0tLVE4xUGluamZSeGRESy1XbnBzYV9HWnVVdzNzcHh3UDlCU3pPV2toUkNuc0xBYWxaYVJvRjVR?oc=5",
@@ -1810,7 +2167,8 @@ window.WAICO = {
    "outlet": "上观新闻",
    "outlets": [
     "上观新闻",
-    "搜狐网"
+    "搜狐网",
+    "腾讯新闻"
    ],
    "published": "2026-12-20T09:46:00Z",
    "first_seen": "2026-12-20T12:48:43Z",
@@ -1908,7 +2266,8 @@ window.WAICO = {
    "outlet": "凤凰网",
    "outlets": [
     "凤凰网",
-    "新浪网"
+    "新浪网",
+    "QQ News"
    ],
    "published": "2026-12-20T09:25:44Z",
    "first_seen": "2026-12-20T21:53:47Z",
@@ -2333,7 +2692,9 @@ window.WAICO = {
    "summary": "",
    "focus": "headline",
    "found_via": [
-    "google_news:zh-CN"
+    "google_news:zh-CN",
+    "google_news:zh-TW",
+    "google_news:zh-HK"
    ],
    "categories": [
     "other"
@@ -2833,7 +3194,8 @@ window.WAICO = {
     "Sohu",
     "新浪财经",
     "京报网",
-    "腾讯新闻"
+    "腾讯新闻",
+    "ThePaper.cn"
    ],
    "published": "2026-12-19T16:03:42Z",
    "first_seen": "2026-12-19T21:38:50Z",
@@ -3472,7 +3834,8 @@ window.WAICO = {
    "outlet": "上观新闻",
    "outlets": [
     "上观新闻",
-    "Sohu"
+    "Sohu",
+    "上观"
    ],
    "published": "2026-12-19T13:05:00Z",
    "first_seen": "2026-12-19T21:38:50Z",
@@ -3911,7 +4274,8 @@ window.WAICO = {
     "新浪财经",
     "网易新闻客户端",
     "ThePaper.cn",
-    "人民日报"
+    "人民日报",
+    "中华人民共和国驻大韩民国大使馆"
    ],
    "published": "2026-12-19T10:18:00Z",
    "first_seen": "2026-12-19T12:43:06Z",
@@ -4374,7 +4738,8 @@ window.WAICO = {
     "中华人民共和国驻大韩民国大使馆",
     "ThePaper.cn",
     "上观新闻",
-    "驻宋卡总领事馆"
+    "驻宋卡总领事馆",
+    "https://capetown.china-consulate.gov.cn/"
    ],
    "published": "2026-12-18T08:44:55Z",
    "first_seen": "2026-12-18T13:17:08Z",
