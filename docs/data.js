@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-21T16:06:04Z",
+ "generated": "2026-12-22T00:58:28Z",
  "stats": {
-  "last_run_new": 23,
+  "last_run_new": 6,
   "by_source": {
-   "google_news": 389
+   "google_news": 379
   },
-  "total": 434
+  "total": 440
  },
  "categories": [
   {
@@ -60,6 +60,31 @@ window.WAICO = {
   }
  ],
  "items": [
+  {
+   "id": "a94b02b7e68e",
+   "title": "中方欢迎更多志同道合国家尽快加入世界人工智能合作组织",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41Tm1GMzNqSFdvZkc2NGJ2VlF1c1gycDlTMXFHbjRrYm5URk9ObjNaS0xJRmlTNGJsR2J2M0ZuTWNKTktfR1lqUnRKQk9jTGk5NHI4MXV5VnpFUjVWUnVaeGExU3pxTXpVMTRHTHNMcU9QaDA?oc=5",
+   "outlet": "www.hkcna.hk",
+   "outlets": [
+    "www.hkcna.hk"
+   ],
+   "published": "2026-12-21T13:55:00Z",
+   "first_seen": "2026-12-22T00:58:28Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "membership"
+   ],
+   "matched": {
+    "membership": [
+     "加入"
+    ]
+   }
+  },
   {
    "id": "4c46de12013c",
    "title": "Pakistan calls for greater Global South role in shaping AI governance",
@@ -323,6 +348,39 @@ window.WAICO = {
    }
   },
   {
+   "id": "2bc08613e1f8",
+   "title": "外交部：中方提名陈杰担任世界人工智能合作组织首任秘书长得到广泛支持- 中国评论新闻",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE91d0JoUXZQaU42WWtINzZiaWkyXzN1cW1fTkRFbjdIUkl4cGdDdGI1XzhaLWtEZktMYVJiTEtxQ1dhYWQ0djY3eWMzWnY5dUNxSXRQQVVuU09hVXh0MTdzcWxn?oc=5",
+   "outlet": "中國評論新聞",
+   "outlets": [
+    "中國評論新聞"
+   ],
+   "published": "2026-12-21T10:34:20Z",
+   "first_seen": "2026-12-22T00:58:28Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution",
+    "official",
+    "analysis"
+   ],
+   "matched": {
+    "institution": [
+     "秘书长"
+    ],
+    "official": [
+     "外交部"
+    ],
+    "analysis": [
+     "评论"
+    ]
+   }
+  },
+  {
    "id": "b19260a09789",
    "title": "Pakistan Urges WAICO to Share AI Compute and Add Urdu at First Council Session",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE84Z2l6OGpvbG52T2tFeEhFZXdwc2dPZE5DVzlfMG1hcUVFNXNvWTNRUThxbzdYMWVjLUQyN3A2bmFNTE5DNDEwLTRGa082Q3JXUTVCbXByd2ZVU1ROZ1dDUTNLU1VwWDM2Mng3akZYMlRrdw?oc=5",
@@ -383,6 +441,27 @@ window.WAICO = {
    }
   },
   {
+   "id": "7fa2c190a1a2",
+   "title": "[正点财经]世界人工智能合作组织进入实体化运行",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qckZpSkZSdHRUSWdUQ3l0eHVpbi1qU05GaEJoVGtqN1poVnRvQVJta0ZNdHpkU0xxeUQ3dzN1VzliNUp0MzdoVUNlLWdBRGFwaEM4R29XVWxNUFg2dzBfeE9SbUlyaktqeERYOTQwazRBUWtwdHc?oc=5",
+   "outlet": "CCTV节目官网",
+   "outlets": [
+    "CCTV节目官网"
+   ],
+   "published": "2026-12-21T09:06:00Z",
+   "first_seen": "2026-12-22T00:58:28Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
    "id": "c7e615d410c8",
    "title": "外交部介绍世界人工智能合作组织首任秘书长情况",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ndk1kNHJxQkE3RG9WS1FIbXBnNWtCeWlhQVh4VGR3UklSZzZHNDV1aUh0Z0E1cE9Vak9icjdFaVhvY2poTHkwcjlZLUw4LTg4bG1LZ0RUX3dLZlBmOVh4M2xQbEhNWUZPUUoxanhaQW5BME85WERaZVRFTQ?oc=5",
@@ -419,7 +498,8 @@ window.WAICO = {
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IQWo4RDBZcDIyS3k0TEF2Ul9RUmVpb3ZXYm92eFQtNlJGalVMampGenZIa1JHamtYSEcteHIycGVndVBLTENhX1dCclNsd25SZ3B0MkZPR3J1TjdzRzdGNHdfTkRiR1NxUWwxbWtLeE5ES2hzTWtRVA?oc=5",
    "outlet": "新浪财经",
    "outlets": [
-    "新浪财经"
+    "新浪财经",
+    "中国新闻网"
    ],
    "published": "2026-12-21T08:05:36Z",
    "first_seen": "2026-12-21T16:06:04Z",
@@ -512,7 +592,8 @@ window.WAICO = {
    "outlet": "京报网",
    "outlets": [
     "京报网",
-    "腾讯新闻"
+    "腾讯新闻",
+    "QQ News"
    ],
    "published": "2026-12-21T07:41:00Z",
    "first_seen": "2026-12-21T16:06:04Z",
@@ -730,6 +811,35 @@ window.WAICO = {
    }
   },
   {
+   "id": "c4844e6b22a2",
+   "title": "王毅：中國全力支持世界人工智能合作組織 助成員國部署主權大模型",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSjhGa3dBNlhqY3B2UlRjcTVJblFwVTdjWUNOd01rU1V3czJMOE5pUkpxdDRtRG9LNE5VSXpjNHV0b1hvcTU1NjlfZDJUZ1p4WkV6Q2poRlVZcVQzamQwaVVKeW5zcjA1ZVBRS3p5bDBMUTFka20wNG9UWElzS0duVS02Ml93UQ?oc=5",
+   "outlet": "AAstocks",
+   "outlets": [
+    "AAstocks"
+   ],
+   "published": "2026-12-21T04:04:00Z",
+   "first_seen": "2026-12-22T00:58:28Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-TW"
+   ],
+   "categories": [
+    "official",
+    "tech_industry"
+   ],
+   "matched": {
+    "official": [
+     "王毅"
+    ],
+    "tech_industry": [
+     "大模型"
+    ]
+   }
+  },
+  {
    "id": "bf77be085c51",
    "title": "世界人工智能合作组织理事会走访模速空间 AI如何改变生活 他们来上海找答案",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTk5zcUtDWER1V3dpeVF0elZERWxEcUdXeEo2MzFXZkRVa200azJzRmdadnliVzJTcUlfMWVKN2V4Szc0UTNMbVhTaTdHLUQ1ZUhlUVN1SE9YXy1DRXp4aUlVZjR0VGNVOXBLNjNNN05ZWFB4S3FNeXUyWDlUWlZnVg?oc=5",
@@ -828,6 +938,27 @@ window.WAICO = {
     "google_news:en-GB",
     "google_news:en-KE",
     "google_news:en-NG"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
+   "id": "9d42b0d5e0a8",
+   "title": "[朝闻天下]世界人工智能合作组织进入实体化运行",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3Q1puaUstZndYNHVzRHdXWUNEZVBWR2RrSkNUS3oxYVIxRWFkQUROWk9uNkMxaDlxY2hBV25zTVlDUUl2ZnhYTDN3N0RRSDB6QXF2V2FUZ3BiVEpNT1FzMEpRcGpnenlXdjBYMG9MdEZuZ2pKNWc?oc=5",
+   "outlet": "CCTV节目官网",
+   "outlets": [
+    "CCTV节目官网"
+   ],
+   "published": "2026-12-20T22:48:00Z",
+   "first_seen": "2026-12-22T00:58:28Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
    ],
    "categories": [
     "other"
@@ -1112,6 +1243,39 @@ window.WAICO = {
     "other"
    ],
    "matched": {}
+  },
+  {
+   "id": "f0578a707969",
+   "title": "12月20日，参加世界人工智能合作组织首次理事会全体会议的各成员国代表来到徐汇滨江，参访中国-金砖国家人工智能发展与合作中心、中国电信人工智能研究院和模速空间×Z·Pilot AI黑科技体验空间，一些中国AI解决方案，让他们看到了未来和中国展开务实合作的可",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNejZTbE83cjRMRERLV3hFUTBmRlp2cEtZNV9xdlFlbjF5Y25TZHdIbXZHLXpvSk52VmNVQy01LVA3X2laSEFpRXhoV0JiallRbkNwMHB3?oc=5",
+   "outlet": "腾讯新闻",
+   "outlets": [
+    "腾讯新闻"
+   ],
+   "published": "2026-12-20T15:17:34Z",
+   "first_seen": "2026-12-22T00:58:28Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "membership",
+    "institution",
+    "events"
+   ],
+   "matched": {
+    "membership": [
+     "成员"
+    ],
+    "institution": [
+     "理事会"
+    ],
+    "events": [
+     "会议"
+    ]
+   }
   },
   {
    "id": "efa7315d463d",
@@ -2317,7 +2481,8 @@ window.WAICO = {
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Nd00zOFgzblppSzBpUmJSMkdJbkctUXhubmFvUV9sY0FnUHMwU2gzeGlyckVINi1iOE1uVFlCU0hLbjhGc3R6Z2ItVk9YUjdEeHlzMkZ4Mzk2ckJ5dFJFUnROdGZ3YV9rZkxDVzdkdlNqTkE?oc=5",
    "outlet": "上观新闻",
    "outlets": [
-    "上观新闻"
+    "上观新闻",
+    "新浪财经"
    ],
    "published": "2026-12-19T23:36:56Z",
    "first_seen": "2026-12-20T12:48:43Z",
@@ -2695,7 +2860,8 @@ window.WAICO = {
    "outlets": [
     "上观新闻",
     "Sohu",
-    "搜狐网"
+    "搜狐网",
+    "上观"
    ],
    "published": "2026-12-19T15:46:00Z",
    "first_seen": "2026-12-19T21:38:50Z",
@@ -3400,7 +3566,8 @@ window.WAICO = {
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qZW5NUUVIZUF5WkE5WnY0aTk2UGxtbHNYX0gzVUZ0MFN4V3BmX0NWNVFfOUh1Y0piVndfY2ZBQ3BuOFVvSXI5REhYcFhsbkU3dExrRjl0RmZhUXUzam56THJscXJFMzIxRGdYQmhjWVNKYVB1?oc=5",
    "outlet": "中华人民共和国外交部",
    "outlets": [
-    "中华人民共和国外交部"
+    "中华人民共和国外交部",
+    "常驻联合国代表团"
    ],
    "published": "2026-12-19T12:41:00Z",
    "first_seen": "2026-12-21T16:06:04Z",
@@ -3944,7 +4111,8 @@ window.WAICO = {
    "outlet": "上观新闻",
    "outlets": [
     "上观新闻",
-    "观察者网"
+    "观察者网",
+    "上观"
    ],
    "published": "2026-12-18T21:06:00Z",
    "first_seen": "2026-12-18T22:23:37Z",
