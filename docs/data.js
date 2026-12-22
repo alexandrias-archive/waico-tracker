@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-22T14:32:59Z",
+ "generated": "2026-12-22T23:30:42Z",
  "stats": {
-  "last_run_new": 12,
+  "last_run_new": 3,
   "by_source": {
-   "google_news": 404
+   "google_news": 396
   },
-  "total": 452
+  "total": 455
  },
  "categories": [
   {
@@ -60,6 +60,36 @@ window.WAICO = {
   }
  ],
  "items": [
+  {
+   "id": "4461d1188665",
+   "title": "世界人工智能合作组织首次理事会落地上海，从签约到实体运行，首任秘书长面",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNODAtTExiWXNnMzhwRjdFMEt1LWZNWGVyZ1FfbDFfcHdVbGFEZjFSVm9tdkQzdGxXOGdvMWJpdC0tZVczNHNYNDNvSWdxOHE3VE1KdFVySjF4OEFlRzR3R2FqUzdiRGdZOFdPNzVDbzZPU3RDRHFYenF6NXpEZFh3T1NCT1E0TVNxaGMtWQ?oc=5",
+   "outlet": "搜狐网",
+   "outlets": [
+    "搜狐网"
+   ],
+   "published": "2026-12-22T17:00:29Z",
+   "first_seen": "2026-12-22T23:30:42Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution",
+    "membership"
+   ],
+   "matched": {
+    "membership": [
+     "签约"
+    ],
+    "institution": [
+     "秘书长",
+     "理事会"
+    ]
+   }
+  },
   {
    "id": "f1a5d73509f1",
    "title": "WAICO begins operations and appoints its first secretary-general",
@@ -2483,6 +2513,35 @@ window.WAICO = {
    }
   },
   {
+   "id": "02e30af38955",
+   "title": "世界人工智能合作组织正式投入实体化运行，王毅：人工智能应以人为本、向上向善，避免无节制发展和竞争",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE42MGFxSVlNSXB1eVEycnVMdGE1bDdKdVFMUmt4cTUxUzdZYWV6bW9hLXlaUV9icE9LQmJvcUxqVnU2RE5vbWk4djhTSjZaemJkS3B0MFRn?oc=5",
+   "outlet": "QQ News",
+   "outlets": [
+    "QQ News"
+   ],
+   "published": "2026-12-20T04:43:00Z",
+   "first_seen": "2026-12-22T23:30:42Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "official",
+    "analysis"
+   ],
+   "matched": {
+    "official": [
+     "王毅"
+    ],
+    "analysis": [
+     "竞争"
+    ]
+   }
+  },
+  {
    "id": "6d73b00c4bce",
    "title": "China-led AI cooperation body begins operations | NHK WORLD-JAPAN News",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84d3ZjeVE1OHdPUVhnMUUyOTFnTjIyODVCODdyc3I4V1NXYlkwSTNCNmlpZXYza0l2UWNsTzRpU1ZIQ21oSmJzV1hfZktYSXNfb3JMd2szQTBNVVVpWXdwV1Nhbw?oc=5",
@@ -3134,6 +3193,43 @@ window.WAICO = {
    }
   },
   {
+   "id": "12424f76af9b",
+   "title": "王毅出席世界人工智能合作组织理事会全体会议- 中国评论新闻",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5NUxBdG1oV2NMVC16R0g2Tk1ETWlfMlRMNVNIUjZocWNIMUJtaVpNUzViUUZhaXFBRUpEa0RTV1lHUS14VUl2RVpYVXFKNVlFRDJGYmxvOXN5OU1maEZEUFlR?oc=5",
+   "outlet": "中國評論新聞",
+   "outlets": [
+    "中國評論新聞"
+   ],
+   "published": "2026-12-19T16:23:18Z",
+   "first_seen": "2026-12-22T23:30:42Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution",
+    "official",
+    "events",
+    "analysis"
+   ],
+   "matched": {
+    "institution": [
+     "理事会"
+    ],
+    "official": [
+     "王毅"
+    ],
+    "events": [
+     "会议"
+    ],
+    "analysis": [
+     "评论"
+    ]
+   }
+  },
+  {
    "id": "948d6e98f142",
    "title": "Top Chinese diplomat calls for strengthened technology monitoring due to risks of AI",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSWdmT3RDY2dZaFVoQ2pBSEVEVzZfeEFCUFdPczQwTFRtM214Mkl4NC1PRVY1dF8xWmRNZ294eGZMcEZOWEZfSHRPN2IwRDdHRXZmLURGQXBsVFlVb0dtSVBjZEVoaDJ0b21FMThIU0Y3ZTdaYWlTNWxGczZWZllLdnZsTy13d3dJS2dPaWlvbC1rMzBOWDUwQkRRVzRyczRrVFk4R0prMU5BYl9TVktGalFyX3gzWHdtVm5IajctZ0VaSUg1YUF6UTBrdzdURDNWMjlpdnBfVVU?oc=5",
@@ -3195,7 +3291,8 @@ window.WAICO = {
     "新浪财经",
     "京报网",
     "腾讯新闻",
-    "ThePaper.cn"
+    "ThePaper.cn",
+    "凤凰网"
    ],
    "published": "2026-12-19T16:03:42Z",
    "first_seen": "2026-12-19T21:38:50Z",
