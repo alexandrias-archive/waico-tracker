@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-22T23:30:42Z",
+ "generated": "2026-12-23T06:28:41Z",
  "stats": {
-  "last_run_new": 3,
+  "last_run_new": 4,
   "by_source": {
-   "google_news": 396
+   "google_news": 388
   },
-  "total": 455
+  "total": 459
  },
  "categories": [
   {
@@ -60,6 +60,34 @@ window.WAICO = {
   }
  ],
  "items": [
+  {
+   "id": "7aa6798a52bb",
+   "title": "Indonesia Calls for Wider AI Access as WAICO Names First Secretary-General",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9acUhWclhvZE16TDRoUzRFQUdNM1dDcnlFRlJ4bTVVZ05OSnVnV3NFenQ5QXVDODJsRWJOYlRBbGpGQWJEMjA4VE52b1lCcHJkaXVzTDlOMzFCeVY0MTJkV2pWdWxkT19qSkc4?oc=5",
+   "outlet": "Aktualita.co",
+   "outlets": [
+    "Aktualita.co"
+   ],
+   "published": "2026-12-23T00:49:45Z",
+   "first_seen": "2026-12-23T06:28:41Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "institution"
+   ],
+   "matched": {
+    "institution": [
+     "secretary-general"
+    ]
+   }
+  },
   {
    "id": "4461d1188665",
    "title": "世界人工智能合作组织首次理事会落地上海，从签约到实体运行，首任秘书长面",
@@ -331,6 +359,31 @@ window.WAICO = {
    }
   },
   {
+   "id": "0a4c134f3559",
+   "title": "视频丨联合国：人工智能国际合作至关重要",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1SSGdIVFA2V1hjQzZTRlNDcGdPM1Fhd2pSY2hkS2gzOVdtaWc5T18xbGJXQ1RYNDJHOUNzT1pzVFZVZUpBOV8tWFpIeTQ1dUlNcnNZcmpmYTZJRTJreWw5clg1bDVhNk1aMHFENS0yakpOcUh4VFUzZg?oc=5",
+   "outlet": "新浪财经",
+   "outlets": [
+    "新浪财经"
+   ],
+   "published": "2026-12-22T04:09:12Z",
+   "first_seen": "2026-12-23T06:28:41Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "governance"
+   ],
+   "matched": {
+    "governance": [
+     "联合国"
+    ]
+   }
+  },
+  {
    "id": "a63e41615ee1",
    "title": "US export controls; WAICO meets; Central Rural Work Conference; MERS; China in the center of the world stage",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZRU50U2hjdjE0bTViNkk1RVZJTkNOWi1ZWkFxX094YUMxV2xIaXVXRm55UHozc3FoVlVfZnBhUTJMLURfQnY3QUpuS3JhNEhCMlVCdFVmdXdDWXVRc1RrTFRob2t4TTg?oc=5",
@@ -410,6 +463,35 @@ window.WAICO = {
    "matched": {
     "membership": [
      "加入"
+    ]
+   }
+  },
+  {
+   "id": "c1a242a928f0",
+   "title": "王毅宣布世界人工智能合作组织正式投入实体化运行；澳门举行升旗仪式等活动庆祝回归祖国27周年；土耳其突发5.5级地震丨同心早读_即时中国_手机中国西藏网",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAyLThzN2d5Rm80MENSaWlXempsYWJ2V3NsaExrV296ODlGUVVJbzNVbm0yM3E0anJRQ1ZrOC0wYkVzVU9oaXdpSWdjQnVlZVZtU2R6cEU5di1vQ1g4RFd0MFE4QWJDQQ?oc=5",
+   "outlet": "中国西藏网",
+   "outlets": [
+    "中国西藏网"
+   ],
+   "published": "2026-12-21T13:23:11Z",
+   "first_seen": "2026-12-23T06:28:41Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "official",
+    "events"
+   ],
+   "matched": {
+    "official": [
+     "王毅"
+    ],
+    "events": [
+     "仪式"
     ]
    }
   },
@@ -1227,6 +1309,33 @@ window.WAICO = {
    }
   },
   {
+   "id": "1068f778a8ee",
+   "title": "The World AI Cooperation Organization enters its operational phase.",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYXJWSVJ4Rm4xSmluUXExczBkMlJJTnliVzBDaURpRlF3Z0JhaF9LdWxta1R5eVNRNXRQdU1LZTY1TFFuNjhFcjFvZWNxaDFJLU9rSUZ2djVBVkF3dHJzNGtoWE5Xa2hpYzJLTnlRMVIxTFlnNEhMU0VuLXdaMWpiLVN6VnNaZlFnRUNoOEM5OS01QzJtNXc?oc=5",
+   "outlet": "Vietnam.vn",
+   "outlets": [
+    "Vietnam.vn"
+   ],
+   "published": "2026-12-21T02:44:09Z",
+   "first_seen": "2026-12-23T06:28:41Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "institution"
+   ],
+   "matched": {
+    "institution": [
+     "operational*"
+    ]
+   }
+  },
+  {
    "id": "30bfbddcc1cb",
    "title": "China pledges AI financing and model training help as WAICO begins operations",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBFSFlJandINXhrak9IUkstNmlfWHBwdGhtTkdSdTgwMVdnQ3Q5ZXIxVUxOVlVXYS1qeUlvWUYxVWNYY0lsSVhLc1V3TmtMY0w1UWd4MHBPN3RxSFlTWFZyMHpMU1dXR09jbWZCNVJHT0VGc19mMmNYcXpB?oc=5",
@@ -1288,7 +1397,8 @@ window.WAICO = {
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSXZvbFp4N1NHQjl6YlFGaEQwU05neWdidmloaVpfRmc1VkFTMnBPemllWWFRMm1fbkVBU2c4YnRMRFk3Xy1lUUpsQXJFT2xrVnBrUE0xUnQ2M2d5Qnk5alBQRm9CckxUUGp1aDd4YWlPbGViUVJad2VjVWxWYVBTag?oc=5",
    "outlet": "China Daily Global Edition",
    "outlets": [
-    "China Daily Global Edition"
+    "China Daily Global Edition",
+    "China Daily"
    ],
    "published": "2026-12-20T23:07:05Z",
    "first_seen": "2026-12-21T06:13:01Z",
@@ -3905,7 +4015,8 @@ window.WAICO = {
    "outlets": [
     "新京报",
     "中国新闻网",
-    "大河财立方"
+    "大河财立方",
+    "北京日报"
    ],
    "published": "2026-12-19T13:06:00Z",
    "first_seen": "2026-12-19T21:38:50Z",
@@ -4005,7 +4116,8 @@ window.WAICO = {
    "outlets": [
     "第一财经",
     "新浪财经",
-    "Sohu"
+    "Sohu",
+    "搜狐网"
    ],
    "published": "2026-12-19T12:42:04Z",
    "first_seen": "2026-12-19T12:43:06Z",
@@ -5093,7 +5205,8 @@ window.WAICO = {
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZW1Tc2libjViS2ZVelBuQzBYUE9XazBZc3J2VlYwa2RqaEFsVHhXT2RSOU5fbzFkWThsbGxFOWt3cXhjRUtCS0VCS2hObEdZVlk4VTNYWEhRdFBOOGZYaERoN2JZU09wZ2Y1eExVNS0yeHR5bnNUaHQxQ2U0d2UzTExzSQ?oc=5",
    "outlet": "AAstocks",
    "outlets": [
-    "AAstocks"
+    "AAstocks",
+    "AASTOCKS.com"
    ],
    "published": "2026-12-18T07:20:00Z",
    "first_seen": "2026-12-18T13:17:08Z",
