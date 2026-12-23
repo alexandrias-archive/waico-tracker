@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-23T14:15:46Z",
+ "generated": "2026-12-23T23:28:10Z",
  "stats": {
-  "last_run_new": 1,
+  "last_run_new": 3,
   "by_source": {
-   "google_news": 390
+   "google_news": 382
   },
-  "total": 460
+  "total": 463
  },
  "categories": [
   {
@@ -61,6 +61,34 @@
  ],
  "items": [
   {
+   "id": "6148d7ba6274",
+   "title": "China pledges financial, technical support to WAICO members",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZVc5LTdVM3RuSURETUU0N2lwZ1FOdDhWdlRJdzZkTlBHanlaWC1SVi1yVkRvSXdmTGRfRDlpcmdRald2WEVfc3poMkFCQ0ktYTRuYVNGOEEtNHdTZ0Vvb1h0ZlVNcFNpSVZhR2NGck5MNFhNUHZiR0gwLUNneXZWZ3VtSDc0RVo4MlFxOENBMzZQcnJoanh4M3pFWUs2Znc?oc=5",
+   "outlet": "Khmer Times",
+   "outlets": [
+    "Khmer Times"
+   ],
+   "published": "2026-12-23T17:16:10Z",
+   "first_seen": "2026-12-23T23:28:10Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "membership"
+   ],
+   "matched": {
+    "membership": [
+     "member*"
+    ]
+   }
+  },
+  {
    "id": "515155ad6ad8",
    "title": "凝聚共治共识，铺就普惠新路：世界人工智能合作组织正式投入实体化运行的全球回应",
    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CR2kycHFFSFFBVWZTZ2RfUktXT0wwTUpIckY5bkNZU2s5OFd1UmlsOWtBeHc5SEdOZm1HSGV6TjVNUzJtMVBmV1Q5MUxzVV9WVnUxTGx6X2FTcnFZeFNpVC1NOG4?oc=5",
@@ -82,6 +110,60 @@
    "matched": {
     "global_south": [
      "普惠"
+    ]
+   }
+  },
+  {
+   "id": "075f08fb8f17",
+   "title": "世界人工智能合作组织（WAICO）成员国代表到访 TeleAI",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03VzZhNk93VF9zVGVTR1gtMGtFMWZHdHJzdkFJY2NjRkdUZ0tWbkxxMUdJTW5hSkl6NUVwS3VfU1BNSmFibGVScEREeV9CUXNKNjJGN21SZ2s2V0VBS0N2V3ZwZ2UzeTRMRDRwMXhR?oc=5",
+   "outlet": "央广网",
+   "outlets": [
+    "央广网"
+   ],
+   "published": "2026-12-23T10:04:33Z",
+   "first_seen": "2026-12-23T23:28:10Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "membership"
+   ],
+   "matched": {
+    "membership": [
+     "成员"
+    ]
+   }
+  },
+  {
+   "id": "58211175082c",
+   "title": "In Shanghai, Senegal pushes its AI governance priorities within WAICO",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQVFVNmZ6R1RPRGJwRnc0SlMxLWxybEFTUUs3eGs3dEJNOHlnWG43Q1ZBamtmOGF5WTVuTEpCX191ejJtOWtKSlpYSEZRdkswVS1CNjlxb0pURXRqV1pkTDFnbG1FM2c2RGtsQVhpMFJtYm1reWU2SS1MOEN3eHdXZmtuOWxiVFVsMFA5OEJMQlpGN2E2bnY3Y2tzSko?oc=5",
+   "outlet": "Capmad",
+   "outlets": [
+    "Capmad"
+   ],
+   "published": "2026-12-23T01:55:00Z",
+   "first_seen": "2026-12-23T23:28:10Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-KE"
+   ],
+   "categories": [
+    "africa",
+    "governance"
+   ],
+   "matched": {
+    "africa": [
+     "Senegal*"
+    ],
+    "governance": [
+     "governance"
     ]
    }
   },
@@ -1060,7 +1142,8 @@
    "outlets": [
     "京报网",
     "腾讯新闻",
-    "QQ News"
+    "QQ News",
+    "News.QQ.com"
    ],
    "published": "2026-12-21T07:41:00Z",
    "first_seen": "2026-12-21T16:06:04Z",
@@ -1423,7 +1506,8 @@
    "outlet": "China Daily Global Edition",
    "outlets": [
     "China Daily Global Edition",
-    "China Daily"
+    "China Daily",
+    "chinadailyhk"
    ],
    "published": "2026-12-20T23:07:05Z",
    "first_seen": "2026-12-21T06:13:01Z",
@@ -5138,7 +5222,8 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTk15U0E4N2pYcUxQZkVxR19wZ0xnd2hjOVE5LW5WZHc3SHdGejFBbGRCamZtaEtxWV9JWnVOQkxRcU9GUDlTOWxkSkw3bDY1R09acWxxb1ZpN3Izdkl4cVNwVzV6anQxVDJtZkZ2WDBUVDFoaUEtU3hLTkNqX0w5N1JTQ0xxUQ?oc=5",
    "outlet": "AAstocks",
    "outlets": [
-    "AAstocks"
+    "AAstocks",
+    "AASTOCKS.com"
    ],
    "published": "2026-12-18T07:20:00Z",
    "first_seen": "2026-12-18T13:17:08Z",
