@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-23T06:28:41Z",
+ "generated": "2026-12-23T14:15:46Z",
  "stats": {
-  "last_run_new": 4,
+  "last_run_new": 1,
   "by_source": {
-   "google_news": 388
+   "google_news": 390
   },
-  "total": 459
+  "total": 460
  },
  "categories": [
   {
@@ -60,6 +60,31 @@
   }
  ],
  "items": [
+  {
+   "id": "515155ad6ad8",
+   "title": "凝聚共治共识，铺就普惠新路：世界人工智能合作组织正式投入实体化运行的全球回应",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CR2kycHFFSFFBVWZTZ2RfUktXT0wwTUpIckY5bkNZU2s5OFd1UmlsOWtBeHc5SEdOZm1HSGV6TjVNUzJtMVBmV1Q5MUxzVV9WVnUxTGx6X2FTcnFZeFNpVC1NOG4?oc=5",
+   "outlet": "复旦发展研究院",
+   "outlets": [
+    "复旦发展研究院"
+   ],
+   "published": "2026-12-23T10:28:14Z",
+   "first_seen": "2026-12-23T14:15:46Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "global_south"
+   ],
+   "matched": {
+    "global_south": [
+     "普惠"
+    ]
+   }
+  },
   {
    "id": "7aa6798a52bb",
    "title": "Indonesia Calls for Wider AI Access as WAICO Names First Secretary-General",
@@ -3035,7 +3060,8 @@
    "outlets": [
     "新浪财经",
     "Sohu",
-    "上观新闻"
+    "上观新闻",
+    "上观"
    ],
    "published": "2026-12-19T22:41:04Z",
    "first_seen": "2026-12-20T05:35:22Z",
@@ -3560,7 +3586,8 @@
    "outlets": [
     "中华人民共和国外交部",
     "新浪网",
-    "新浪财经"
+    "新浪财经",
+    "ThePaper.cn"
    ],
    "published": "2026-12-19T14:41:00Z",
    "first_seen": "2026-12-19T21:38:50Z",
