@@ -1,9 +1,9 @@
 window.WAICO = {
- "generated": "2026-12-24T14:20:00Z",
+ "generated": "2026-12-24T23:13:12Z",
  "stats": {
-  "last_run_new": 2,
+  "last_run_new": 0,
   "by_source": {
-   "google_news": 374
+   "google_news": 378
   },
   "total": 468
  },
@@ -1545,7 +1545,10 @@ window.WAICO = {
    "summary": "",
    "focus": "headline",
    "found_via": [
-    "google_news:en-GB"
+    "google_news:en-GB",
+    "google_news:en-US",
+    "google_news:en-KE",
+    "google_news:en-NG"
    ],
    "categories": [
     "other"
@@ -5427,7 +5430,8 @@ window.WAICO = {
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMWtNVVZWZ1gzZVlrR3VPeEJMa1FWOUNzcDJSZFVZamZQY0JqTlozM21nYzA3VmRjLWlTNVQ3a2ZveUNXdFlDeVZaekFwaVl4cUNWb1IybElyX18yV3E5S2hPdGttZ20wX2o1UXI4X2c1R0dNOWhxeWZpdDYtaDgzNDlvVWdfUQ?oc=5",
    "outlet": "AAstocks",
    "outlets": [
-    "AAstocks"
+    "AAstocks",
+    "AASTOCKS.com"
    ],
    "published": "2026-12-18T07:20:00Z",
    "first_seen": "2026-12-18T13:17:08Z",
