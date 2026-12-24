@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-23T23:28:10Z",
+ "generated": "2026-12-24T06:39:15Z",
  "stats": {
   "last_run_new": 3,
   "by_source": {
-   "google_news": 382
+   "google_news": 373
   },
-  "total": 463
+  "total": 466
  },
  "categories": [
   {
@@ -60,6 +60,60 @@
   }
  ],
  "items": [
+  {
+   "id": "c1ab80a85523",
+   "title": "全球AI合作组织秘书处落户上海，AI治理进入机制化新阶段，人工智能ETF天弘涨1.01%",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVTRvUDROZUJvUkVnUVB3VS1YUVZ4SC1mYkJqY1BjYkNOdFNHU0UxdzBoWi1USW1WOGsxamZlSEhiNUhaR2g2SDlGVk1NV2ZFa1BQazlQTkZ6bWNBNy1QTFIxYjFNaUlBVFpRMWJIODlJMWJFZVNhVjl3ZUNjMWlHamhuVFNZNnRNSlZFSg?oc=5",
+   "outlet": "搜狐网",
+   "outlets": [
+    "搜狐网"
+   ],
+   "published": "2026-12-24T02:58:00Z",
+   "first_seen": "2026-12-24T06:39:15Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution",
+    "governance"
+   ],
+   "matched": {
+    "institution": [
+     "秘书处"
+    ],
+    "governance": [
+     "治理"
+    ]
+   }
+  },
+  {
+   "id": "b998eebbca7b",
+   "title": "一通实时视讯电话只需30kbps，世界人工智能合作组织成员国代表被惊艳",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTVRDdC1CRW03bWhaQ1IyM2dYWnJkQTFFOW16OTdjLUs3eldGZzl3M2JqNHk4WlJ6ZFdFalJXcjdIQnZPN3pNTlVnT3NuWWJXVVkyRVZ5NVduWUUtOFVVSzdCYzBwY0Q5aDd2Z25iaW1INUZWZjhfMmJMRldHTnF4R2JRUnV0M3o3TGRaNg?oc=5",
+   "outlet": "搜狐网",
+   "outlets": [
+    "搜狐网"
+   ],
+   "published": "2026-12-24T02:02:07Z",
+   "first_seen": "2026-12-24T06:39:15Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "membership"
+   ],
+   "matched": {
+    "membership": [
+     "成员"
+    ]
+   }
+  },
   {
    "id": "6148d7ba6274",
    "title": "China pledges financial, technical support to WAICO members",
@@ -3039,7 +3093,8 @@
    "outlet": "新浪财经",
    "outlets": [
     "新浪财经",
-    "Sohu"
+    "Sohu",
+    "搜狐网"
    ],
    "published": "2026-12-20T00:32:21Z",
    "first_seen": "2026-12-20T05:35:22Z",
@@ -4727,6 +4782,31 @@
    "matched": {
     "africa": [
      "Africa*"
+    ]
+   }
+  },
+  {
+   "id": "a1154d37f924",
+   "title": "姚旭：凝聚共治共识，铺就普惠新路：世界人工智能合作组织正式投入实体化运行的全球回应",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBvQ1p1NjdwNDRrYjRIRTlUV2loQ1NLR0w5cWxvRjJQMXV2M0hveWpkRWw3TndFVms1U2ZIQ00wLW1wbzVOaXJRV1JTWlg?oc=5",
+   "outlet": "凤凰网",
+   "outlets": [
+    "凤凰网"
+   ],
+   "published": "2026-12-19T08:00:00Z",
+   "first_seen": "2026-12-24T06:39:15Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "global_south"
+   ],
+   "matched": {
+    "global_south": [
+     "普惠"
     ]
    }
   },
