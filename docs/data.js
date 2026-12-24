@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-24T06:39:15Z",
+ "generated": "2026-12-24T14:20:00Z",
  "stats": {
-  "last_run_new": 3,
+  "last_run_new": 2,
   "by_source": {
-   "google_news": 373
+   "google_news": 374
   },
-  "total": 466
+  "total": 468
  },
  "categories": [
   {
@@ -173,7 +173,9 @@ window.WAICO = {
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE03VzZhNk93VF9zVGVTR1gtMGtFMWZHdHJzdkFJY2NjRkdUZ0tWbkxxMUdJTW5hSkl6NUVwS3VfU1BNSmFibGVScEREeV9CUXNKNjJGN21SZ2s2V0VBS0N2V3ZwZ2UzeTRMRDRwMXhR?oc=5",
    "outlet": "央广网",
    "outlets": [
-    "央广网"
+    "央广网",
+    "中国科技网",
+    "人民政协网"
    ],
    "published": "2026-12-23T10:04:33Z",
    "first_seen": "2026-12-23T23:28:10Z",
@@ -206,7 +208,10 @@ window.WAICO = {
    "summary": "",
    "focus": "headline",
    "found_via": [
-    "google_news:en-KE"
+    "google_news:en-KE",
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-NG"
    ],
    "categories": [
     "africa",
@@ -1258,6 +1263,35 @@ window.WAICO = {
    }
   },
   {
+   "id": "47c43bc2c5a7",
+   "title": "视频丨外交部：世界人工智能合作组织各成员国要同心聚力接续耕耘",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kdEZxWFNPOFRwZUpPSUZJNVZmQUdpX3VaZ3plQW5QLWg3OVhjMDlLZWtwRHM1SkVrM0dGZnVQYUd6b1N2U2pwbmFZcGFkRnV5eDZjdmVn?oc=5",
+   "outlet": "QQ News",
+   "outlets": [
+    "QQ News"
+   ],
+   "published": "2026-12-21T07:24:20Z",
+   "first_seen": "2026-12-24T14:20:00Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "membership",
+    "official"
+   ],
+   "matched": {
+    "membership": [
+     "成员"
+    ],
+    "official": [
+     "外交部"
+    ]
+   }
+  },
+  {
    "id": "43f9f00e6831",
    "title": "China-led AI organization begins operations amid rivalry with US",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNFpWSUgweE9LdFpGTGJEUVpCLWZxS2E5OWNtYzR0NjRBV2oxd0stb0xhTTUwUDQ2V2Z5YU95c1M2MEx5YjFwSzlwWmF1UHB2OGJsQ25iUlV6UUF3eTRNNmpYckpZd0JXRFpVc2Jvd09vSVdhZlNBLWFkcks3ZkgtNDM4aDRxUDhD0gGcAUFVX3lxTE1mT0w3blB4Rm5YSzd5ZEJCRjJuSEpMQmcxX3FHcEltczFjcC1JamNmV0hDOGo2dVBOOXZYM1FCUURKWGhoVFd6dXdQWS1zb1V3dC1JNFN2SjRpMGlsemdvaVZWRHNPWDRZVF9YeVUzWUJxbVgzMHZOeXZCSzByS3RMbTdZMENyZUxMbk0yc200bFEtS3JvOXg2VG9mOA?oc=5",
@@ -1496,6 +1530,27 @@ window.WAICO = {
      "operational*"
     ]
    }
+  },
+  {
+   "id": "386564f71cb5",
+   "title": "Indonesia Urges Stronger Global AI Cooperation Through WAICO",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObktGOGtRVTRyZUVZc2lET0d1a2JWR2J4Y085ek1EZ3I3bDZkUm1LR0JzY0VOM1U4LWlyMkxaeUc0Vm1MMUZvc3BsT3BJSi00MV9TbUlBeUpfTGRzRFFUblFMVUZNS0Q3MkI2X3Y2Tm5UYzVxaThDaUZ3ZjV6ZDFBNVl1Y1VuTDZDMktkZzlhYzY2MnViTHNBeU5rX0p2d2lmTEhiTEZn?oc=5",
+   "outlet": "RRI.co.id",
+   "outlets": [
+    "RRI.co.id"
+   ],
+   "published": "2026-12-21T01:13:38Z",
+   "first_seen": "2026-12-24T14:20:00Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-GB"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
   },
   {
    "id": "30bfbddcc1cb",
@@ -4791,7 +4846,8 @@ window.WAICO = {
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBvQ1p1NjdwNDRrYjRIRTlUV2loQ1NLR0w5cWxvRjJQMXV2M0hveWpkRWw3TndFVms1U2ZIQ00wLW1wbzVOaXJRV1JTWlg?oc=5",
    "outlet": "凤凰网",
    "outlets": [
-    "凤凰网"
+    "凤凰网",
+    "复旦发展研究院"
    ],
    "published": "2026-12-19T08:00:00Z",
    "first_seen": "2026-12-24T06:39:15Z",
