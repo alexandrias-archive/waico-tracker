@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-25T06:53:57Z",
+ "generated": "2026-12-25T18:57:32Z",
  "stats": {
-  "last_run_new": 2,
+  "last_run_new": 1,
   "by_source": {
-   "google_news": 373
+   "google_news": 336
   },
-  "total": 470
+  "total": 471
  },
  "categories": [
   {
@@ -61,6 +61,31 @@
  ],
  "items": [
   {
+   "id": "8f657915cf99",
+   "title": "俄副外长：成立世界人工智能合作组织的倡议重要且及时",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlN29YSTV2YThpYm1iZjdUeWFIeDkwOVJqcEUxQlJzRnNDVXZtR1dXUjVnZnZaVnJlRXN6VXZDZVdPZXVVZWQ3QTZBN3JvcFEtdldhd21lakRsUVpZVGZqN3hxX2p2WjFCM294T3c2aDdVcER2cGRsYg?oc=5",
+   "outlet": "新浪财经",
+   "outlets": [
+    "新浪财经"
+   ],
+   "published": "2026-12-25T09:47:37Z",
+   "first_seen": "2026-12-25T18:57:32Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution"
+   ],
+   "matched": {
+    "institution": [
+     "成立"
+    ]
+   }
+  },
+  {
    "id": "d86240810290",
    "title": "Next WAICO Meeting to Be Held in July 2027 - Senior Russian Diplomat",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CQm15azMwRllPYVNZYlZJRzU4ekxGX3FMbmxsSF9tOHRMcmFSRFQxZXZkQlZvYjdkaEpwRVp3andDYzQxcXpxVE1pNA?oc=5",
@@ -75,7 +100,9 @@
    "focus": "headline",
    "found_via": [
     "google_news:en-US",
-    "google_news:en-GB"
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
    ],
    "categories": [
     "events"
@@ -146,7 +173,8 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTVRDdC1CRW03bWhaQ1IyM2dYWnJkQTFFOW16OTdjLUs3eldGZzl3M2JqNHk4WlJ6ZFdFalJXcjdIQnZPN3pNTlVnT3NuWWJXVVkyRVZ5NVduWUUtOFVVSzdCYzBwY0Q5aDd2Z25iaW1INUZWZjhfMmJMRldHTnF4R2JRUnV0M3o3TGRaNg?oc=5",
    "outlet": "搜狐网",
    "outlets": [
-    "搜狐网"
+    "搜狐网",
+    "凤凰网"
    ],
    "published": "2026-12-24T02:02:07Z",
    "first_seen": "2026-12-24T06:39:15Z",
