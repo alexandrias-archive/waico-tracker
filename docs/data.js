@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-24T23:13:12Z",
+ "generated": "2026-12-25T06:53:57Z",
  "stats": {
-  "last_run_new": 0,
+  "last_run_new": 2,
   "by_source": {
-   "google_news": 378
+   "google_news": 373
   },
-  "total": 468
+  "total": 470
  },
  "categories": [
   {
@@ -61,6 +61,32 @@ window.WAICO = {
  ],
  "items": [
   {
+   "id": "d86240810290",
+   "title": "Next WAICO Meeting to Be Held in July 2027 - Senior Russian Diplomat",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CQm15azMwRllPYVNZYlZJRzU4ekxGX3FMbmxsSF9tOHRMcmFSRFQxZXZkQlZvYjdkaEpwRVp3andDYzQxcXpxVE1pNA?oc=5",
+   "outlet": "www.nampa.org",
+   "outlets": [
+    "www.nampa.org"
+   ],
+   "published": "2026-12-25T06:03:11Z",
+   "first_seen": "2026-12-25T06:53:57Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB"
+   ],
+   "categories": [
+    "events"
+   ],
+   "matched": {
+    "events": [
+     "meeting*"
+    ]
+   }
+  },
+  {
    "id": "c1ab80a85523",
    "title": "全球AI合作组织秘书处落户上海，AI治理进入机制化新阶段，人工智能ETF天弘涨1.01%",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVTRvUDROZUJvUkVnUVB3VS1YUVZ4SC1mYkJqY1BjYkNOdFNHU0UxdzBoWi1USW1WOGsxamZlSEhiNUhaR2g2SDlGVk1NV2ZFa1BQazlQTkZ6bWNBNy1QTFIxYjFNaUlBVFpRMWJIODlJMWJFZVNhVjl3ZUNjMWlHamhuVFNZNnRNSlZFSg?oc=5",
@@ -84,6 +110,31 @@ window.WAICO = {
     "institution": [
      "秘书处"
     ],
+    "governance": [
+     "治理"
+    ]
+   }
+  },
+  {
+   "id": "8bbe1b505e96",
+   "title": "全球AI治理组织落户上海，科创人工智能ETF易方达涨1.02%",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQREdEOUFOWEtRRkxlVDlEOTdXRTlobF9lOEY5QU83MTdVR3dSWlBieXd5YWJzckE0OU16ZUQ4bzhkZmJRNFByUWwwVkx1TVRLLXpod2tvekt2SDV5bDZNQ0NBNWRDcTk5Yl9uX1pFX3JNN3BDbUIxNk1NM0RFU0JwNm96ekZ1cXVXeUpSSg?oc=5",
+   "outlet": "搜狐网",
+   "outlets": [
+    "搜狐网"
+   ],
+   "published": "2026-12-24T02:28:00Z",
+   "first_seen": "2026-12-25T06:53:57Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "governance"
+   ],
+   "matched": {
     "governance": [
      "治理"
     ]
@@ -1077,7 +1128,8 @@ window.WAICO = {
    "outlets": [
     "中国日报网",
     "ThePaper.cn",
-    "大河财立方"
+    "大河财立方",
+    "QQ News"
    ],
    "published": "2026-12-21T08:36:42Z",
    "first_seen": "2026-12-21T16:06:04Z",
@@ -4708,7 +4760,9 @@ window.WAICO = {
     "网易新闻客户端",
     "ThePaper.cn",
     "人民日报",
-    "中华人民共和国驻大韩民国大使馆"
+    "中华人民共和国驻大韩民国大使馆",
+    "常驻联合国代表团",
+    "QQ News"
    ],
    "published": "2026-12-19T10:18:00Z",
    "first_seen": "2026-12-19T12:43:06Z",
@@ -5198,7 +5252,8 @@ window.WAICO = {
     "ThePaper.cn",
     "上观新闻",
     "驻宋卡总领事馆",
-    "https://capetown.china-consulate.gov.cn/"
+    "https://capetown.china-consulate.gov.cn/",
+    "人民日报"
    ],
    "published": "2026-12-18T08:44:55Z",
    "first_seen": "2026-12-18T13:17:08Z",
