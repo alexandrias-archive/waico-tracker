@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-25T18:57:32Z",
+ "generated": "2026-12-26T06:34:07Z",
  "stats": {
-  "last_run_new": 1,
+  "last_run_new": 2,
   "by_source": {
-   "google_news": 336
+   "google_news": 330
   },
-  "total": 471
+  "total": 473
  },
  "categories": [
   {
@@ -66,7 +66,8 @@ window.WAICO = {
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlN29YSTV2YThpYm1iZjdUeWFIeDkwOVJqcEUxQlJzRnNDVXZtR1dXUjVnZnZaVnJlRXN6VXZDZVdPZXVVZWQ3QTZBN3JvcFEtdldhd21lakRsUVpZVGZqN3hxX2p2WjFCM294T3c2aDdVcER2cGRsYg?oc=5",
    "outlet": "新浪财经",
    "outlets": [
-    "新浪财经"
+    "新浪财经",
+    "凤凰网"
    ],
    "published": "2026-12-25T09:47:37Z",
    "first_seen": "2026-12-25T18:57:32Z",
@@ -1560,6 +1561,31 @@ window.WAICO = {
    }
   },
   {
+   "id": "b921b9e6f42a",
+   "title": "人工智能产业日报(12.20) : AI合作组织实体化",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxeE1fLXlzQWJBSElmeTAxaVdaSW1ZVzU4N0g3ZktrcGRVdjc5dVpPNXJIcHh2RDBwTnVZSDZlcnpRTlNxVGhXVjVYR3ZQWmhJTnZMR2ZB?oc=5",
+   "outlet": "QQ News",
+   "outlets": [
+    "QQ News"
+   ],
+   "published": "2026-12-21T03:59:10Z",
+   "first_seen": "2026-12-26T06:34:07Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "tech_industry"
+   ],
+   "matched": {
+    "tech_industry": [
+     "产业"
+    ]
+   }
+  },
+  {
    "id": "bf77be085c51",
    "title": "世界人工智能合作组织理事会走访模速空间 AI如何改变生活 他们来上海找答案",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTk5zcUtDWER1V3dpeVF0elZERWxEcUdXeEo2MzFXZkRVa200azJzRmdadnliVzJTcUlfMWVKN2V4Szc0UTNMbVhTaTdHLUQ1ZUhlUVN1SE9YXy1DRXp4aUlVZjR0VGNVOXBLNjNNN05ZWFB4S3FNeXUyWDlUWlZnVg?oc=5",
@@ -2135,6 +2161,35 @@ window.WAICO = {
     ],
     "governance": [
      "governance"
+    ]
+   }
+  },
+  {
+   "id": "75a9c618c3ef",
+   "title": "多国嘉宾在上海体验AI，12月20日，世界人工智能合作组织理事会全体会议与会嘉宾走进“模速空间”体验智能产品",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wYkQ2M1gwdFp2d1NWWGp1cmN0U1YzaldYZkxBUVNsMTY4VXp4M1JyUU1UWF9oY3MzQzFib2dUQ0lwcHhId1hXOWtNM1hRaWxmTUg5bWRR?oc=5",
+   "outlet": "news.qq.com",
+   "outlets": [
+    "news.qq.com"
+   ],
+   "published": "2026-12-20T13:43:08Z",
+   "first_seen": "2026-12-26T06:34:07Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution",
+    "events"
+   ],
+   "matched": {
+    "institution": [
+     "理事会"
+    ],
+    "events": [
+     "会议"
     ]
    }
   },
@@ -4347,7 +4402,8 @@ window.WAICO = {
    "outlets": [
     "上观新闻",
     "Sohu",
-    "上观"
+    "上观",
+    "凤凰网"
    ],
    "published": "2026-12-19T13:05:00Z",
    "first_seen": "2026-12-19T21:38:50Z",
