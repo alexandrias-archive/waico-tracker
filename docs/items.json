@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-26T13:39:30Z",
+ "generated": "2026-12-26T22:21:53Z",
  "stats": {
-  "last_run_new": 4,
+  "last_run_new": 6,
   "by_source": {
-   "google_news": 314
+   "google_news": 308
   },
-  "total": 477
+  "total": 483
  },
  "categories": [
   {
@@ -61,6 +61,27 @@
  ],
  "items": [
   {
+   "id": "8cf0e42a8d50",
+   "title": "携手促进人工智能向上向善发展",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaczNoT2dNdE9KWWJhblFwbzd1eFluUlVmY0xkdk45bFJTQ0tjUHNVSnlxM0l1WXpWa2tkY19VMzFsRGlEc2JBRDhFeE5OWGYxZDNVQVptWFdvbjNUSGtkaU5XcEg4LThwMWV3X0o5WGJ6R0RwbnVsRl9lWV9XZw?oc=5",
+   "outlet": "新浪网",
+   "outlets": [
+    "新浪网"
+   ],
+   "published": "2026-12-26T20:22:13Z",
+   "first_seen": "2026-12-26T22:21:53Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
    "id": "f25d12435689",
    "title": "世界人工智能合作组织理事会首次会议在中国上海市举行",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hSEdDaWUxTnI2Q2VhSm0ybUtUS3BDT081cTQ0Q2dvbGJfTy1RVUExX000RmtKV0x1b2dvYUF3QUdqbVpKNlpHSkVFV25ETjFfWFE?oc=5",
@@ -88,6 +109,27 @@
      "会议"
     ]
    }
+  },
+  {
+   "id": "0ed830cdff94",
+   "title": "澜湄合作下一个十年，人工智能如何破局？",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSVN3X0x2VHROYkN3QmM2czVNNzJTaURYcERzMUdlZS02Y3BIQ1NBeGFiX0lNQmxPZmJHQWtHWFFqaFJMT2ROYkNoM1lHMUtRZ0REbnV6TW5TSmtpekRtUEtOdlFBOUE3UmZVelozMFMyUnh5TDNsX2lkZWtGWFRVWWpKdkZZaGpM?oc=5",
+   "outlet": "搜狐网",
+   "outlets": [
+    "搜狐网"
+   ],
+   "published": "2026-12-26T08:45:14Z",
+   "first_seen": "2026-12-26T22:21:53Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
   },
   {
    "id": "d93c9c5b5304",
@@ -691,6 +733,27 @@
    }
   },
   {
+   "id": "4a30cf759b30",
+   "title": "世界人工智能合作组织进入实体化运行 多国媒体关注重要节点",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03bnUxeExVZTVZMW9BMGhscDViRVptWE1KdFRNcDFVcExYZFozZWxfaE53S1FJcDUtM3VJYVhZWF9hSElILW5XWTZVOWZNSDdSOGpabUNHWWRVTi1rNnVZTW1iSm8tM0poazkzajd1WV8?oc=5",
+   "outlet": "中华网",
+   "outlets": [
+    "中华网"
+   ],
+   "published": "2026-12-21T23:18:32Z",
+   "first_seen": "2026-12-26T22:21:53Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
    "id": "a63e41615ee1",
    "title": "US export controls; WAICO meets; Central Rural Work Conference; MERS; China in the center of the world stage",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ZRU50U2hjdjE0bTViNkk1RVZJTkNOWi1ZWkFxX094YUMxV2xIaXVXRm55UHozc3FoVlVfZnBhUTJMLURfQnY3QUpuS3JhNEhCMlVCdFVmdXdDWXVRc1RrTFRob2t4TTg?oc=5",
@@ -748,6 +811,35 @@
     ],
     "official": [
      "foreign ministry"
+    ]
+   }
+  },
+  {
+   "id": "53460aff1945",
+   "title": "世界人工智能合作组织理事会首次全体会议在沪举行 正式投入实体化运行",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1PYWhERWJ0c0pDd05XYVVIa3NKbXVmbzdlWUQxZ0F5OXY4RkZSVEJiMl9ackY0U3loYXNyZXRMbzVlcExmSW9saGZscEw?oc=5",
+   "outlet": "凤凰网",
+   "outlets": [
+    "凤凰网"
+   ],
+   "published": "2026-12-21T14:04:39Z",
+   "first_seen": "2026-12-26T22:21:53Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution",
+    "events"
+   ],
+   "matched": {
+    "institution": [
+     "理事会"
+    ],
+    "events": [
+     "会议"
     ]
    }
   },
@@ -1071,6 +1163,41 @@
    }
   },
   {
+   "id": "85ac25f8696f",
+   "title": "外交部发言人介绍王毅外长出席世界人工智能合作组织理事会全体会议有关情况",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZF9LNVNJNHdGRlgwQW50YXgyUzJzMHAtbF9YQU4zdlBIY1hrc0Y3N21pc3hkajB3UXVGUEhjUk5mQzQ5Rk9GQWVMRjB6WHdRbVRpT3VGNG5USml5TFVsVE9tX3R1c1hmUkpCcTNOOEdqSHZaR0M3STNGdUFLQS0tSWZxU2dKV0dUNk1mcGNNNmg?oc=5",
+   "outlet": "中华人民共和国外交部",
+   "outlets": [
+    "中华人民共和国外交部"
+   ],
+   "published": "2026-12-21T11:07:00Z",
+   "first_seen": "2026-12-26T22:21:53Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "official",
+    "institution",
+    "events"
+   ],
+   "matched": {
+    "institution": [
+     "理事会"
+    ],
+    "official": [
+     "外交部",
+     "发言人",
+     "王毅"
+    ],
+    "events": [
+     "会议"
+    ]
+   }
+  },
+  {
    "id": "fa4cd1b52137",
    "title": "外交部：中方提名陳杰擔任世界人工智能合作組織首任秘書長 得到廣泛支持",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RS0ZwQVVjVUF5QXFUd0dOa2N0YjFWeEhpODI1dmxTdkV6SE1xcEloNDM2U3JJcDhyV2dEemZqNTE1WTNGUklObWQzNUZrMlNjZllUMGRwUFJJQk1WejRLelRn?oc=5",
@@ -1268,6 +1395,35 @@
     ],
     "official": [
      "外交部"
+    ]
+   }
+  },
+  {
+   "id": "7eaa1e15bb07",
+   "title": "王毅：中国主张推动人工智能以人为本、普惠包容",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40eXM5VU9teWw0cDhGbXBZTWxwT3hNQjFfaWlwaDI2bmNxM0FOUndxcXM0Vm10UGJCTDMxYXcyOXNHei1OeEl4RldidjZ3Y19lSU5sSndsQ01UY2FXQU1xYlFR?oc=5",
+   "outlet": "MetroTVNews.com",
+   "outlets": [
+    "MetroTVNews.com"
+   ],
+   "published": "2026-12-21T08:06:44Z",
+   "first_seen": "2026-12-26T22:21:53Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "official",
+    "global_south"
+   ],
+   "matched": {
+    "official": [
+     "王毅"
+    ],
+    "global_south": [
+     "普惠"
     ]
    }
   },
@@ -4033,7 +4189,8 @@
     "中华人民共和国外交部",
     "新浪网",
     "新浪财经",
-    "ThePaper.cn"
+    "ThePaper.cn",
+    "凤凰网"
    ],
    "published": "2026-12-19T14:41:00Z",
    "first_seen": "2026-12-19T21:38:50Z",
@@ -4872,7 +5029,8 @@
     "China Daily Global Edition",
     "English.gov.cn",
     "巴士的報",
-    "CGTN"
+    "CGTN",
+    "China.org.cn"
    ],
    "published": "2026-12-19T11:16:00Z",
    "first_seen": "2026-12-19T12:43:06Z",
