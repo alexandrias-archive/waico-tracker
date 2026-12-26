@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-26T06:34:07Z",
+ "generated": "2026-12-26T13:39:30Z",
  "stats": {
-  "last_run_new": 2,
+  "last_run_new": 4,
   "by_source": {
-   "google_news": 330
+   "google_news": 314
   },
-  "total": 473
+  "total": 477
  },
  "categories": [
   {
@@ -60,6 +60,67 @@ window.WAICO = {
   }
  ],
  "items": [
+  {
+   "id": "f25d12435689",
+   "title": "世界人工智能合作组织理事会首次会议在中国上海市举行",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hSEdDaWUxTnI2Q2VhSm0ybUtUS3BDT081cTQ0Q2dvbGJfTy1RVUExX000RmtKV0x1b2dvYUF3QUdqbVpKNlpHSkVFV25ETjFfWFE?oc=5",
+   "outlet": "缅华网",
+   "outlets": [
+    "缅华网"
+   ],
+   "published": "2026-12-26T12:02:53Z",
+   "first_seen": "2026-12-26T13:39:30Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution",
+    "events"
+   ],
+   "matched": {
+    "institution": [
+     "理事会"
+    ],
+    "events": [
+     "会议"
+    ]
+   }
+  },
+  {
+   "id": "d93c9c5b5304",
+   "title": "Russia Eyes WAICO Partnerships to Build National AI Models - Foreign Ministry",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1HV1NUNFdLMEEwVUZzYlQzaXR1Yi1fcTdiQnBoYXhzVzRCdzcxVFp4bmlTMkRWQUtGTm12dVVnMFRudXQ1NlVGTGNpMA?oc=5",
+   "outlet": "www.nampa.org",
+   "outlets": [
+    "www.nampa.org"
+   ],
+   "published": "2026-12-26T07:39:10Z",
+   "first_seen": "2026-12-26T13:39:30Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "official",
+    "tech_industry"
+   ],
+   "matched": {
+    "official": [
+     "foreign ministry"
+    ],
+    "tech_industry": [
+     "AI model*"
+    ]
+   }
+  },
   {
    "id": "8f657915cf99",
    "title": "俄副外长：成立世界人工智能合作组织的倡议重要且及时",
@@ -658,6 +719,35 @@ window.WAICO = {
     ],
     "analysis": [
      "US"
+    ]
+   }
+  },
+  {
+   "id": "d2fc94dd668c",
+   "title": "Foreign Ministry Introduces First Secretary-General of World Artificial Intelligence Cooperation Organization - Translation",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNZTh0VWhUeEpZYkFRcnpJM0pQYmlHMU5ReXRTZTItY3pMUUJmQUc0M2pQU0xWVkVmRVJsR01RTmdqZlNMcllEY2ZwMV9keExXbFo0U1JYaWhFU2NmZGNOTHpTWEdMLWw1QS1IVm1ULWl3XzRBQlFrdXh6Y244YTJyeHhsZ0szLVVucGt1NWhIMTkyS1libXp6UWNmbjhOQ2QxUVZPY2J6TUFnRXF3RHJVdFR1MGIySGI4VXZNaWZNcDlJTm1hRi1QMVhNbjNxd2FXdWFqV3MwdUFGV1lSLXQ1MHJzUXZranpPRzZYTnBLaWMxQTkw?oc=5",
+   "outlet": "Notion",
+   "outlets": [
+    "Notion"
+   ],
+   "published": "2026-12-21T15:44:52Z",
+   "first_seen": "2026-12-26T13:39:30Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution",
+    "official"
+   ],
+   "matched": {
+    "institution": [
+     "secretary-general"
+    ],
+    "official": [
+     "foreign ministry"
     ]
    }
   },
@@ -1954,7 +2044,8 @@ window.WAICO = {
    "found_via": [
     "google_news:en-GB",
     "google_news:en-KE",
-    "google_news:en-US"
+    "google_news:en-US",
+    "google_news:en-NG"
    ],
    "categories": [
     "official"
@@ -2521,6 +2612,28 @@ window.WAICO = {
      "会议"
     ]
    }
+  },
+  {
+   "id": "16c1b885b742",
+   "title": "張國清會見來滬出席世界人工智能合作組織理事會全體會議的伊朗副總統阿夫辛",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX1hMMTI5X0kzYVF4VUZvS3pVMVdrOHFTZ2puRHdpZkZxY2VaUnhRZXZsZVBRakkwRU1YallUOVFLZEk1a0JiYkxVRVNkcGhHT0N1djltQUhacmJMdFNPd2lBTHp3RXdpVHE2WFlrdGdPSl9sanhEUFNCN2REMUJvU1k4VGhzNllDdjI5WVNWOUlvMEFXZVc1dzEzSl85dENWd293Wmp0anNZSDRidVdZ?oc=5",
+   "outlet": "富途牛牛",
+   "outlets": [
+    "富途牛牛"
+   ],
+   "published": "2026-12-20T10:51:27Z",
+   "first_seen": "2026-12-26T13:39:30Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-TW",
+    "google_news:zh-HK"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
   },
   {
    "id": "f6c49f216a60",
@@ -3640,7 +3753,8 @@ window.WAICO = {
    "outlet": "中國評論新聞",
    "outlets": [
     "中國評論新聞",
-    "中國評論新聞網"
+    "中國評論新聞網",
+    "紫荊網"
    ],
    "published": "2026-12-19T16:23:18Z",
    "first_seen": "2026-12-19T21:38:50Z",
@@ -4318,7 +4432,8 @@ window.WAICO = {
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5YaDJfRXRpZXNCOVVMQ1IzbkYzV2RMOHR0OUxSZTdZc085MW9VbGZ0OUpkOEprcWkya1p1enE3aUhBcC04ZFRlcm01SGo4bjZEbDRGQUQ3MVFGVS1CazlEYmRENnNrYVp4?oc=5",
    "outlet": "中国新闻网",
    "outlets": [
-    "中国新闻网"
+    "中国新闻网",
+    "网易新闻客户端"
    ],
    "published": "2026-12-19T13:33:03Z",
    "first_seen": "2026-12-19T21:38:50Z",
@@ -4660,7 +4775,8 @@ window.WAICO = {
    "outlet": "新浪财经",
    "outlets": [
     "新浪财经",
-    "腾讯新闻"
+    "腾讯新闻",
+    "国家国际发展合作署"
    ],
    "published": "2026-12-19T11:53:24Z",
    "first_seen": "2026-12-19T12:43:06Z",
@@ -4755,7 +4871,8 @@ window.WAICO = {
     "Xinhua",
     "China Daily Global Edition",
     "English.gov.cn",
-    "巴士的報"
+    "巴士的報",
+    "CGTN"
    ],
    "published": "2026-12-19T11:16:00Z",
    "first_seen": "2026-12-19T12:43:06Z",
