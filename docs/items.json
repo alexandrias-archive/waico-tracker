@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-27T13:54:34Z",
+ "generated": "2026-12-27T22:37:22Z",
  "stats": {
-  "last_run_new": 0,
+  "last_run_new": 2,
   "by_source": {
-   "google_news": 212
+   "google_news": 166
   },
-  "total": 485
+  "total": 487
  },
  "categories": [
   {
@@ -604,7 +604,8 @@
    "focus": "search",
    "found_via": [
     "google_news:en-US",
-    "google_news:en-NG"
+    "google_news:en-NG",
+    "google_news:en-KE"
    ],
    "categories": [
     "analysis"
@@ -731,6 +732,28 @@
      "联合国"
     ]
    }
+  },
+  {
+   "id": "7efaa9186446",
+   "title": "（有片）聯合國：人工智能國際合作至關重要- 國際",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoc2RZSldZSjcxNjRubm1MU1NRa1FuVDhsTk5BTVNDNlZxQ0tBbGNtR2QtdUhPbmtfZmxjdmd6Z2xld2JGQjF5MTRrQ3dlWV9TbVg4bUpYRWEwQ3RfYk5nQ1RWd1hGNC1vYnduZHpRYnlSR05ZaFFB?oc=5",
+   "outlet": "香港文匯報",
+   "outlets": [
+    "香港文匯報"
+   ],
+   "published": "2026-12-22T03:04:31Z",
+   "first_seen": "2026-12-27T22:37:22Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-TW",
+    "google_news:zh-HK"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
   },
   {
    "id": "4a30cf759b30",
@@ -1163,6 +1186,31 @@
    }
   },
   {
+   "id": "4d3a7a71f0da",
+   "title": "陈杰担任世界人工智能合作组织首任秘书长（2026年12月21日）",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNGtXZ0hRYlFmOUVxbnpWdnFmb3JpSTV5SjZHd2ZGTGV6WWljSXpSVG9fMUFsZzUwWXJhRVdMNG1CMHhDUnV0dWZtdnZPY3BTUWI4TWNDRW1LN24yT1J4cy16RW9xLWpoNU94VG5kQ3J3cW9DOUN1TEN1RHdoaDMxdG9FTmN6TE41Z191YzYydTQ?oc=5",
+   "outlet": "中华人民共和国外交部",
+   "outlets": [
+    "中华人民共和国外交部"
+   ],
+   "published": "2026-12-21T11:09:00Z",
+   "first_seen": "2026-12-27T22:37:22Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution"
+   ],
+   "matched": {
+    "institution": [
+     "秘书长"
+    ]
+   }
+  },
+  {
    "id": "85ac25f8696f",
    "title": "外交部发言人介绍王毅外长出席世界人工智能合作组织理事会全体会议有关情况",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZF9LNVNJNHdGRlgwQW50YXgyUzJzMHAtbF9YQU4zdlBIY1hrc0Y3N21pc3hkajB3UXVGUEhjUk5mQzQ5Rk9GQWVMRjB6WHdRbVRpT3VGNG5USml5TFVsVE9tX3R1c1hmUkpCcTNOOEdqSHZaR0M3STNGdUFLQS0tSWZxU2dKV0dUNk1mcGNNNmg?oc=5",
@@ -1203,7 +1251,8 @@
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RS0ZwQVVjVUF5QXFUd0dOa2N0YjFWeEhpODI1dmxTdkV6SE1xcEloNDM2U3JJcDhyV2dEemZqNTE1WTNGUklObWQzNUZrMlNjZllUMGRwUFJJQk1WejRLelRn?oc=5",
    "outlet": "中國評論新聞",
    "outlets": [
-    "中國評論新聞"
+    "中國評論新聞",
+    "www.crntt.tw"
    ],
    "published": "2026-12-21T10:34:20Z",
    "first_seen": "2026-12-21T16:06:04Z",
@@ -2006,7 +2055,10 @@
    "summary": "",
    "focus": "search",
    "found_via": [
-    "google_news:en-GB"
+    "google_news:en-GB",
+    "google_news:en-US",
+    "google_news:en-KE",
+    "google_news:en-NG"
    ],
    "categories": [
     "global_south"
