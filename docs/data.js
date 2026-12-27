@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-26T22:21:53Z",
+ "generated": "2026-12-27T06:26:58Z",
  "stats": {
-  "last_run_new": 6,
+  "last_run_new": 2,
   "by_source": {
-   "google_news": 308
+   "google_news": 264
   },
-  "total": 483
+  "total": 485
  },
  "categories": [
   {
@@ -1458,6 +1458,35 @@ window.WAICO = {
    }
   },
   {
+   "id": "87ad0f72183a",
+   "title": "外交部：欢迎更多志同道合的国家尽快加入世界人工智能合作组织",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE56ZHIzYXF4WkVWal95X0JoVVl3Zy1yeU96SWVBc0hPRE90SUJmTElQZzF6Tng2ZFJOZTJQMVB3MDAyRXhtTFpsYnNMN3VkS1VRUThWQTJlbVlMMl8xeHRoeTVTR0gtOVAw?oc=5",
+   "outlet": "中国新闻网",
+   "outlets": [
+    "中国新闻网"
+   ],
+   "published": "2026-12-21T08:03:56Z",
+   "first_seen": "2026-12-27T06:26:58Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "membership",
+    "official"
+   ],
+   "matched": {
+    "membership": [
+     "加入"
+    ],
+    "official": [
+     "外交部"
+    ]
+   }
+  },
+  {
    "id": "004c91583d1a",
    "title": "外交部：中方提名陈杰担任世界人工智能合作组织首任秘书长，得到各成员国的广泛支持，并在理事会全体会议上获得协商一致通过",
    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5lYUg3ME1aeVFmWlJFNjU1VFJPaFh2eGlwQ3hndkpnTDBSWS1RZnk1RlROU0NMVFJYQnFsWjlxbEU4aV93c2xfQVdFYko?oc=5",
@@ -1960,6 +1989,31 @@ window.WAICO = {
    "matched": {
     "tech_industry": [
      "AI model*"
+    ]
+   }
+  },
+  {
+   "id": "558db95ba317",
+   "title": "Indonesia Calls for Inclusive AI Development to Bridge Global Tech Gap",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcHF6WDZVcEdPS0VmY3poNDJ0UVNuS0FlOWpGbnRUTUdJdUtrTHFhTURqdFNLLVROYU1ZdDZPZG1aM0J6LXFUbUlDTHY1VmttemE1aTdMc2tPUklOckRWaF81c3dDMlMwVEFlc0pqNE93QmdPLTFPVm9FeFpwVWxjekF4NFBfbVZZWVJSSUVVdGE2R2hIejYyNEQ0OXlkelV5N3JZTE13?oc=5",
+   "outlet": "Tempo.co English",
+   "outlets": [
+    "Tempo.co English"
+   ],
+   "published": "2026-12-20T23:14:54Z",
+   "first_seen": "2026-12-27T06:26:58Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-GB"
+   ],
+   "categories": [
+    "global_south"
+   ],
+   "matched": {
+    "global_south": [
+     "inclusive"
     ]
    }
   },
@@ -2933,7 +2987,8 @@ window.WAICO = {
    "outlets": [
     "上观新闻",
     "搜狐网",
-    "腾讯新闻"
+    "腾讯新闻",
+    "上观"
    ],
    "published": "2026-12-20T09:46:00Z",
    "first_seen": "2026-12-20T12:48:43Z",
