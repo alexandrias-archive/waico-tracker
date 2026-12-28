@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-28T08:32:09Z",
+ "generated": "2026-12-28T22:55:52Z",
  "stats": {
-  "last_run_new": 4,
+  "last_run_new": 7,
   "by_source": {
-   "google_news": 122
+   "google_news": 114
   },
-  "total": 491
+  "total": 498
  },
  "categories": [
   {
@@ -61,6 +61,102 @@ window.WAICO = {
  ],
  "items": [
   {
+   "id": "1cf049953303",
+   "title": "Iran to seek parliamentary approval for WAICO membership",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM3lRbDduUUlmMEtKY3VicUdzRktTM0VaVS1JbDNLQnJiQmRmNHVBdE5kYmlQOWpnRGphV3RDSHZib242TExqV2xsTkpaY2tZa3ZsVU1NWHpqZ2dFTDY2SVlkVEZRRGhQLVZZV3U3YWkzX1RmVHh0RDhGc3BnN09MclJSVldrWG9XUzZVbmdMS1BhWWtxZkxVR1FtTkQ?oc=5",
+   "outlet": "Tehran Times",
+   "outlets": [
+    "Tehran Times"
+   ],
+   "published": "2026-12-28T11:57:57Z",
+   "first_seen": "2026-12-28T22:55:52Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "membership"
+   ],
+   "matched": {
+    "membership": [
+     "member*"
+    ]
+   }
+  },
+  {
+   "id": "4824f9c16217",
+   "title": "人工智能法草案提請人大常委會會議初審 明確國家建立AI協調機制 (15:14) - 20261228 - 兩岸",
+   "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxOZnVDcUplTGRKc2JXbnhWTTduUW5IclpMbnNVMFBsSXRnVmZUWnFJenBQRGNmRGpFSVBSLTc3WkVPSk1WVGNqanpGbU9ZWWFWTVhMRndmZWhsQkxUSzFSNDRLMUY0ajRrNnN5UHQ5ckdUNkM3YnVmcmhkOExRaWRTVTdzRkx6YlZlMXRFUVJiZFdXRm4wTlljTU9CWU40NUFBY2k2UnA2aTlWYnk1WWRMOHpVWTZTZjBSbmxfbENFbVhrODJIWXVJZmdRQlRyS2F1M09SYTBpb2steGlncmhkZXEyUmZENlBlV3NBVXE0X25EaDZmSG5aYlgtLWxjVGNZUEVlTkdMWWxJdHp1RXBqRFdUN3hnTThIdF81Uzg3SVFSYnRkdTF0bXh2QjdEQ1BsTXFycVNUTVA3aXFQVzQ2aFMxOGIxTzFPTkpTWFZnUUw2VUwzME9hS21CSFlNN3lWbzdDZmtickZrZkxzVTRSX0ZZQlVPUVJUYWZVeXl6WlA1WVRRTWhzVWRxLVhrSXBCV3pfN1AwenZ5T0pCTlJCQkNMN0tPdThXWi1nZlRGSm5aQ01tUjhXcXg0blhwOUVUd05feHJULUFCRXl2UjhWaC1GNzI1LUdWT1Vsa1dHMXVKMkE?oc=5",
+   "outlet": "明報新聞網",
+   "outlets": [
+    "明報新聞網"
+   ],
+   "published": "2026-12-28T07:14:25Z",
+   "first_seen": "2026-12-28T22:55:52Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-TW",
+    "google_news:zh-HK"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
+   "id": "5272c00d826a",
+   "title": "中国人工智能法草案提请全国人大常委会初次审议 共6章81条_天维新闻频道 - Skykiwi.com",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rcEk2dk1CaTBsM3ZlamdNZ1VweXROWThEUDVsazVlalh4a09nM2R5cG5GdlM1MkRSdk40Y3NZMW9VUGxyNlE4SlpCZldvblJFV1lXQTNoczUzWmNhZFZKd1R2NmtrOFA3SmdEbQ?oc=5",
+   "outlet": "SKYKIWI",
+   "outlets": [
+    "SKYKIWI"
+   ],
+   "published": "2026-12-28T03:06:20Z",
+   "first_seen": "2026-12-28T22:55:52Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "official"
+   ],
+   "matched": {
+    "official": [
+     "全国人大"
+    ]
+   }
+  },
+  {
+   "id": "57002d2c4ea3",
+   "title": "财中ETF风向标｜世界人工智能合作组织投入实体化运行｜人工智能早参",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82MmM0Y2dmbktKMk9ZTE9zWndMdkpNdERTRE5USlUyMXFhTkdvQzFCTlo4OVY1MkJHdzZSSDF2XzgteDNSSXp6YzNzSEtVUkVzd3B6Y3lreGZ6RExvTkpSa2hjNnc?oc=5",
+   "outlet": "财中社",
+   "outlets": [
+    "财中社"
+   ],
+   "published": "2026-12-28T01:24:00Z",
+   "first_seen": "2026-12-28T22:55:52Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
    "id": "76dc5dd42e1f",
    "title": "China’s bid to write the global AI rulebook + How to build an empire without expanding borders",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaUI3SkJNSGVvNEd1bUFBcHFiQVRCZkZxOW5uaWY4MGZGSkFMN2dnN2ZrSmpFSkNwbkxMckwyeGR6aUR0Vmh6RXdwVld6LUNyWUd1UjBleXZJY08tU1dtWXl0ZEtPWkZray1GNjVJSVZwME1FUmdxZFNMMUxDeExUQUpBcElSRTc5M1lwUE5RUTN0dUtORWtXR0NsZU9XZlUxaEZ2TzNtYUxQbDRabDcxZldmaldidVJOalNBLXM4YnJTYlNxUjFDYS1RLTdZcFp3SjF5VTBxelNvU1hnX2oxWg?oc=5",
@@ -99,6 +195,30 @@ window.WAICO = {
    "focus": "search",
    "found_via": [
     "google_news:zh-CN"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
+   "id": "92522208cea7",
+   "title": "Russia to Uphold Technological Sovereignty, Universal Access to AI - Official",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Ibm5EeGo1NFQ3NjZOb3AweTBBX24zN293amdmRm5URE5ZMzJUQVNkeHVjbTRGUHdxNVgyNVNpanhWMDNvR1RrekNXbw?oc=5",
+   "outlet": "www.nampa.org",
+   "outlets": [
+    "www.nampa.org"
+   ],
+   "published": "2026-12-26T14:12:32Z",
+   "first_seen": "2026-12-28T22:55:52Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
    ],
    "categories": [
     "other"
@@ -240,6 +360,30 @@ window.WAICO = {
      "meeting*"
     ]
    }
+  },
+  {
+   "id": "3498cc4118d4",
+   "title": "Initiative to Create World AI Cooperation Body 'Important, Timely' - Russian Diplomat",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE10MkpfbXZHWFdxYUktSG1RaFZMMXFhNF9Kc0JmdVlaVW9GeWdrb0sybDJ1WUtINm16VnZhMlZnNno2Q1dwTlQ2dkE5NA?oc=5",
+   "outlet": "www.nampa.org",
+   "outlets": [
+    "www.nampa.org"
+   ],
+   "published": "2026-12-24T15:35:05Z",
+   "first_seen": "2026-12-28T22:55:52Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
   },
   {
    "id": "c1ab80a85523",
@@ -756,6 +900,33 @@ window.WAICO = {
    "matched": {
     "governance": [
      "联合国"
+    ]
+   }
+  },
+  {
+   "id": "9b87a13817fe",
+   "title": "UN highlights importance of global cooperation in AI governance",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUjNlVnplZFJnc0h3dDlHNkVVcGQ5aXc1eWhDRnJ5anlJZUtPYklCZTlKR0JLWktzZWNxY0Jad1R6YnhOMGFPcTktWFRLczJqa3ZyRG5tQmdFZG1XMVFQWlhPdGY5bng4a2RsVUp1bmF6bkR4S3o5UTV4U2VENFNfREx2SXdSMC1BbzdCT3FUZTl3a3gtd3BuR01NbUs3UU9adXlvS1FaYXpDbTg3aVpwUXdua0tTQQ?oc=5",
+   "outlet": "巴士的報",
+   "outlets": [
+    "巴士的報"
+   ],
+   "published": "2026-12-22T04:05:00Z",
+   "first_seen": "2026-12-28T22:55:52Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "governance"
+   ],
+   "matched": {
+    "governance": [
+     "governance",
+     "UN"
     ]
    }
   },
