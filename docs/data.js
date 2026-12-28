@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-27T22:37:22Z",
+ "generated": "2026-12-28T08:32:09Z",
  "stats": {
-  "last_run_new": 2,
+  "last_run_new": 4,
   "by_source": {
-   "google_news": 166
+   "google_news": 122
   },
-  "total": 487
+  "total": 491
  },
  "categories": [
   {
@@ -60,6 +60,30 @@ window.WAICO = {
   }
  ],
  "items": [
+  {
+   "id": "76dc5dd42e1f",
+   "title": "China’s bid to write the global AI rulebook + How to build an empire without expanding borders",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaUI3SkJNSGVvNEd1bUFBcHFiQVRCZkZxOW5uaWY4MGZGSkFMN2dnN2ZrSmpFSkNwbkxMckwyeGR6aUR0Vmh6RXdwVld6LUNyWUd1UjBleXZJY08tU1dtWXl0ZEtPWkZray1GNjVJSVZwME1FUmdxZFNMMUxDeExUQUpBcElSRTc5M1lwUE5RUTN0dUtORWtXR0NsZU9XZlUxaEZ2TzNtYUxQbDRabDcxZldmaldidVJOalNBLXM4YnJTYlNxUjFDYS1RLTdZcFp3SjF5VTBxelNvU1hnX2oxWg?oc=5",
+   "outlet": "Table.Briefings",
+   "outlets": [
+    "Table.Briefings"
+   ],
+   "published": "2026-12-26T22:19:05Z",
+   "first_seen": "2026-12-28T08:32:09Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
   {
    "id": "8cf0e42a8d50",
    "title": "携手促进人工智能向上向善发展",
@@ -278,7 +302,8 @@ window.WAICO = {
    "outlet": "搜狐网",
    "outlets": [
     "搜狐网",
-    "凤凰网"
+    "凤凰网",
+    "上观"
    ],
    "published": "2026-12-24T02:02:07Z",
    "first_seen": "2026-12-24T06:39:15Z",
@@ -605,7 +630,8 @@ window.WAICO = {
    "found_via": [
     "google_news:en-US",
     "google_news:en-NG",
-    "google_news:en-KE"
+    "google_news:en-KE",
+    "google_news:en-GB"
    ],
    "categories": [
     "analysis"
@@ -734,6 +760,56 @@ window.WAICO = {
    }
   },
   {
+   "id": "ca9d72e897b4",
+   "title": "人工智能产业日报(12.21) : AI产业动态",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VT3NaYnpRMV9UdGlScmFVc0RQVG14X2xEUExqREJLNlNsQW5SNjRUcHZrTmVESlRCYkEzblhFemFNTzY5OHRlQmlxSjFsdXVSWllTdG5B?oc=5",
+   "outlet": "news.qq.com",
+   "outlets": [
+    "news.qq.com"
+   ],
+   "published": "2026-12-22T03:59:05Z",
+   "first_seen": "2026-12-28T08:32:09Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "tech_industry"
+   ],
+   "matched": {
+    "tech_industry": [
+     "产业"
+    ]
+   }
+  },
+  {
+   "id": "1e365ccd96bb",
+   "title": "郑钦文投资具身智能赛道",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwSGJVTkRwOUs5Q09SWTV6UE9sVXZIemswR194anJDUTNIUWhhajlZb2taRlZzakxfemYxUnQtcU5rRmJzQUItRWx6TWJ4U05hUlFmREpDLUdCZXVHbU5LNA?oc=5",
+   "outlet": "ThePaper.cn",
+   "outlets": [
+    "ThePaper.cn"
+   ],
+   "published": "2026-12-22T03:55:01Z",
+   "first_seen": "2026-12-28T08:32:09Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "tech_industry"
+   ],
+   "matched": {
+    "tech_industry": [
+     "投资"
+    ]
+   }
+  },
+  {
    "id": "7efaa9186446",
    "title": "（有片）聯合國：人工智能國際合作至關重要- 國際",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBoc2RZSldZSjcxNjRubm1MU1NRa1FuVDhsTk5BTVNDNlZxQ0tBbGNtR2QtdUhPbmtfZmxjdmd6Z2xld2JGQjF5MTRrQ3dlWV9TbVg4bUpYRWEwQ3RfYk5nQ1RWd1hGNC1vYnduZHpRYnlSR05ZaFFB?oc=5",
@@ -836,6 +912,28 @@ window.WAICO = {
      "foreign ministry"
     ]
    }
+  },
+  {
+   "id": "ae6016f58db7",
+   "title": "China's daily consumption of AI tokens exceeded 970 trillion Breaking",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYkZocGFyZVctV2hMQUIzd1Y1Z1gtVllPRXFKMURjNXhPRzE4bHRqZHN1ZlpZdVBVNmNzTzNhb3BlblluOG5wWFR1eXBoM3c5aDg1RnZnTmRwRlpQcFJOVzV3WTNsZHdVbFhjXzBNbFJ3Mm9icjNRRkdrOGd2a1IyS3pLUFJuRk1iVmRybDJTb3A3VWlGVHFpcjMtZmdoTGFYSFVhWjZnWQ?oc=5",
+   "outlet": "Independent News Pakistan",
+   "outlets": [
+    "Independent News Pakistan"
+   ],
+   "published": "2026-12-21T15:16:06Z",
+   "first_seen": "2026-12-28T08:32:09Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
   },
   {
    "id": "53460aff1945",
@@ -1353,7 +1451,8 @@ window.WAICO = {
    "found_via": [
     "google_news:en-US",
     "google_news:en-KE",
-    "google_news:en-NG"
+    "google_news:en-NG",
+    "google_news:en-GB"
    ],
    "categories": [
     "institution"
@@ -3745,7 +3844,8 @@ window.WAICO = {
    "outlet": "上观新闻",
    "outlets": [
     "上观新闻",
-    "新浪财经"
+    "新浪财经",
+    "法治网"
    ],
    "published": "2026-12-19T23:36:56Z",
    "first_seen": "2026-12-20T12:48:43Z",
