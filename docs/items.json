@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-28T22:55:52Z",
+ "generated": "2026-12-29T07:37:48Z",
  "stats": {
-  "last_run_new": 7,
+  "last_run_new": 4,
   "by_source": {
-   "google_news": 114
+   "google_news": 110
   },
-  "total": 498
+  "total": 502
  },
  "categories": [
   {
@@ -60,6 +60,60 @@
   }
  ],
  "items": [
+  {
+   "id": "eb130742816a",
+   "title": "上海市关于深入推进“模塑申城”加快智能经济发展的实施方案：立足发展新阶段发布“模塑2.0”，围绕基础支撑、智能原生新业态、“人工智能+”应用、创新生态四个方面，提出16项重点任务– 智慧城市行业分析",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNnYySmF3bWMyZHplUkY0ME4wUHItb2FHWktrUkFWMG5Odm5NQXRleTI4Rmg5eEZqdUNxOGpjbUFtbm83UDIzUl96Sk9xZTdPc3BnZkRSWXBuakFiZ1ctbmpNaHU4S0doMnBiTVliWEhUcVdnWWdvSlhfYnBxTkFnREhIWm4?oc=5",
+   "outlet": "智慧城市行业分析",
+   "outlets": [
+    "智慧城市行业分析"
+   ],
+   "published": "2026-12-29T05:10:00Z",
+   "first_seen": "2026-12-29T07:37:48Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "tech_industry",
+    "analysis"
+   ],
+   "matched": {
+    "tech_industry": [
+     "人工智能+"
+    ],
+    "analysis": [
+     "分析"
+    ]
+   }
+  },
+  {
+   "id": "d4c6d10f83fc",
+   "title": "为人工智能立标尺，2026年人工智能“标准周”发布多项成果",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5LNjNkMlZQdUFGTEU5dDVUaVp0WmRNblVyTGs4aG56VGtJM2JIWEJTMm1namZPd3NXdHMyZ3JhaWdVSjdodDk1ZEFlY1hXZ0xSU2JIZ3d0V0QyRmVWODRCbV9OckFQSGg0NXlrZG9hLUhjZw?oc=5",
+   "outlet": "京报网",
+   "outlets": [
+    "京报网"
+   ],
+   "published": "2026-12-29T04:58:00Z",
+   "first_seen": "2026-12-29T07:37:48Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "governance"
+   ],
+   "matched": {
+    "governance": [
+     "标准"
+    ]
+   }
+  },
   {
    "id": "1cf049953303",
    "title": "Iran to seek parliamentary approval for WAICO membership",
@@ -579,6 +633,36 @@
    }
   },
   {
+   "id": "692755992856",
+   "title": "China vows retaliation after US Congress tightens sanctions on AI chips.",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaDdSS3pRRi1SZE5GVks1UHJtZnY1dVpzX1dFNDl0Nmo4SFhYX1hBb1licERjVjZTSm4wcFN2UjVvdjBWWWtXYXhGeElCZ0lUZDVfYXdnZFZkaEhQdllsbHhXVDUxcnFFWHFZaWlNdUh6UUpaY1kzcWdvN1FUYXZqUmp4cmFSUUJpTUpNeGFGb29kMTQtQ25IMA?oc=5",
+   "outlet": "Vietnam.vn",
+   "outlets": [
+    "Vietnam.vn"
+   ],
+   "published": "2026-12-23T01:24:05Z",
+   "first_seen": "2026-12-29T07:37:48Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "tech_industry",
+    "analysis"
+   ],
+   "matched": {
+    "tech_industry": [
+     "chip*"
+    ],
+    "analysis": [
+     "US"
+    ]
+   }
+  },
+  {
    "id": "7aa6798a52bb",
    "title": "Indonesia Calls for Wider AI Access as WAICO Names First Secretary-General",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9acUhWclhvZE16TDRoUzRFQUdNM1dDcnlFRlJ4bTVVZ05OSnVnV3NFenQ5QXVDODJsRWJOYlRBbGpGQWJEMjA4VE52b1lCcHJkaXVzTDlOMzFCeVY0MTJkV2pWdWxkT19qSkc4?oc=5",
@@ -633,6 +717,40 @@
     "institution": [
      "秘书长",
      "理事会"
+    ]
+   }
+  },
+  {
+   "id": "4c42da24e002",
+   "title": "Sudan Urges Greater Role for Developing Countries in AI Governance at Shanghai Meeting",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUWY0NnZjZXh4SDF3VFpTWjQyNkt1UG9hUTJ1WXBTUzZmMkZ0aVM5ZmpJRXp6emZ1ai1XazZlTFB0NFhaYU91V2VFNTY2bjNZN1RMMVkyV3VZZHI4U3JHc0FtVVlOd0JGbnNaMndDQjQxY292c0VtTDVyY1g1ZkdYc3lMUHBoaFNXbkU0Ny01b1lUVzV1aFg2cQ?oc=5",
+   "outlet": "The Diplomatic Insight",
+   "outlets": [
+    "The Diplomatic Insight"
+   ],
+   "published": "2026-12-22T12:10:30Z",
+   "first_seen": "2026-12-29T07:37:48Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "global_south",
+    "governance",
+    "events"
+   ],
+   "matched": {
+    "global_south": [
+     "developing countr*"
+    ],
+    "governance": [
+     "governance"
+    ],
+    "events": [
+     "meeting*"
     ]
    }
   },
