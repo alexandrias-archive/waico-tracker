@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-29T07:37:48Z",
+ "generated": "2026-12-29T20:24:54Z",
  "stats": {
-  "last_run_new": 4,
+  "last_run_new": 2,
   "by_source": {
-   "google_news": 110
+   "google_news": 92
   },
-  "total": 502
+  "total": 504
  },
  "categories": [
   {
@@ -60,6 +60,59 @@ window.WAICO = {
   }
  ],
  "items": [
+  {
+   "id": "e2fd63805151",
+   "title": "WAICO ready to roll in new year",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NUWd6REhlUTlFUjAzTFJfb2h3VllJOC1QbDdNbWN1eWxJV0NPaGIwSm0xVlpKelFvNE5PODBnN2NDNVVEdFlIdkNEZ3YwajdzLUNNTGpxaFZFSXhoS05mQmZRNFM?oc=5",
+   "outlet": "Eurasianet",
+   "outlets": [
+    "Eurasianet"
+   ],
+   "published": "2026-12-29T17:55:00Z",
+   "first_seen": "2026-12-29T20:24:54Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
+   "id": "22ebb6d07629",
+   "title": "张汉晖大使在《消息报》发表署名文章《以中俄携手之力筑普惠智能未来》",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aMjhfX2w1VTVfZjB4ZW1qODZyRzVwRlFKdHJlUWd3bVBjNGtUUDZ2SnZOeTJ1NGpNczhGd2k3N1NoWGxfV213ZEdJZnN0YmIwUFZPd1RkbFJDRUVTcXNTQW91ekxOaFRmaHgyQXVGUVdIMkRs?oc=5",
+   "outlet": "中国驻俄罗斯大使馆",
+   "outlets": [
+    "中国驻俄罗斯大使馆"
+   ],
+   "published": "2026-12-29T13:18:00Z",
+   "first_seen": "2026-12-29T20:24:54Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "official",
+    "global_south"
+   ],
+   "matched": {
+    "official": [
+     "大使"
+    ],
+    "global_south": [
+     "普惠"
+    ]
+   }
+  },
   {
    "id": "eb130742816a",
    "title": "上海市关于深入推进“模塑申城”加快智能经济发展的实施方案：立足发展新阶段发布“模塑2.0”，围绕基础支撑、智能原生新业态、“人工智能+”应用、创新生态四个方面，提出16项重点任务– 智慧城市行业分析",
@@ -647,7 +700,8 @@ window.WAICO = {
    "focus": "search",
    "found_via": [
     "google_news:en-US",
-    "google_news:en-NG"
+    "google_news:en-NG",
+    "google_news:en-KE"
    ],
    "categories": [
     "tech_industry",
