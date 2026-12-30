@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-29T20:24:54Z",
+ "generated": "2026-12-30T07:10:19Z",
  "stats": {
   "last_run_new": 2,
   "by_source": {
-   "google_news": 92
+   "google_news": 86
   },
-  "total": 504
+  "total": 506
  },
  "categories": [
   {
@@ -110,6 +110,31 @@
     ],
     "global_south": [
      "普惠"
+    ]
+   }
+  },
+  {
+   "id": "bd9b76d55d32",
+   "title": "人工智能立法已成为一场全球性的规则竞速",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSENBNm56YUhtSUp3QUQtdEhBdHJNWmE0R2FIUko5NGxhMHFJaXhaM09MNVhMNldhYlJKb3E2VFpodWRwUkY0bWtSV3ppRlZmVTZoRlVkS3JOUXloZXhscXp5U3FqU19xS0Fwdmh4ZlV2U0xPYURNQkc1b2FKbzJ4aWx3MUVYNWM1bF9PX2hERURfTGc?oc=5",
+   "outlet": "京报网",
+   "outlets": [
+    "京报网"
+   ],
+   "published": "2026-12-29T11:51:00Z",
+   "first_seen": "2026-12-30T07:10:19Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "governance"
+   ],
+   "matched": {
+    "governance": [
+     "规则"
     ]
    }
   },
@@ -485,6 +510,27 @@
     "google_news:en-US",
     "google_news:en-GB",
     "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
+   "id": "2e891f6c5e26",
+   "title": "Spotlight China Beijing appoints PLA-linked drone pioneer to lead AI initiative",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRS02UFhJSk92cjg3bHBzMWJjU0NRdDE0dEVKemFmUndCdkg5QTFKcGFuQy1UOHJjNGtpaENJeUx3RjdwdXFMcUoxRXBQTkVNbzFXQWdMa0lDbDdHQmR5RE9VWmJHbzE1Ni1XNUwzRVprdF9pTS1iSXh1X1BTT2ZsYVZaZzg5eFFMbkFEZEhBNFYyOTBPVVdSa0JibmNORlJ6UUlkdWE4UlZnNFlGb09ENHJxYkNKeFJGSTVpR3FhTWFVV2RmbjlOU1c4VHR3QzlOaXc?oc=5",
+   "outlet": "Intelligence Online",
+   "outlets": [
+    "Intelligence Online"
+   ],
+   "published": "2026-12-24T05:04:03Z",
+   "first_seen": "2026-12-30T07:10:19Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
     "google_news:en-NG"
    ],
    "categories": [
