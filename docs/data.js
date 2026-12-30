@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-30T07:10:19Z",
+ "generated": "2026-12-30T23:36:03Z",
  "stats": {
-  "last_run_new": 2,
+  "last_run_new": 7,
   "by_source": {
-   "google_news": 86
+   "google_news": 100
   },
-  "total": 506
+  "total": 513
  },
  "categories": [
   {
@@ -60,6 +60,138 @@ window.WAICO = {
   }
  ],
  "items": [
+  {
+   "id": "1989e621cc1c",
+   "title": "WAICO AI cooperation organization begins operations in China — OilPrice",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTVY2a3lmYnB5a2dqOF9oVHpCaktVLU9JeFdOT0lyVGZTTjF5el9TTkF1Yy1TX3Ywd0RyVEtJV3YxZWVEZU4yWER1Vmhyc3BKYk9sTWR4ajN0SEdXZWJvUV9HU0FFNUNtQVoxcThHOE9JdnF0TXB6YVZtUUIybnlqanlHeDUzMzBPbi1fUTI2bkluSW15anBhazQtZC01WTlfeDVpaXVjaFNEaUlnNWg1N3d6WTM?oc=5",
+   "outlet": "UA.NEWS",
+   "outlets": [
+    "UA.NEWS"
+   ],
+   "published": "2026-12-30T19:12:13Z",
+   "first_seen": "2026-12-30T23:36:03Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
+   "id": "5dacac31af5d",
+   "title": "China's new AI body holds first plenary as Beijing challenges US approach",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY1pDd1h6VWh3d0M1dTdfOEpkUm41UnJLVmZ2bUhVWGpyTnpBOEpUSWdrLUlseHVCRE9xUGh3LTZYT3YwWlFtS0tVSUsxWHZZTXItdEROOExFZE9vSzdSWU00TWtyc0dENjNZbEtWZjFjRWtoTEJVUEM1NThBUmRpblotVzNmVnltUE5PT3B4SzlkeVFjcDV1QTJKSVV5MEk?oc=5",
+   "outlet": "PrimeXBT",
+   "outlets": [
+    "PrimeXBT"
+   ],
+   "published": "2026-12-30T19:02:00Z",
+   "first_seen": "2026-12-30T23:36:03Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "analysis"
+   ],
+   "matched": {
+    "analysis": [
+     "US"
+    ]
+   }
+  },
+  {
+   "id": "0adda809ff9c",
+   "title": "人工智能合作组织WAICO在中国启动运营 — OilPrice",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeHl1d3ZWUWJXWUNjNlhxX1NCb05ZN1RmS25abEZ0d095cjVwODlPT0E0bXJENjB3bkJiNTFFd1NaVkYteU55bTFQeUVDRWRiQ1pUWXhYZDJkYV9CbzBXLU5CWW5FOGk4dlNVV2s2RVFHZ2g2aHZmLW9BNHF2YnlhZnNQbENJc3pzWGlRaEIyY2h5S0ZCV0toNWYxcUdUT0JFZWZMLU1qRF9lVFhHS1lLdjNnYmU?oc=5",
+   "outlet": "UA.NEWS",
+   "outlets": [
+    "UA.NEWS"
+   ],
+   "published": "2026-12-30T13:04:00Z",
+   "first_seen": "2026-12-30T23:36:03Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution"
+   ],
+   "matched": {
+    "institution": [
+     "启动"
+    ]
+   }
+  },
+  {
+   "id": "ef3f37498598",
+   "title": "【今日網圖】2026年大事回顧系列：全球關注人工智能治理中國主導成立世界AI合作組織- 港人花生- 港人講地",
+   "url": "https://news.google.com/rss/articles/CBMikARBVV95cUxNZDk4azBUd2ZDZ0w3dDBGcEdBSGw1bzVxMi1JekRsd0dtNnIwRThfNmFLb2YyVWNGTFB4TTVVUFRIN2l2R0tNcXIwcmp6b2xRZ1puNzJYMk9oeG85eHJUeFcxVzRCTjZqUExiTFBNcTcyVzNRaDA5REVlWUhxcW5RSTFpY05YQXZGZlRnV21EMlRLRkwwMk9TNE1FUWlvNGtWb20xZ2gtNnVFVzlwcTRiZnVRMlYtc192b1dnSC1VNXI4eG1tSHZlOE1FM2VPem5DVC12MGR1SlBvTDd0NVZBcFpsX1pBYnR2bGJlc3hPNElXZXR3SXZQWE5pUFM2a2tyc0xJbGhTNkpSRzdNM0wxT1pXVHN4U3VfNExNNExrMnBHR3JPWjRpU3RpTHVPM0ZkNDh4aTJfSmRfX25ncWQtczRjV1hiWkNPWVZMRFR3V0dqZ1M3WnZSOEJzSVdBQXRTQ1ZQVlRiNkFEc2Mxd19XUjJSbkhqNVlRaWdHVWJudTF4SEJUNzhBS3NtcFEtUTUwU2kyU2ZnalNmd08wUm93RkpYS3ZJM0F3aW9IYjJ1UTNGT0NjNEFOTjB3OTRRQ0dQQ1pHMktHclZ2QnZhTHBKbnhKWEZ6NmJWVWc1SjczdzF5SEZZUzlocWxkLXc1cVBmMDh3NERSd0FjZElnLVoyRlJXbXBYZTlZckdkYXZFSm0?oc=5",
+   "outlet": "LOOOP MEDIA LIMITED",
+   "outlets": [
+    "LOOOP MEDIA LIMITED"
+   ],
+   "published": "2026-12-30T11:14:00Z",
+   "first_seen": "2026-12-30T23:36:03Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-TW",
+    "google_news:zh-HK"
+   ],
+   "categories": [
+    "institution",
+    "governance"
+   ],
+   "matched": {
+    "institution": [
+     "成立"
+    ],
+    "governance": [
+     "治理"
+    ]
+   }
+  },
+  {
+   "id": "10eb7576fa5d",
+   "title": "“科技为恶”“赛博独裁”“人类公敌”……过去一个星期，中国多家媒体接连将矛头对准美国人工智能（AI）巨头Anthropic，而且措辞一次比一次严厉。 《北京日报》客户端上星期四（12月24日）发表题为《Anthropic，装什么“好人”》的评论文章，三天后再发文抨",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qclJiSEJHV29Na3ZqelVlZEZhUlZmNE4tS3dqNFV3d29OeV84enNOby1KXzBRd2FrYW9Pd3VmQUFvNUMyd2hib1RrZFpnc1VCZEt3TW5BMkJMUFo5eE96a3FnUEZXdEJI?oc=5",
+   "outlet": "早晨报",
+   "outlets": [
+    "早晨报"
+   ],
+   "published": "2026-12-30T11:10:00Z",
+   "first_seen": "2026-12-30T23:36:03Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "analysis"
+   ],
+   "matched": {
+    "analysis": [
+     "评论",
+     "美国"
+    ]
+   }
+  },
   {
    "id": "e2fd63805151",
    "title": "WAICO ready to roll in new year",
@@ -189,6 +321,34 @@ window.WAICO = {
    "matched": {
     "governance": [
      "标准"
+    ]
+   }
+  },
+  {
+   "id": "400af4511342",
+   "title": "China's Domestic AI Models Surpass 10 Billion Global Downloads, NDRC Unveils H1 AI Industry Report",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iUGJ4RERLMHo2dk5LeVNqeWV6MXl5MDV6WWxNS2kwZmgyMmVKUDQzVnhibEU4bkxGTWN4dUU5TTNyS3QxeFdDRjk5dEs1TnRsREdGcUJNdk1LLTl4Z3RQOUVnYkgzYnc2TnJXTlJ2U0J3dVNzcFE?oc=5",
+   "outlet": "BigGo Finance",
+   "outlets": [
+    "BigGo Finance"
+   ],
+   "published": "2026-12-29T04:02:44Z",
+   "first_seen": "2026-12-30T23:36:03Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "tech_industry"
+   ],
+   "matched": {
+    "tech_industry": [
+     "industr*",
+     "AI model*"
     ]
    }
   },
@@ -440,6 +600,32 @@ window.WAICO = {
    }
   },
   {
+   "id": "c171eb27bc75",
+   "title": "Another Chinese Platform for Myanmar’s Dictator, Joining Beijing’s AI Initiative, and More",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWjRSMm12VEdSaDFHWURlUEZ5OXBNaWphVVQ5NDJGUGRiU3RaN2E5OFdyVm9NRW1WSGl1cmtjdk5DRXlkNzRKUU9lWVdJaC1nNDNwV0tBMVlIMGdDZlFCMGY0SjFZMHB6M1NpeTlmNVFqam5TZkpjSnUyV0tWdXQzWU9ZRDRZSmVuZmlGWU1uYWZ5MXRkLVpYZjRZRzNPMTd4MTBlWFA4Yk0xaEZ6SHFoUGxWWmdmS1lPS3JTbVNRMFM1elRXUmpXM3NtSWNxWmRXOHp3?oc=5",
+   "outlet": "The Irrawaddy",
+   "outlets": [
+    "The Irrawaddy"
+   ],
+   "published": "2026-12-26T01:31:11Z",
+   "first_seen": "2026-12-30T23:36:03Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "membership"
+   ],
+   "matched": {
+    "membership": [
+     "joining"
+    ]
+   }
+  },
+  {
    "id": "8f657915cf99",
    "title": "俄副外长：成立世界人工智能合作组织的倡议重要且及时",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlN29YSTV2YThpYm1iZjdUeWFIeDkwOVJqcEUxQlJzRnNDVXZtR1dXUjVnZnZaVnJlRXN6VXZDZVdPZXVVZWQ3QTZBN3JvcFEtdldhd21lakRsUVpZVGZqN3hxX2p2WjFCM294T3c2aDdVcER2cGRsYg?oc=5",
@@ -531,7 +717,8 @@ window.WAICO = {
    "summary": "",
    "focus": "search",
    "found_via": [
-    "google_news:en-NG"
+    "google_news:en-NG",
+    "google_news:en-US"
    ],
    "categories": [
     "other"
