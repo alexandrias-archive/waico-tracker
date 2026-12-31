@@ -1,11 +1,11 @@
 window.WAICO = {
- "generated": "2026-12-31T07:13:45Z",
+ "generated": "2026-12-31T20:09:43Z",
  "stats": {
-  "last_run_new": 1,
+  "last_run_new": 6,
   "by_source": {
-   "google_news": 104
+   "google_news": 105
   },
-  "total": 514
+  "total": 520
  },
  "categories": [
   {
@@ -60,6 +60,146 @@ window.WAICO = {
   }
  ],
  "items": [
+  {
+   "id": "25be5babfba3",
+   "title": "Seven Bold Predictions for the AI-Powered Workplace in 2027",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTEZwMHpjMFE1QmgzbHhTdEN3R190azlyRUdtb1RxNUxqMmI4T09kTXVwXzJ2MFRjaWY3MjNkbGZjcnNZeGJic1JJUjUtWkxfYmRxamQ1UGNEaFpVcEN0ZXkzb1VOcF9XLTVXSERnNEtOVkd1MDdld2l3NG5ac1V0UlV1SFU4cmNZdXNCTk5pZEt6NEpXWUxJVUdR?oc=5",
+   "outlet": "Bloomberg.com",
+   "outlets": [
+    "Bloomberg.com"
+   ],
+   "published": "2026-12-31T16:26:38Z",
+   "first_seen": "2026-12-31T20:09:43Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "other"
+   ],
+   "matched": {}
+  },
+  {
+   "id": "edb2187e6ba8",
+   "title": "国家外交部：人工智能应以人为本、向上向善红利由全人类共享财经新闻Financial News",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN3MyZkg2STdTWm1DdVdXQTUtRnEyT284a2dna2pBcHFYTF9wdEdCb1psTmU2Qm1OU1JXYlRvcDVEdGhtUjBZTW9nclFGX2RHZUVjcDYwS0ZSMEtPcVZUeHMwbTl1Rnh2YXRESkotNlNZLTZSSzFpY1JRZ2dnb09kRjFDUnNQUQ?oc=5",
+   "outlet": "AASTOCKS.com",
+   "outlets": [
+    "AASTOCKS.com"
+   ],
+   "published": "2026-12-31T07:58:00Z",
+   "first_seen": "2026-12-31T20:09:43Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "official"
+   ],
+   "matched": {
+    "official": [
+     "外交部"
+    ]
+   }
+  },
+  {
+   "id": "b97fbe712514",
+   "title": "外交部：人工智能不是少数国家和企业的专属 其红利应由全人类共享",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mQkRyOGFUbjVvQzhCODdqN3RZdW1TSWk3OHY0cnZ2OU53YXdfcm1NU2hZcDRVRVUtNlNKQlpGS3hleGx6SlJXeTY1WFkyaGJia3VsM0hrRjB4RHVyR1RTMTloNTdEWGVWZ1VUcVVrSF9VSUVp?oc=5",
+   "outlet": "大河财立方",
+   "outlets": [
+    "大河财立方"
+   ],
+   "published": "2026-12-31T07:47:15Z",
+   "first_seen": "2026-12-31T20:09:43Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "official",
+    "tech_industry"
+   ],
+   "matched": {
+    "official": [
+     "外交部"
+    ],
+    "tech_industry": [
+     "企业"
+    ]
+   }
+  },
+  {
+   "id": "06105cae826b",
+   "title": "China Launches WAICO AI Body to Counter U.S.-Led Pax Silica",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUx0WDdyaUVfcUVtQ3lPUmFUcVNrNndNczhXU1lqUHRURHpQb2tJVTdBRm5rNkE5a3EwLTVRZjRfb180MzVXM3pyLU9tbkJhM1dFUkw5LXJueTN4M1NtNGlGTGUwZzFEYl9sdUFoMHhRR1MwTEtTc2VPNFVFeU1KUXNudkRqV21wYi1ad0RVX00yWEx4QXFldG1FRmdWRnl2dVp3?oc=5",
+   "outlet": "Dosya Haber",
+   "outlets": [
+    "Dosya Haber"
+   ],
+   "published": "2026-12-31T07:24:35Z",
+   "first_seen": "2026-12-31T20:09:43Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-GB",
+    "google_news:en-KE",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "institution",
+    "analysis"
+   ],
+   "matched": {
+    "institution": [
+     "launch*"
+    ],
+    "analysis": [
+     "U.S."
+    ]
+   }
+  },
+  {
+   "id": "86de34b7fe37",
+   "title": "外交部：人工智能发展得越快，越需要解决好如何发展、如何治理的问题",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mN2VvODVwbDNEY0hCS1ZIeC11cXBsWWJGNDdmSWJwQW1UVUlEa2k0UkNDX0REckhYY01YSUE5TXlfUEo5U3lWXzlvRElPQ1dnZGZ1WWR2NURZNnpRckxaclE1Q044LWs1Tnd5and5RVVKQQ?oc=5",
+   "outlet": "京报网",
+   "outlets": [
+    "京报网",
+    "ThePaper.cn"
+   ],
+   "published": "2026-12-31T07:24:00Z",
+   "first_seen": "2026-12-31T20:09:43Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "official",
+    "governance"
+   ],
+   "matched": {
+    "official": [
+     "外交部"
+    ],
+    "governance": [
+     "治理"
+    ]
+   }
+  },
   {
    "id": "1989e621cc1c",
    "title": "WAICO AI cooperation organization begins operations in China — OilPrice",
@@ -702,6 +842,35 @@ window.WAICO = {
    "matched": {
     "events": [
      "meeting*"
+    ]
+   }
+  },
+  {
+   "id": "cfc5b8f18c78",
+   "title": "零时差｜AI治理实体化，世界人工智能合作组织在上海启动",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBOGNYSWE5VGF0OGpBam8ydWlBTUNUXzE1aXpqUWpwa1VIMW52RTZ6aVV3ZVVBX3RXc0VER3lKNXJtVlBsVGJSMVB2WHdwQWtGZ19hSk9R?oc=5",
+   "outlet": "QQ News",
+   "outlets": [
+    "QQ News"
+   ],
+   "published": "2026-12-25T04:53:25Z",
+   "first_seen": "2026-12-31T20:09:43Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "institution",
+    "governance"
+   ],
+   "matched": {
+    "institution": [
+     "启动"
+    ],
+    "governance": [
+     "治理"
     ]
    }
   },
