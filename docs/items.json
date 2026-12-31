@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-30T23:36:03Z",
+ "generated": "2026-12-31T07:13:45Z",
  "stats": {
-  "last_run_new": 7,
+  "last_run_new": 1,
   "by_source": {
-   "google_news": 100
+   "google_news": 104
   },
-  "total": 513
+  "total": 514
  },
  "categories": [
   {
@@ -108,6 +108,32 @@
    "matched": {
     "analysis": [
      "US"
+    ]
+   }
+  },
+  {
+   "id": "9c7bc149e198",
+   "title": "澳廣視新聞｜王毅: 世界人工智能合作組織正式投入實體化運行｜",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTDdsMHpZX1hDOWJ0Nk00RF9vNm5IZWoyd1FKSjZSZWR1azRqYXpEUl94QTJQXzFLeUhRNVpnOXlsVnp6SEFUaXM1OW9qNXpiQVdlQVJQLU1rTnZGaEl2Q0RjNExJM29XU0diQXp4bGlNdWRjQi1Da0lQWHFidUlVdVA3Y1dSM1hvWW5SVk5yNEs0NnM?oc=5",
+   "outlet": "TDM",
+   "outlets": [
+    "TDM"
+   ],
+   "published": "2026-12-30T17:50:09Z",
+   "first_seen": "2026-12-31T07:13:45Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "headline",
+   "found_via": [
+    "google_news:zh-TW",
+    "google_news:zh-HK"
+   ],
+   "categories": [
+    "official"
+   ],
+   "matched": {
+    "official": [
+     "王毅"
     ]
    }
   },
