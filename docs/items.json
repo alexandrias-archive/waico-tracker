@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-31T20:09:43Z",
+ "generated": "2027-01-01T07:34:23Z",
  "stats": {
-  "last_run_new": 6,
+  "last_run_new": 1,
   "by_source": {
-   "google_news": 105
+   "google_news": 107
   },
-  "total": 520
+  "total": 521
  },
  "categories": [
   {
@@ -99,6 +99,32 @@
    "focus": "search",
    "found_via": [
     "google_news:zh-CN"
+   ],
+   "categories": [
+    "official"
+   ],
+   "matched": {
+    "official": [
+     "外交部"
+    ]
+   }
+  },
+  {
+   "id": "e182ce3231f9",
+   "title": "國家外交部：人工智能應以人為本、向上向善紅利由全人類共享財經新聞Financial News",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZnVBT183elU4N2ZqTWxpLXJON1RXWTIzQ3ZELTVxWnZDWFVtNWNPZDBOVlVUZEdlNHctR2NodV9oUWV2MUFiWGRjOER0R0FISG5RRHhGeTIyd3JvMVNScnBWS2pLQ0dCRk9RNzZERjMxWFotOXBscjRDaDlTQ01LVVdENnNJQQ?oc=5",
+   "outlet": "AASTOCKS.com",
+   "outlets": [
+    "AASTOCKS.com"
+   ],
+   "published": "2026-12-31T07:58:00Z",
+   "first_seen": "2027-01-01T07:34:23Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-TW",
+    "google_news:zh-HK"
    ],
    "categories": [
     "official"
@@ -240,7 +266,8 @@
    "found_via": [
     "google_news:en-US",
     "google_news:en-KE",
-    "google_news:en-NG"
+    "google_news:en-NG",
+    "google_news:en-GB"
    ],
    "categories": [
     "analysis"
