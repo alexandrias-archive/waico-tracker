@@ -1,11 +1,11 @@
 {
- "generated": "2027-01-01T07:34:23Z",
+ "generated": "2027-01-01T20:24:55Z",
  "stats": {
-  "last_run_new": 1,
+  "last_run_new": 2,
   "by_source": {
-   "google_news": 107
+   "google_news": 112
   },
-  "total": 521
+  "total": 523
  },
  "categories": [
   {
@@ -61,12 +61,40 @@
  ],
  "items": [
   {
+   "id": "77a926503f06",
+   "title": "China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZE5jcmhwRHdweFdHRXo2aW9nb1JpTEgtV2VFTVRCM2FQVVdHX0N4STZHOFBrQTBRa19QNTNDSEpDTWlWMFdQTm43UjVrUWhCTGJZV0Jvb19GTDF6UjlvRE5JcVBXRHEtQjhLV0hOdXNDZmkwaWRRN1QwT0NqV3R3blE2MklWZHJVZ2s0?oc=5",
+   "outlet": "Yahoo",
+   "outlets": [
+    "Yahoo"
+   ],
+   "published": "2027-01-01T18:02:37Z",
+   "first_seen": "2027-01-01T20:24:55Z",
+   "lang": "en",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:en-US",
+    "google_news:en-NG"
+   ],
+   "categories": [
+    "governance"
+   ],
+   "matched": {
+    "governance": [
+     "regulat*",
+     "rules"
+    ]
+   }
+  },
+  {
    "id": "25be5babfba3",
    "title": "Seven Bold Predictions for the AI-Powered Workplace in 2027",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTEZwMHpjMFE1QmgzbHhTdEN3R190azlyRUdtb1RxNUxqMmI4T09kTXVwXzJ2MFRjaWY3MjNkbGZjcnNZeGJic1JJUjUtWkxfYmRxamQ1UGNEaFpVcEN0ZXkzb1VOcF9XLTVXSERnNEtOVkd1MDdld2l3NG5ac1V0UlV1SFU4cmNZdXNCTk5pZEt6NEpXWUxJVUdR?oc=5",
    "outlet": "Bloomberg.com",
    "outlets": [
-    "Bloomberg.com"
+    "Bloomberg.com",
+    "Bloomberg"
    ],
    "published": "2026-12-31T16:26:38Z",
    "first_seen": "2026-12-31T20:09:43Z",
@@ -408,6 +436,35 @@
     "other"
    ],
    "matched": {}
+  },
+  {
+   "id": "bbfcc51b5bb9",
+   "title": "驻俄罗斯大使张汉晖在《消息报》发表署名文章《以中俄携手之力筑普惠智能未来》",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9IZ0RBMm1oaC1vU1NMZVFmYXR6andIMDBQV2o5cXR2UWRkbXZyeUVLQTV3d2w2TlFUMjZKWUpCbzNhbnlWOHh6Ymt1NkVsTzA3bkowVXNoSmxYMUFvV2w5ZkppcW1iMERwU1ozQ3hrQy1aNmlHQzlUWGFSNUhUQQ?oc=5",
+   "outlet": "中华人民共和国外交部",
+   "outlets": [
+    "中华人民共和国外交部"
+   ],
+   "published": "2026-12-29T13:51:00Z",
+   "first_seen": "2027-01-01T20:24:55Z",
+   "lang": "zh",
+   "summary": "",
+   "focus": "search",
+   "found_via": [
+    "google_news:zh-CN"
+   ],
+   "categories": [
+    "official",
+    "global_south"
+   ],
+   "matched": {
+    "official": [
+     "大使"
+    ],
+    "global_south": [
+     "普惠"
+    ]
+   }
   },
   {
    "id": "22ebb6d07629",
