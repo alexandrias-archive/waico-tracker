@@ -1,9 +1,9 @@
 window.WAICO = {
- "generated": "2027-01-01T20:24:55Z",
+ "generated": "2027-01-02T07:00:00Z",
  "stats": {
-  "last_run_new": 2,
+  "last_run_new": 0,
   "by_source": {
-   "google_news": 112
+   "google_news": 114
   },
   "total": 523
  },
@@ -728,7 +728,8 @@ window.WAICO = {
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaczNoT2dNdE9KWWJhblFwbzd1eFluUlVmY0xkdk45bFJTQ0tjUHNVSnlxM0l1WXpWa2tkY19VMzFsRGlEc2JBRDhFeE5OWGYxZDNVQVptWFdvbjNUSGtkaU5XcEg4LThwMWV3X0o5WGJ6R0RwbnVsRl9lWV9XZw?oc=5",
    "outlet": "新浪网",
    "outlets": [
-    "新浪网"
+    "新浪网",
+    "人民日报"
    ],
    "published": "2026-12-26T20:22:13Z",
    "first_seen": "2026-12-26T22:21:53Z",
